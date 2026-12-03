@@ -8,7 +8,7 @@ import {DAM_AYAK, DAM_DELIK_X, Damlar, DelikOnu, Duman, EV_AYAK, EvIc, FIRIN_X, 
 import {CIZGI} from './Karakter';
 
 // Çatalhöyük'te 1 Gün — deneme bölümü (Sabah). Yatay 16:9. Ses henüz yok: SES_VAR=false iken kelime zamanları tahminidir.
-const SES_VAR = false;
+const SES_VAR = true;
 
 const R = (i: number) => kare(satirT(i));
 const K = (s: number, n: number) => kare(kelimeT(s, n));

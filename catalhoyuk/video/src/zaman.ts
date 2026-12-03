@@ -2,7 +2,7 @@ import {KELIMELER, KIM as KIM_DIZI} from './kelimeler';
 
 export const FPS = 30;
 /** Sesin süresi (sn). elevenlabs_transkript.py --ses çıktısındaki "Süre" değerini yaz. */
-export const SURE_SN = 52.7;
+export const SURE_SN = 46.4;
 export const kare = (sn: number) => Math.round(sn * FPS);
 
 // transkript.md 'Kim' sütunundan gelir (hizala.py yazar). Harfler projeye göre: A = anlatıcı, B, P ...
