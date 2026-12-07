@@ -1,0 +1,38 @@
+# İlkler — işlenmiş konular (tekrar yapma!)
+
+Yeni bölüm seçmeden önce bu listeye bak; yayın sonrası buraya ekle.
+
+## Shorts (YouTube'da yayınlanan)
+- İlk ayakkabı (Areni-1, 27 Kas) — 7 Ara'da yanlışlıkla tekrar üretildi, YAYINLANMADI
+- İlk mühür / silindir mühür (Uruk)
+- İlk kılıç (Arslantepe)
+- Adı bilinen ilk insan (Kuşim)
+- İlk papirüs (Hemaka)
+- İlk piramit (İmhotep, Djoser)
+- İlk kadın hekim (Peseshet)
+- İlk yazar (Enheduanna)
+- İlk imparator (Sargon)
+- İlk destan / tufan tableti (Gılgamış, George Smith)
+- İlk kanun (Ur-Nammu)
+- İlk okul (Edubba)
+- İlk şaka (osuruk)
+- İlk şikâyet mektubu (Ea-nasir)
+- İlk aşk şiiri (İstanbul 2461)
+- İlk barış antlaşması (Kadeş)
+- İlk grev (Deir el-Medina)
+- İlk bahane (devamsızlık ostrakonu)
+- İlk diş hekimi (Hesy-Ra)
+- İlk evcil kedi (Shillourokambos)
+- İlk sakız (Lola, Syltholm)
+- İlk tuvalet kâğıdı (Yan Zhitui 589, Ming 1393) — 8 Ara 13:00 taslak
+- İlk saç jölesi (mumya saçları) — 8 Ara 20:00 taslak
+- Sıradaki planlanan: İlk diş macunu (Viyana papirüsü)
+- Eski dönem (vidIQ öncesi, elle yüklenen): ilk bira, ilk tekerlek, ilk at binme, ilk taş alet, el baltası, ilk mumya, ilk altın
+
+## Yatay / uzun
+- Mutfağın İlkleri (bira, şarap, peynir)
+- Yolun İlkleri (tekne/Pesse, tekerlek/Ljubljana, at binme/Yamnaya)
+- Güzelliğin İlkleri (takı/Bizmoune, ayna/Çatalhöyük obsidyen, makyaj/kohl)
+- Müziğin İlkleri
+- Paranın İlkleri (şekel, Lidya sikkesi, jiaozi kâğıt para)
+- Çatalhöyük'te 1 Gün (B1, B2)
