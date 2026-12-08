@@ -25,7 +25,7 @@ Yeni bölüm seçmeden önce bu listeye bak; yayın sonrası buraya ekle.
 - İlk evcil kedi (Shillourokambos)
 - İlk sakız (Lola, Syltholm)
 - İlk tuvalet kâğıdı (Yan Zhitui 589, Ming 1393) — 8 Ara 13:00 taslak
-- İlk saç jölesi (mumya saçları) — 8 Ara 20:00 taslak
+- İlk saç jölesi, diş macunu (9 Ara), doğum günü davetiyesi (9 Ara) (mumya saçları) — 8 Ara 20:00 taslak
 - Sıradaki planlanan: İlk diş macunu (Viyana papirüsü)
 - Eski dönem (vidIQ öncesi, elle yüklenen): ilk bira, ilk tekerlek, ilk at binme, ilk taş alet, el baltası, ilk mumya, ilk altın
 
