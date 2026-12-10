@@ -30,7 +30,9 @@ Yeni bölüm seçmeden önce bu listeye bak; yayın sonrası buraya ekle.
 - İlk doğum günü davetiyesi (Vindolanda, Claudia Severa) — 9 Ara 20:00
 - İlk reçete (Nippur tableti, Penn Museum) — 10 Ara 13:00
 - İlk masa oyunu (Ur Kraliyet Oyunu, Finkel) — 10 Ara 20:00
-- Sıradaki planlanan: İlk yemek tarifi (Yale Babil tabletleri)
+- İlk yemek tarifi (Yale Babil tabletleri) — 11 Ara 13:00
+- İlk gülen surat (Karkamış testisi, Gaziantep) — 11 Ara 20:00
+- Sıradaki planlanan: İlk harita (Babil dünya haritası, Imago Mundi)
 - Eski dönem (vidIQ öncesi, elle yüklenen): ilk bira, ilk tekerlek, ilk at binme, ilk taş alet, el baltası, ilk mumya, ilk altın
 
 ## Yatay / uzun
