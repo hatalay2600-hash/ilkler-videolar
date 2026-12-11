@@ -24,9 +24,16 @@ Yeni Shorts hazırlamadan önce bunu oku. Kaynak: YouTube Analytics, Eylül–Ar
 5. **Başlık kalıbı:** `Tarihteki İLK X: [tek cümlelik şaşırtıcı detay]! [emoji] #shorts` — iyi çalışıyor, devam.
 6. **Yayın:** iki Shorts'u aynı dakikada çıkarma; 13:00 ve 20:00 (TR) ayrı kalsın.
 
-## İzleyici kim? (vidIQ abone örtüşmesi, 11 Ara)
-Abonelerimizin takip ettiği kanallar: Daha 17, Sesegel Çocuk, Blok3, Tonguç 6. Sınıf, Mendebur Lemur, EmirhanCTN, MrBeast.
-→ İzleyici **genç (ortaokul/lise)**. Okul, şaka, beden/vücut, "iğrenç ama gerçek", çocuk kahraman açıları en iyi tutuyor; akademik dil kullanma.
+## İzleyici kim? (vidIQ kanal denetimi, 11 Ara)
+- İzleyenler (son 30 gün): **25–34 yaş %31, 35–44 %29**, 13–17 %16, 18–24 %8. Erkek %60, kadın %40. Yani ana kitle yetişkin.
+- Abone örtüşmesi ise çocuk kanallarında (Sesegel Çocuk, Daha 17, Blok3, Tonguç 6. Sınıf): eski **oyuncak videolarından** gelen aboneler. YouTube aramasından gelen trafiğin neredeyse tamamı hâlâ "robot araba", "piccolo mondi", "ozmo yumurta" gibi oyuncak aramaları; tarih araması yok denecek kadar az ("falaka", "kalp nakli").
+- Sonuç: Komik/insani açı herkes için tutuyor, ama dili çocuksulaştırma; yetişkin merakına hitap et ("bunu bilmiyordun").
+- Oyuncak videoları kanalın kimliğini karıştırıyor. Liste dışı yapmak kullanıcının kararı (izlenme saatinin bir kısmı onlardan).
+
+## Shorts → kanal köprüsü (en büyük eksik)
+- Shorts izlenmelerinin %90'ı Shorts akışından; kanal sayfasına geçiş son 30 günde **%48 düştü**.
+- Yapılacak: her Shorts'a YouTube Studio'da **"İlgili video"** olarak uzun derleme videoyu bağla: "İnsanlığın 34 İlki Tek Videoda" (pM1SPvgNSio) veya konuya uygun "…ın İlkleri" videosu. Shorts izleyicisini uzun videoya ve kanala taşır.
+- Uzun videolarda arama %46, dış kaynak %27 → uzun video başlıkları aranabilir olsun ("Paranın İlk Hikâyesi" tipi iyi; 67% izlenme yüzdesiyle en iyi uzun video hQSy2oDg-io).
 
 ## Yayın saati (abone aktivitesi, TR saati)
 - Aktivite en yüksek: **akşam 20:00–23:00**, özellikle **Cuma 18:00–21:00** ve **Cumartesi 12:00–15:00**.
