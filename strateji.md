@@ -24,6 +24,25 @@ Yeni Shorts hazırlamadan önce bunu oku. Kaynak: YouTube Analytics, Eylül–Ar
 5. **Başlık kalıbı:** `Tarihteki İLK X: [tek cümlelik şaşırtıcı detay]! [emoji] #shorts` — iyi çalışıyor, devam.
 6. **Yayın:** iki Shorts'u aynı dakikada çıkarma; 13:00 ve 20:00 (TR) ayrı kalsın.
 
+## İzleyici kim? (vidIQ abone örtüşmesi, 11 Ara)
+Abonelerimizin takip ettiği kanallar: Daha 17, Sesegel Çocuk, Blok3, Tonguç 6. Sınıf, Mendebur Lemur, EmirhanCTN, MrBeast.
+→ İzleyici **genç (ortaokul/lise)**. Okul, şaka, beden/vücut, "iğrenç ama gerçek", çocuk kahraman açıları en iyi tutuyor; akademik dil kullanma.
+
+## Yayın saati (abone aktivitesi, TR saati)
+- Aktivite en yüksek: **akşam 20:00–23:00**, özellikle **Cuma 18:00–21:00** ve **Cumartesi 12:00–15:00**.
+- Öğle 13:00 zayıf saat. Öneri: hafta içi **17:00 ve 21:00**, Cumartesi **13:00 ve 21:00**.
+
+## Dünyada tutan kalıplar (vidIQ outliers, İngilizce tarih Shorts, son 3 ay)
+- "Bir çocuk/sıradan biri X buldu" (11 yaşında çocuk mamut buldu, 13 yaşında çocuk yazıt buldu → 7–445x breakout)
+- "N bin yıl boyunca mühürlü kaldı / çölde bulundu" (gizli kalmış + zaman sayısı)
+- Türkiye'de bulunan rekorlar (Al Jazeera: "Türkiye'de bulunan en eski gemi enkazı" 6x) → yerli konu, Türk izleyici için avantaj.
+
+## Kredi bütçesi (vidIQ, ayda 2.000)
+- Günlük kontrol: 5/gün ≈ 150/ay
+- Haftalık derin analiz + konu fikirleri: ~25/hafta ≈ 110/ay
+- Aylık kanal denetimi + abone analizi: 15/ay
+- Toplam ≈ 275/ay. Kalan ~1.700 kredi elle istenen işler için (başlık/kapak puanlama, ek araştırma).
+
 ## Takip ölçüsü
 Haftalık **1.000 gerçek izlenmede abone** sayısı. Şu an ~0,3. Hedef: 2+.
 Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
