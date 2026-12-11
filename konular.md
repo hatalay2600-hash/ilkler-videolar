@@ -32,7 +32,9 @@ Yeni bölüm seçmeden önce bu listeye bak; yayın sonrası buraya ekle.
 - İlk masa oyunu (Ur Kraliyet Oyunu, Finkel) — 10 Ara 20:00
 - İlk yemek tarifi (Yale Babil tabletleri) — 11 Ara 13:00
 - İlk gülen surat (Karkamış testisi, Gaziantep) — 11 Ara 20:00
-- Sıradaki planlanan: İlk harita (Babil dünya haritası, Imago Mundi)
+- İlk dünya haritası (Babil, Imago Mundi) — 12 Ara 13:00
+- İlk CV (Leonardo'nun Sforza mektubu) — 12 Ara 20:00
+- Sıradaki planlanan: İlk gazete (Acta Diurna / Relation 1605) — doğrula
 - Eski dönem (vidIQ öncesi, elle yüklenen): ilk bira, ilk tekerlek, ilk at binme, ilk taş alet, el baltası, ilk mumya, ilk altın
 
 ## Yatay / uzun
