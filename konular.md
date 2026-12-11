@@ -1,6 +1,7 @@
 # İlkler — işlenmiş konular (tekrar yapma!)
 
 Yeni bölüm seçmeden önce bu listeye bak; yayın sonrası buraya ekle.
+Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış kuralları).
 
 ## Shorts (YouTube'da yayınlanan)
 - İlk ayakkabı (Areni-1, 27 Kas) — 7 Ara'da yanlışlıkla tekrar üretildi, YAYINLANMADI
