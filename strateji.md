@@ -20,9 +20,9 @@ Yeni Shorts hazırlamadan önce bunu oku. Kaynak: YouTube Analytics, Eylül–Ar
    - Tuttu: "Bu adam öldükten sonra bile saçına jöle sürdü!" (%72 izlenme yüzdesi)
    - Tutmadı: "…tuvalette kâğıt kullandı… ama bir kuralı vardı" (%45, merak sonra cevaplanıyor)
 3. **Konu: gündelik + komik + insani olanlar kazanıyor.** En iyiler: saç jölesi, okulda sopa yiyen öğrenci, ilk şaka (PIRT), Gılgamış'ı okuyup soyunan adam, öğretmene hediye. Zayıflar: şikâyet, bahane, ilk yazar, papirüs, kadın doktor (önemli ama "kuru" anlatıldı). Önemli bir konu seçersen mutlaka komik/insani açıdan gir.
-4. **Kapanış (her videoda, son 3–4 sn):** seste ve ekranda kanala bağlayan cümle, ör. "Her gün tarihten bir ilk: İlkler'i takip et" + yoruma çeken tek bir soru ("Sence ilk ___ neydi?"). Aralık videolarında yorum ~0.
+4. **Abone çağrısı ve kapanış:** sondaki döngü (loop) kuralı ve "Sıradaki…" teaser'ı korunur, sona ayrıca CTA konmaz. Ortadaki animasyonlu "Abone ol / Takip et" hatırlatması videonun **en şaşırtıcı anının hemen ardına** (~%60–70) konsun ve seste kısa bir cümleyle desteklensin: "Her gün tarihten bir ilk: İlkler." Teaser'da kanal adı geçsin ("Sıradaki ilk…"). Açıklamanın ilk satırı yoruma çeken tek soru olsun. Aralık videolarında yorum ~0.
 5. **Başlık kalıbı:** `Tarihteki İLK X: [tek cümlelik şaşırtıcı detay]! [emoji] #shorts` — iyi çalışıyor, devam.
-6. **Yayın:** iki Shorts'u aynı dakikada çıkarma; 13:00 ve 20:00 (TR) ayrı kalsın.
+6. **Yayın saatleri (TR):** hafta içi **17:00 ve 21:00**, Cumartesi-Pazar **13:00 ve 21:00**. İki Shorts'u asla aynı dakikada çıkarma.
 
 ## İzleyici kim? (vidIQ kanal denetimi, 11 Ara)
 - İzleyenler (son 30 gün): **25–34 yaş %31, 35–44 %29**, 13–17 %16, 18–24 %8. Erkek %60, kadın %40. Yani ana kitle yetişkin.
@@ -37,7 +37,8 @@ Yeni Shorts hazırlamadan önce bunu oku. Kaynak: YouTube Analytics, Eylül–Ar
 
 ## Yayın saati (abone aktivitesi, TR saati)
 - Aktivite en yüksek: **akşam 20:00–23:00**, özellikle **Cuma 18:00–21:00** ve **Cumartesi 12:00–15:00**.
-- Öğle 13:00 zayıf saat. Öneri: hafta içi **17:00 ve 21:00**, Cumartesi **13:00 ve 21:00**.
+- Öğle 13:00 hafta içi zayıf saat. Karar (kural 6): hafta içi **17:00 ve 21:00**, hafta sonu **13:00 ve 21:00**.
+- Shorts → uzun video "İlgili video" bağlantısı YouTube API'de yok (vidIQ dahil hiçbir araç yapamıyor); yalnızca YouTube Studio'dan elle eklenebiliyor.
 
 ## Dünyada tutan kalıplar (vidIQ outliers, İngilizce tarih Shorts, son 3 ay)
 - "Bir çocuk/sıradan biri X buldu" (11 yaşında çocuk mamut buldu, 13 yaşında çocuk yazıt buldu → 7–445x breakout)
