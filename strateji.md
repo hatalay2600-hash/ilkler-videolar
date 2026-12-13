@@ -4,9 +4,9 @@ Yeni Shorts hazırlamadan önce bunu oku. Kaynak: YouTube Analytics, Eylül–Ar
 
 ## KARAR (13 Ara 2026, kullanıcı): GÜNDE 1 VİDEO — bu bölüm aşağıdaki çelişen kuralların yerine geçer
 - Kullanıcı: "3 video denedim olmadı, 2 denedim olmadı, 1 deneyelim." Artık **günde tek Shorts**, daha özenli.
-- **Saat (TR): her gün 18:45 — SABİT, değiştirme** (kullanıcı 13 Ara: "21 çok geç, bu saat değişmesin"). Hafta sonu dahil, Çatalhöyük dahil hep 18:45.
+- **Saat (TR): her gün 17:45 — SABİT, değiştirme** (kullanıcı 13 Ara: "21 çok geç, bu saat değişmesin"). Hafta sonu dahil, Çatalhöyük dahil hep 17:45.
 - **Kalıp:** hikâye kalıbı (kural 2) artık **varsayılan**, 45–60 sn. 2'ye 2 test iptal: günde 1 videoyla 4 gün sürer; Kasım verisi (1.000'de 20–40 beğeni, 3 abone) zaten cevabı veriyor. Kısa bilgi vuruşu kalıbı kullanılmaz.
-- **Çatalhöyük'te 1 Gün:** haftada **2** bölüm (Çarşamba ve Cumartesi, 18:45), kalan 5 gün normal İlkler. 16 Ara Çarşamba #2 → **18:45**; 18 Ara Cuma planlanan #3 → **19 Ara Cumartesi 18:45**. Haftalık yatay derleme artık **2 haftada bir** (4 Çatalhöyük bölümü birikince).
+- **Çatalhöyük'te 1 Gün:** haftada **2** bölüm (Çarşamba ve Cumartesi, 17:45), kalan 5 gün normal İlkler. 16 Ara Çarşamba #2 → **17:45**; 18 Ara Cuma planlanan #3 → **19 Ara Cumartesi 17:45**. Haftalık yatay derleme artık **2 haftada bir** (4 Çatalhöyük bölümü birikince).
 - **Oyuncak (toybox) dersi:** eski konuşmasız kutu açma Shorts'ları dilden bağımsız, sessiz izlenince de anlaşılır ve döngüye girdiği için ~10 bine çıkıyordu; kanala bağ kurmadığı için 10 binde kesiliyordu. İlkler'e uyarlanan kısım: **ilk 3 sn sesi kapalı izleyen için de anlaşılır olsun** — ekranda büyük, net bir eylem (kişi + nesne + tepki), yazı tek başına yük taşımasın.
 - Başarı ölçüsü değişmedi: 1.000 gerçek izlenmede abone (hedef 2+) ve beğeni (hedef 20+). İlk karşılaştırma 20 Ara haftalık kontrolünde.
 
@@ -52,7 +52,7 @@ Hedefe (1.000'de 2+ abone) ulaşan tek grup 45–70 sn. Kısa video daha çok g�
 3. **Konu: gündelik + komik + insani olanlar kazanıyor.** En iyiler: saç jölesi, okulda sopa yiyen öğrenci, ilk şaka (PIRT), Gılgamış'ı okuyup soyunan adam, öğretmene hediye. Zayıflar: şikâyet, bahane, ilk yazar, papirüs, kadın doktor (önemli ama "kuru" anlatıldı). Önemli bir konu seçersen mutlaka komik/insani açıdan gir.
 4. **Abone çağrısı ve kapanış:** sondaki döngü (loop) kuralı ve "Sıradaki…" teaser'ı korunur, sona ayrıca CTA konmaz. Ortadaki animasyonlu "Abone ol / Takip et" hatırlatması videonun **en şaşırtıcı anının hemen ardına** (~%60–70) konsun ve seste kısa bir cümleyle desteklensin: "Her gün tarihten bir ilk: İlkler." Teaser'da kanal adı geçsin ("Sıradaki ilk…"). Açıklamanın ilk satırı yoruma çeken tek soru olsun. Aralık videolarında yorum ~0.
 5. **Başlık kalıbı:** `Tarihteki İLK X: [tek cümlelik şaşırtıcı detay]! [emoji] #shorts` — iyi çalışıyor, devam.
-6. **Yayın saatleri (TR):** ~~hafta içi 17:00 ve 21:00, hafta sonu 13:00 ve 21:00~~ → 13 Ara'dan itibaren **günde 1, her gün 18:45 (sabit)** (en üstteki KARAR bölümü).
+6. **Yayın saatleri (TR):** ~~hafta içi 17:00 ve 21:00, hafta sonu 13:00 ve 21:00~~ → 13 Ara'dan itibaren **günde 1, her gün 17:45 (sabit)** (en üstteki KARAR bölümü).
 
 ## Test planı (13 Ara'dan itibaren) — İPTAL (günde 1 video kararı; hikâye kalıbı varsayılan)
 - ~~Sıradaki 4 Shorts: **2'si hikâye kalıbında (50–60 sn)**, 2'si şimdiki bilgi vuruşu kalıbında. Aynı saat dilimlerinde, konular benzer çekicilikte olsun.
