@@ -55,5 +55,11 @@ Yeni Shorts hazırlamadan önce bunu oku. Kaynak: YouTube Analytics, Eylül–Ar
 Haftalık **1.000 gerçek izlenmede abone** sayısı. Şu an ~0,3. Hedef: 2+.
 Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
 
+### Haftalık kontrol (13 Ara 2026, veri 10 Ara'ya kadar)
+- 4–10 Ara: 18.389 gerçek izlenme (+%12), 6 abone → **0,33 / 1.000** (önceki hafta 0,61; 22–28 Kas 1,2). Beğeni 1.000'de 9,0 → 6,4.
+- Son 14 gün, video bazında: <35 sn (19 video) 0,34 abone ve 7,6 beğeni / 1.000; ≥40 sn (6 video) 0,81 abone ve 15,9 beğeni / 1.000. Örnek çok küçük (toplam 11 abone), ama yön kural 1'i destekliyor. Kural değişmedi.
+- Dikkat: izlenme şampiyonu ≠ abone getiren. Saç jölesi (%75 izlenme, en çok izlenen) 0 abone, 4,4 beğeni/1.000. Konu seçerken insan/hayvan bağı olanlar (evcil kedi: 2 abone, 10 beğeni/1.000) daha iyi.
+- 11 Ara kuralları (40–50 sn, orta CTA) ile çıkan videoların verisi henüz yok; 20 Ara kontrolünde karşılaştır.
+
 ## Not
 - Kanalda eski, konu dışı 2 oyuncak videosu var (9XKo_W3VLuw robot araba, Ig3HSw2vgZw blok çiçek). Hâlâ izleniyor; tarih izleyicisi dışında kitle getiriyor. Karar kullanıcıda.
