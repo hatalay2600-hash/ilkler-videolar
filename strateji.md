@@ -66,6 +66,13 @@ Hedefe (1.000'de 2+ abone) ulaşan tek grup 45–70 sn. Kısa video daha çok g�
 - Sonuç: Komik/insani açı herkes için tutuyor, ama dili çocuksulaştırma; yetişkin merakına hitap et ("bunu bilmiyordun").
 - Oyuncak videoları kanalın kimliğini karıştırıyor. Liste dışı yapmak kullanıcının kararı (izlenme saatinin bir kısmı onlardan).
 
+## Instagram ve TikTok (vidIQ, 13 Ara 2026, son 30 gün)
+- **Instagram büyüyor:** 452 takipçi, 30 günde +221 / −15; 275 bin görüntülenme, 522 kaydetme, 241 paylaşım. Reel başına normal ~1.300–2.000.
+- **Hit: İlk diş macunu (9 Ara) → 30.909 görüntülenme, 385 kaydetme, 130 paylaşım, %55 izlenme.** Kaydetme/paylaşma getiren şey: denenebilir, elle tutulur tarif + "sen dener miydin?" sorusu. Bu tip "eski tarif / eski kullanım talimatı" konuları öncelikli.
+- IG izlenme yüzdesi: 25–29 sn videolar %46–54, 36–40 sn videolar (10–12 Ara) %29–36. Bilgi videosunu uzatmak IG'de de düşürüyor — 45–60 sn olacaksa gerçekten hikâye olmalı (kural 2), dolgu olmamalı.
+- **TikTok (@tarihinilkleri):** video başı 270–2.100 izlenme (kılıç 2.131/40 beğeni, Barış 1.625, sakız 1.226). Beğeni oranı YouTube'dan yüksek (%2–4). Yorum her platformda ~0: açıklamadaki soru yetmiyor; ilk yorumu kanal olarak sabitle ve gelen her yoruma cevap ver.
+- Facebook: vidIQ yalnız Facebook **Sayfası** bağlayabiliyor, kişisel profil bağlanamaz.
+
 ## Shorts → kanal köprüsü (en büyük eksik)
 - Shorts izlenmelerinin %90'ı Shorts akışından; kanal sayfasına geçiş son 30 günde **%48 düştü**.
 - Yapılacak: her Shorts'a YouTube Studio'da **"İlgili video"** olarak uzun derleme videoyu bağla: "İnsanlığın 34 İlki Tek Videoda" (pM1SPvgNSio) veya konuya uygun "…ın İlkleri" videosu. Shorts izleyicisini uzun videoya ve kanala taşır.
