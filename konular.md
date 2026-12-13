@@ -44,4 +44,4 @@ Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış ku
 - Güzelliğin İlkleri (takı/Bizmoune, ayna/Çatalhöyük obsidyen, makyaj/kohl)
 - Müziğin İlkleri
 - Paranın İlkleri (şekel, Lidya sikkesi, jiaozi kâğıt para)
-- Çatalhöyük'te 1 Gün (B1, B2)
+- Çatalhöyük'te 1 Gün (B1, B2) — seri 13 Ara'da durduruldu, devam etmeyecek

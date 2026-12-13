@@ -6,7 +6,7 @@ Yeni Shorts hazırlamadan önce bunu oku. Kaynak: YouTube Analytics, Eylül–Ar
 - Kullanıcı: "3 video denedim olmadı, 2 denedim olmadı, 1 deneyelim." Artık **günde tek Shorts**, daha özenli.
 - **Saat (TR): her gün 17:45 — SABİT, değiştirme** (kullanıcı 13 Ara: "21 çok geç, bu saat değişmesin"). Hafta sonu dahil, Çatalhöyük dahil hep 17:45.
 - **Kalıp:** hikâye kalıbı (kural 2) artık **varsayılan**, 45–60 sn. 2'ye 2 test iptal: günde 1 videoyla 4 gün sürer; Kasım verisi (1.000'de 20–40 beğeni, 3 abone) zaten cevabı veriyor. Kısa bilgi vuruşu kalıbı kullanılmaz.
-- **Çatalhöyük'te 1 Gün:** haftada **2** bölüm (Çarşamba ve Cumartesi, 17:45), kalan 5 gün normal İlkler. 16 Ara Çarşamba #2 → **17:45**; 18 Ara Cuma planlanan #3 → **19 Ara Cumartesi 17:45**. Haftalık yatay derleme artık **2 haftada bir** (4 Çatalhöyük bölümü birikince).
+- **Çatalhöyük'te 1 Gün DURDURULDU** (kullanıcı 13 Ara: "Çatalhöyük hikâyesi de olmasın, İlkler nerede kaldıysa oradan devam"). Her gün normal İlkler, konular.md sırasından (sıradaki: İlk gazete). Çatalhöyük Shorts'u ve ondan yapılan haftalık yatay derleme yok.
 - **Oyuncak (toybox) dersi:** eski konuşmasız kutu açma Shorts'ları dilden bağımsız, sessiz izlenince de anlaşılır ve döngüye girdiği için ~10 bine çıkıyordu; kanala bağ kurmadığı için 10 binde kesiliyordu. İlkler'e uyarlanan kısım: **ilk 3 sn sesi kapalı izleyen için de anlaşılır olsun** — ekranda büyük, net bir eylem (kişi + nesne + tepki), yazı tek başına yük taşımasın.
 - Başarı ölçüsü değişmedi: 1.000 gerçek izlenmede abone (hedef 2+) ve beğeni (hedef 20+). İlk karşılaştırma 20 Ara haftalık kontrolünde.
 
