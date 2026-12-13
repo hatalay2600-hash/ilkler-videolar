@@ -1,6 +1,23 @@
 # İlkler — büyüme kuralları (veriye dayalı)
 
-Yeni Shorts hazırlamadan önce bunu oku. Kaynak: YouTube Analytics, Eylül–Aralık 2026 (vidIQ, 11 Ara 2026).
+Yeni Shorts hazırlamadan önce bunu oku. Kaynak: YouTube Analytics, Eylül–Aralık 2026 (vidIQ, 11 ve 13 Ara 2026).
+
+## Güncelleme (13 Ara 2026): asıl sorun kalıp, sadece süre değil
+- Beğeni düşüşü **25–27 Kasım'da** başladı: izlenme günde 2.000–3.800'e çıktı ama beğeni günde 15–25'te kaldı (Ekim–Kasım ortası: 500–1.000 izlenmeye 30–50 beğeni).
+- Bu tarih, videoların **hikâye kalıbından** ("sorun → kim → nasıl çözdü → Sence…?") **bilgi vuruşu kalıbına** ("Bu adam X yaptı!" + birkaç bilgi) geçtiği zamana denk geliyor.
+- Kanıt: Kasım'daki 36 sn'lik güvercin videosu 1.256 izlenmede 20 beğeni aldı; Aralık'taki 34 sn'lik tuvalet kâğıdı 1.544 izlenmede 4 beğeni. Süre aynı, kalıp farklı.
+- 10–12 Ara videoları 36–40 sn'ye uzatıldı ama kalıp aynı kaldı: izlenme yüzdesi %34–49'a düştü (30 sn'lik hitlerde %65–78), izlenme ~1.000'de durdu, beğeni geri gelmedi (CV 932 izlenme/1 beğeni, Harita 949/1). **Kısa bilgi videosunu doldurarak uzatmak işe yaramıyor.**
+
+Uzunluğa göre (15 Eki–13 Ara, 74 Shorts):
+
+| Video uzunluğu | Ort. gerçek izlenme | 1.000'de beğeni | 1.000'de abone |
+|---|---|---|---|
+| <35 sn | 1.160 | 8 | 0,36 |
+| 35–45 sn | 640 | 20 | 1,3 |
+| **45–70 sn** | 575 | 28 | **3,1** |
+| 70 sn+ | 527 | 41 | 1,5 |
+
+Hedefe (1.000'de 2+ abone) ulaşan tek grup 45–70 sn. Kısa video daha çok gösteriliyor ama izleyici beğenmeden kaydırıyor. **Başarı ölçüsü izlenme değil:** 1.200 izlenmede 25 beğeni + 3 abone getiren video, 4.000 izlenmede 13 beğeni + 0 abone getirenden daha iyi.
 
 ## Durum (11 Ara 2026)
 - İzlenme 3 kat arttı (1–7 Ara: 17.611 gerçek izlenme/hafta; 10–16 Kas: 6.074).
@@ -15,14 +32,24 @@ Yeni Shorts hazırlamadan önce bunu oku. Kaynak: YouTube Analytics, Eylül–Ar
 | 45 sn+ (Ekim, 1,5–2,5 dk) | 2,2 | 44,7 |
 
 ## Kurallar
-1. **Uzunluk: 40–50 sn.** 30 sn'nin altına inme. 60 sn'yi geçme (Ekim'deki 2 dk'lık videolar az dağıtıldı).
-2. **İlk cümle = kişi + şaşırtıcı eylem + ekranda görünen nesne**, cevap ilk 3 sn'de verilsin.
-   - Tuttu: "Bu adam öldükten sonra bile saçına jöle sürdü!" (%72 izlenme yüzdesi)
-   - Tutmadı: "…tuvalette kâğıt kullandı… ama bir kuralı vardı" (%45, merak sonra cevaplanıyor)
+1. **Uzunluk: 45–60 sn** (13 Ara'da 40–50'den güncellendi). 35 sn'nin altına inme. 60 sn'yi geçme (Ekim'deki 2 dk'lık videolar az dağıtıldı). Süre, metni şişirerek değil hikâyenin adımlarıyla dolsun (kural 2).
+2. **Kalıp: hikâye, bilgi vuruşu değil.** Kasım'da 1.000'de 20–40 beğeni getiren yapı:
+   1. **Sorun / şaşırtıcı durum (0–3 sn):** kişi + şaşırtıcı eylem + ekranda görünen nesne. Cevap ilk 3 sn'de verilsin ama hikâye bitmesin. Örnek: "Mızrak ucu her darbede kayıp düşüyordu…", "Zürafanın başı kalbinden iki metre yukarıda. Peki eğilip kalkınca neden bayılmaz?"
+   2. **Kim, ne denedi (3–20 sn):** tek bir insan, somut adımlar ("Boncuk ustası matkabı azı dişine dayadı").
+   3. **Dönüm noktası / sonuç (20–40 sn):** en şaşırtıcı an burada; abone hatırlatması hemen ardından (kural 4).
+   4. **Neden önemli + "Sence…?" (son 5–10 sn):** izleyiciyi fikir söylemeye çağıran tek soru, seste de sorulsun.
+   - Tuttu (açılış): "Bu adam öldükten sonra bile saçına jöle sürdü!" (%72 izlenme yüzdesi)
+   - Tutmadı (açılış): "…tuvalette kâğıt kullandı… ama bir kuralı vardı" (%45, merak sonra cevaplanıyor)
+   - Tutmadı (kalıp): 30 sn'lik bilgi vuruşunu 40 sn'ye uzatmak (oyun tahtası %34, reçete %49 izlenme yüzdesi).
 3. **Konu: gündelik + komik + insani olanlar kazanıyor.** En iyiler: saç jölesi, okulda sopa yiyen öğrenci, ilk şaka (PIRT), Gılgamış'ı okuyup soyunan adam, öğretmene hediye. Zayıflar: şikâyet, bahane, ilk yazar, papirüs, kadın doktor (önemli ama "kuru" anlatıldı). Önemli bir konu seçersen mutlaka komik/insani açıdan gir.
 4. **Abone çağrısı ve kapanış:** sondaki döngü (loop) kuralı ve "Sıradaki…" teaser'ı korunur, sona ayrıca CTA konmaz. Ortadaki animasyonlu "Abone ol / Takip et" hatırlatması videonun **en şaşırtıcı anının hemen ardına** (~%60–70) konsun ve seste kısa bir cümleyle desteklensin: "Her gün tarihten bir ilk: İlkler." Teaser'da kanal adı geçsin ("Sıradaki ilk…"). Açıklamanın ilk satırı yoruma çeken tek soru olsun. Aralık videolarında yorum ~0.
 5. **Başlık kalıbı:** `Tarihteki İLK X: [tek cümlelik şaşırtıcı detay]! [emoji] #shorts` — iyi çalışıyor, devam.
 6. **Yayın saatleri (TR):** hafta içi **17:00 ve 21:00**, Cumartesi-Pazar **13:00 ve 21:00**. İki Shorts'u asla aynı dakikada çıkarma.
+
+## Test planı (13 Ara'dan itibaren)
+- Sıradaki 4 Shorts: **2'si hikâye kalıbında (50–60 sn)**, 2'si şimdiki bilgi vuruşu kalıbında. Aynı saat dilimlerinde, konular benzer çekicilikte olsun.
+- Yayından 3 gün sonra karşılaştır: 1.000 gerçek izlenmede beğeni ve abone, izlenme yüzdesi. Kazanan kalıp sonraki videoların varsayılanı olur.
+- Kontrol edilecek (13 Ara): "Yemek tarifi" (4PLl9QSMMA8) 2 günde 24 izlenme / 0 beğeni, Studio'da telif/kısıtlama var mı bak. "Çatalhöyük" (y65UUYyabPs) herkese açık görünmüyor, görünürlüğünü kontrol et.
 
 ## İzleyici kim? (vidIQ kanal denetimi, 11 Ara)
 - İzleyenler (son 30 gün): **25–34 yaş %31, 35–44 %29**, 13–17 %16, 18–24 %8. Erkek %60, kadın %40. Yani ana kitle yetişkin.
@@ -52,7 +79,7 @@ Yeni Shorts hazırlamadan önce bunu oku. Kaynak: YouTube Analytics, Eylül–Ar
 - Toplam ≈ 275/ay. Kalan ~1.700 kredi elle istenen işler için (başlık/kapak puanlama, ek araştırma).
 
 ## Takip ölçüsü
-Haftalık **1.000 gerçek izlenmede abone** sayısı. Şu an ~0,3. Hedef: 2+.
+Haftalık **1.000 gerçek izlenmede abone** sayısı. Şu an ~0,4 (13 Ara). Hedef: 2+. İkinci ölçü: 1.000 gerçek izlenmede beğeni, şu an ~7, hedef 20+ (Kasım seviyesi).
 Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
 
 ### Haftalık kontrol (13 Ara 2026, veri 10 Ara'ya kadar)
