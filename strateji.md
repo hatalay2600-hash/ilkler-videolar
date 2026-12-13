@@ -2,6 +2,14 @@
 
 Yeni Shorts hazırlamadan önce bunu oku. Kaynak: YouTube Analytics, Eylül–Aralık 2026 (vidIQ, 11 ve 13 Ara 2026).
 
+## KARAR (13 Ara 2026, kullanıcı): GÜNDE 1 VİDEO — bu bölüm aşağıdaki çelişen kuralların yerine geçer
+- Kullanıcı: "3 video denedim olmadı, 2 denedim olmadı, 1 deneyelim." Artık **günde tek Shorts**, daha özenli.
+- **Saat (TR):** her gün **21:00**, yalnız **Cumartesi 13:00** (abone aktivitesi: akşam 20–23, Cumartesi 12–15). Kural 6'daki 17:00 slotu kalktı.
+- **Kalıp:** hikâye kalıbı (kural 2) artık **varsayılan**, 45–60 sn. 2'ye 2 test iptal: günde 1 videoyla 4 gün sürer; Kasım verisi (1.000'de 20–40 beğeni, 3 abone) zaten cevabı veriyor. Kısa bilgi vuruşu kalıbı kullanılmaz.
+- **Çatalhöyük'te 1 Gün:** haftada **2** bölüm (Çarşamba 21:00, Cumartesi 13:00), kalan 5 gün normal İlkler. 18 Ara Cuma planlanan #3 → **19 Ara Cumartesi 13:00**. Haftalık yatay derleme artık **2 haftada bir** (4 Çatalhöyük bölümü birikince).
+- **Oyuncak (toybox) dersi:** eski konuşmasız kutu açma Shorts'ları dilden bağımsız, sessiz izlenince de anlaşılır ve döngüye girdiği için ~10 bine çıkıyordu; kanala bağ kurmadığı için 10 binde kesiliyordu. İlkler'e uyarlanan kısım: **ilk 3 sn sesi kapalı izleyen için de anlaşılır olsun** — ekranda büyük, net bir eylem (kişi + nesne + tepki), yazı tek başına yük taşımasın.
+- Başarı ölçüsü değişmedi: 1.000 gerçek izlenmede abone (hedef 2+) ve beğeni (hedef 20+). İlk karşılaştırma 20 Ara haftalık kontrolünde.
+
 ## Güncelleme (13 Ara 2026): asıl sorun kalıp, sadece süre değil
 - Beğeni düşüşü **25–27 Kasım'da** başladı: izlenme günde 2.000–3.800'e çıktı ama beğeni günde 15–25'te kaldı (Ekim–Kasım ortası: 500–1.000 izlenmeye 30–50 beğeni).
 - Bu tarih, videoların **hikâye kalıbından** ("sorun → kim → nasıl çözdü → Sence…?") **bilgi vuruşu kalıbına** ("Bu adam X yaptı!" + birkaç bilgi) geçtiği zamana denk geliyor.
@@ -44,12 +52,12 @@ Hedefe (1.000'de 2+ abone) ulaşan tek grup 45–70 sn. Kısa video daha çok g�
 3. **Konu: gündelik + komik + insani olanlar kazanıyor.** En iyiler: saç jölesi, okulda sopa yiyen öğrenci, ilk şaka (PIRT), Gılgamış'ı okuyup soyunan adam, öğretmene hediye. Zayıflar: şikâyet, bahane, ilk yazar, papirüs, kadın doktor (önemli ama "kuru" anlatıldı). Önemli bir konu seçersen mutlaka komik/insani açıdan gir.
 4. **Abone çağrısı ve kapanış:** sondaki döngü (loop) kuralı ve "Sıradaki…" teaser'ı korunur, sona ayrıca CTA konmaz. Ortadaki animasyonlu "Abone ol / Takip et" hatırlatması videonun **en şaşırtıcı anının hemen ardına** (~%60–70) konsun ve seste kısa bir cümleyle desteklensin: "Her gün tarihten bir ilk: İlkler." Teaser'da kanal adı geçsin ("Sıradaki ilk…"). Açıklamanın ilk satırı yoruma çeken tek soru olsun. Aralık videolarında yorum ~0.
 5. **Başlık kalıbı:** `Tarihteki İLK X: [tek cümlelik şaşırtıcı detay]! [emoji] #shorts` — iyi çalışıyor, devam.
-6. **Yayın saatleri (TR):** hafta içi **17:00 ve 21:00**, Cumartesi-Pazar **13:00 ve 21:00**. İki Shorts'u asla aynı dakikada çıkarma.
+6. **Yayın saatleri (TR):** ~~hafta içi 17:00 ve 21:00, hafta sonu 13:00 ve 21:00~~ → 13 Ara'dan itibaren **günde 1: her gün 21:00, Cumartesi 13:00** (en üstteki KARAR bölümü).
 
-## Test planı (13 Ara'dan itibaren)
-- Sıradaki 4 Shorts: **2'si hikâye kalıbında (50–60 sn)**, 2'si şimdiki bilgi vuruşu kalıbında. Aynı saat dilimlerinde, konular benzer çekicilikte olsun.
-- Yayından 3 gün sonra karşılaştır: 1.000 gerçek izlenmede beğeni ve abone, izlenme yüzdesi. Kazanan kalıp sonraki videoların varsayılanı olur.
-- Kontrol edilecek (13 Ara): "Yemek tarifi" (4PLl9QSMMA8) 2 günde 24 izlenme / 0 beğeni, Studio'da telif/kısıtlama var mı bak. "Çatalhöyük" (y65UUYyabPs) herkese açık görünmüyor, görünürlüğünü kontrol et.
+## Test planı (13 Ara'dan itibaren) — İPTAL (günde 1 video kararı; hikâye kalıbı varsayılan)
+- ~~Sıradaki 4 Shorts: **2'si hikâye kalıbında (50–60 sn)**, 2'si şimdiki bilgi vuruşu kalıbında. Aynı saat dilimlerinde, konular benzer çekicilikte olsun.
+- Yayından 3 gün sonra karşılaştır: 1.000 gerçek izlenmede beğeni ve abone, izlenme yüzdesi. Kazanan kalıp sonraki videoların varsayılanı olur.~~
+- Kontrol edilecek (13 Ara): "Yemek tarifi" (4PLl9QSMMA8) 2 günde 24 izlenme / 0 beğeni — kontrol edildi (13 Ara): herkese açık, uyarı yok, izlenme yüzdesi %74,8; YouTube akışta hiç denememiş. Silip yeniden yükleme (kopya içerik riski), olduğu gibi kalsın. "Çatalhöyük" (y65UUYyabPs) herkese açık görünmüyor, görünürlüğünü kontrol et.
 
 ## İzleyici kim? (vidIQ kanal denetimi, 11 Ara)
 - İzleyenler (son 30 gün): **25–34 yaş %31, 35–44 %29**, 13–17 %16, 18–24 %8. Erkek %60, kadın %40. Yani ana kitle yetişkin.
