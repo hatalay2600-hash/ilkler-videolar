@@ -110,3 +110,10 @@ Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
 
 ## Not
 - Kanalda eski, konu dışı 2 oyuncak videosu var (9XKo_W3VLuw robot araba, Ig3HSw2vgZw blok çiçek). Hâlâ izleniyor; tarih izleyicisi dışında kitle getiriyor. Karar kullanıcıda.
+
+## Animasyon kalitesi (15 Ara 2026, kullanıcı onayladı — bütün kanallar)
+- Tarihî kişiler `donemKadrosu` ile dönem kıyafetiyle çizilir (Taş Devri, Sümer, Mısır, Roma, Bizans, Selçuklu, Moğol, Viking, Haçlı, Yeniçeri, Osmanlı...); herkesin yüzü/boyu/kilosu farklı.
+- Ten rengi açık–buğday; koyu kahve yok.
+- Haritalar gerçek dünya verisiyle (`Harita.tsx`): devlet alanları, adım adım çizilen sefer okları, savaş yeri yıldızı.
+- Hareket eden araçlar 3D dron çekimi (`Dron.tsx`), arka plan zengin (bina, ağaç, bulut, dağ).
+- Kullanıcı eksik gördüklerini söyleyecek, o zaman eklenecek.
