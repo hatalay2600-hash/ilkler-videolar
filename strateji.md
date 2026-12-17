@@ -15,6 +15,17 @@ Yeni Shorts hazırlamadan önce bunu oku. Kaynak: YouTube Analytics, Eylül–Ar
   - **Bulanıklık kuralı:** 34 İlki videosunun başı bulanık çıkmıştı. Dikey kareyi büyütüp yataya koymak yasak; her sahne doğrudan 1920x1080 çizilir ve render edilir. Teslimden önce ilk 30 saniyeden 3 kare alınıp keskinlik gözle kontrol edilir.
 - Başarı ölçüsü değişmedi: 1.000 gerçek izlenmede abone (hedef 2+) ve beğeni (hedef 20+). İlk karşılaştırma 20 Ara haftalık kontrolünde.
 
+## Güncelleme (17 Ara 2026, günlük kontrol, kullanıcı: "videolarda uygula") — her yeni Shorts'ta zorunlu
+Veri (7–17 Ara, 13 Shorts): 1.000 gerçek izlenmede 0,28 abone, 7,5 beğeni. Gazete (13 Ara, ~55 sn, hikâye) beğeniyi 10,9'a çıkardı ama 0 abone; izleyicinin çoğu ilk ~19 sn'de çıktı (%34,5 izlenme yüzdesi). En çok abone getiren: evcil kedi (2 abone, %68).
+1. **İlk 3 sn soru DEĞİL, eylem.** Videoyu "Sen…?" / "Sence…?" sorusuyla açma. İlk karede büyük, net bir eylem olsun: kişi + nesne + tepki (sesi kapalı izleyen de anlasın). Seslendirmenin ilk cümlesi de bu eylemi anlatsın ("Johann her hafta haberleri elle kopyalıyordu… ve yetişemiyordu!").
+2. **"Sen…? / Sence…?" sorusu yalnızca iki yerde:** videonun son 5–10 sn'si (seste de sorulur) ve açıklamanın ilk satırı. Başta tekrarlanmaz.
+3. **Orta abone hatırlatması:** en şaşırtıcı anın hemen ardından (~%60–70) hem ekranda animasyonlu "Abone ol" hem seste "Her gün tarihten bir ilk: İlkler." İkisi birden; yalnız ekranda olması yetmez.
+4. **YouTube da 17:45'te (TR) çıkar, zamanlanarak.** Doğrudan yayın yapma: 15–17 Ara Shorts'ları 20:35–20:50'de çıktı, Instagram/TikTok ise 17:45'te. Yükleme 17:45'ten önce bitmişse yayın zamanı 17:45 olarak ayarlanır.
+5. **Günde tam 1 Shorts:** aynı güne 2 Shorts koyma, gün atlama (15 Ara'da 2 tane çıktı, 14 Ara'da hiç yoktu). Hazır fazla video varsa ertesi günün 17:45'ine zamanla.
+6. **Konu seçerken insan/hayvan bağı öncelikli** (kedi, köpek, aile, çocuk): abone getiren tek konu tipi bu oldu.
+
+**Teslim öncesi kontrol listesi (her Shorts):** ☐ 45–60 sn ☐ hikâye kalıbı (sorun → kim → dönüm → Sence…?) ☐ ilk kare eylem, soru değil ☐ ~%60–70'te ekran + ses abone hatırlatması ☐ son 5–10 sn'de seste "Sence…?" ☐ açıklamanın ilk satırı aynı soru ☐ YouTube 17:45'e zamanlandı ☐ o gün başka Shorts yok.
+
 ## Güncelleme (13 Ara 2026): asıl sorun kalıp, sadece süre değil
 - Beğeni düşüşü **25–27 Kasım'da** başladı: izlenme günde 2.000–3.800'e çıktı ama beğeni günde 15–25'te kaldı (Ekim–Kasım ortası: 500–1.000 izlenmeye 30–50 beğeni).
 - Bu tarih, videoların **hikâye kalıbından** ("sorun → kim → nasıl çözdü → Sence…?") **bilgi vuruşu kalıbına** ("Bu adam X yaptı!" + birkaç bilgi) geçtiği zamana denk geliyor.
