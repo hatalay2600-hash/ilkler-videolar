@@ -128,3 +128,9 @@ Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
 - Haritalar gerçek dünya verisiyle (`Harita.tsx`): devlet alanları, adım adım çizilen sefer okları, savaş yeri yıldızı.
 - Hareket eden araçlar 3D dron çekimi (`Dron.tsx`), arka plan zengin (bina, ağaç, bulut, dağ).
 - Kullanıcı eksik gördüklerini söyleyecek, o zaman eklenecek.
+
+## Facebook görsel tarzı (18 Ara 2026, kullanıcı kararı)
+- Facebook profilinde boyalı/gerçekçi çizim tarzındaki Reels'ler çok daha fazla izlendi (İlk Köy 60K, İlk Tapınak 58K, Güvercin 54K, İlk Sürü 30K); YouTube'da bu fark yok.
+- Facebook videoları (Türkçe + İngilizce, günde 2, savaş tarihi + "Who Did It First?") bu boyalı, gerçekçi tarzda yapılacak: tablo gibi sahneler + yavaş kamera hareketi, üstüne Halit sesi, köşe anlatıcı, altyazı, gerçek harita/oklar kodla.
+- YouTube/Instagram/TikTok İlkler kod animasyonuyla devam eder.
+- Kapak: ortada büyük başlık + üstte kısa merak cümlesi (Facebook'ta tutan kalıp).
