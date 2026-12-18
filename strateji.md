@@ -137,3 +137,4 @@ Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
 
 ## Gerçekçi arka plan (18 Ara 2026, kullanıcı kararı — bütün oturumlar)
 - Kodla çizilen bütün videolarda arka planlar yapılabilecek en gerçekçi şekilde: dokulu gök ve bulut, puslu uzak plan, dokulu duvar/zemin/ahşap/taş, sahne ışığı ve gölge, pencere ışığı, toz/duman, renk derecelendirme (animasyon-uret skill → Atmosfer.tsx). Leo'nun sade tarzı hariç.
+- (18 Ara 2026, flaş/titreme testi) Videolar HER ZAMAN `--concurrency=1` ile render edilir; dokulu arka planlar önce PNG'ye çevrilip videoda resim olarak kullanılır. `--concurrency=2` ekranı 5 şeride bölüp yanıp söndürüyordu (kullanıcının "flaş" dediği hata).
