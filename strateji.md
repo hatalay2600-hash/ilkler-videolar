@@ -134,3 +134,6 @@ Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
 - Facebook videoları (Türkçe + İngilizce, günde 2, savaş tarihi + "Who Did It First?") bu boyalı, gerçekçi tarzda yapılacak: tablo gibi sahneler + yavaş kamera hareketi, üstüne Halit sesi, köşe anlatıcı, altyazı, gerçek harita/oklar kodla.
 - YouTube/Instagram/TikTok İlkler kod animasyonuyla devam eder.
 - Kapak: ortada büyük başlık + üstte kısa merak cümlesi (Facebook'ta tutan kalıp).
+
+## Gerçekçi arka plan (18 Ara 2026, kullanıcı kararı — bütün oturumlar)
+- Kodla çizilen bütün videolarda arka planlar yapılabilecek en gerçekçi şekilde: dokulu gök ve bulut, puslu uzak plan, dokulu duvar/zemin/ahşap/taş, sahne ışığı ve gölge, pencere ışığı, toz/duman, renk derecelendirme (animasyon-uret skill → Atmosfer.tsx). Leo'nun sade tarzı hariç.
