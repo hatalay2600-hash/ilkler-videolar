@@ -15,16 +15,36 @@ Yeni Shorts hazırlamadan önce bunu oku. Kaynak: YouTube Analytics, Eylül–Ar
   - **Bulanıklık kuralı:** 34 İlki videosunun başı bulanık çıkmıştı. Dikey kareyi büyütüp yataya koymak yasak; her sahne doğrudan 1920x1080 çizilir ve render edilir. Teslimden önce ilk 30 saniyeden 3 kare alınıp keskinlik gözle kontrol edilir.
 - Başarı ölçüsü değişmedi: 1.000 gerçek izlenmede abone (hedef 2+) ve beğeni (hedef 20+). İlk karşılaştırma 20 Ara haftalık kontrolünde.
 
+## Güncelleme (20 Ara 2026, haftalık analiz, veri 17 Ara'ya kadar)
+**Değişen kural — abone hatırlatmasının yeri (17 Ara kuralı 3 ve Kurallar/4'teki "%60–70" yerine, 27 Ara'ya kadar TEST):**
+- Hatırlatma **12.–18. sn arasına** (videonun ~%22–32'si), ilk küçük sürprizin hemen ardına alınır. Ses + ekran birlikte, en fazla 2 sn; sahne durmaz, hikâye altında akmaya devam eder.
+- Neden: iki videonun izleyici eğrisine bakıldı. Gazete (58 sn) ve Protez (56 sn) videolarında %60–70 noktasına izleyicinin yalnızca ~%14–26'sı ulaşıyor; 12.–18. sn'de ise ~%36–50'si hâlâ orada.
+- Ayrıca ikisinde de 32.–37. sn arasında ikinci bir kopuş var: kalan izleyicinin üçte birinden fazlası çıkıyor. Bu, hatırlatmanın önerilen yerine denk geliyor ama sebebin hatırlatma olduğu **kanıtlanmadı** (videoların o saniyesi izlenmedi).
+- **Asıl kayıp 5.–11. sn'de:** izleyicinin yaklaşık yarısı burada gidiyor. Açılış tutuyor, hemen ardından gelen "kim, nerede, ne zaman" anlatımı tutmuyor. Yeni kural: **5.–10. sn arasına ikinci bir olay/sürpriz koy**; tarih, yer ve isim bilgisi tek kısa cümleyi geçmesin, kalanı sonraya kalsın.
+
+**Uzunluk: henüz kanıtlanmadı, kural şimdilik aynı (45–60 sn).**
+
+| 3–17 Ara arası çıkan 21 Shorts | Video | Gerçek izlenme | 1.000'de beğeni | 1.000'de abone | İzlenme % |
+|---|---|---|---|---|---|
+| <35 sn | 10 | 11.100 | 7,3 | 0,27 (3 abone) | 64 |
+| 35–39 sn | 4 | 2.306 | 6,9 | 0,43 (1 abone) | 46 |
+| ≥40 sn | 7 | 4.467 | 9,2 | 0,22 (1 abone) | 34 |
+| (bunun ≥45 sn olanı) | 5 | 3.292 | 10,9 | 0,30 (1 abone) | 35 |
+
+- Ekim–Kasım'daki "45–70 sn = 1.000'de 3,1 abone" sonucu Aralık'ta **tekrarlanmadı** (beklenen ~10 abone, gelen 1). Uzunluk tek başına abone getirmiyor. Beğeni biraz daha iyi ama hedefin (20+) yarısı.
+- 56 sn'lik videolar da 30 sn'likler gibi ortalama ~19 sn izleniyor.
+- 18 Ara'dan sonraki videolar (17 Ara "eylemle açılış" kuralı) henüz veride yok. **27 Ara'da karar:** bu videolarda izlenme %45'e, beğeni 1.000'de 15'e çıkmadıysa süreyi kullanıcıya yeniden sor.
+
 ## Güncelleme (17 Ara 2026, günlük kontrol, kullanıcı: "videolarda uygula") — her yeni Shorts'ta zorunlu
 Veri (7–17 Ara, 13 Shorts): 1.000 gerçek izlenmede 0,28 abone, 7,5 beğeni. Gazete (13 Ara, ~55 sn, hikâye) beğeniyi 10,9'a çıkardı ama 0 abone; izleyicinin çoğu ilk ~19 sn'de çıktı (%34,5 izlenme yüzdesi). En çok abone getiren: evcil kedi (2 abone, %68).
 1. **İlk 3 sn soru DEĞİL, eylem.** Videoyu "Sen…?" / "Sence…?" sorusuyla açma. İlk karede büyük, net bir eylem olsun: kişi + nesne + tepki (sesi kapalı izleyen de anlasın). Seslendirmenin ilk cümlesi de bu eylemi anlatsın ("Johann her hafta haberleri elle kopyalıyordu… ve yetişemiyordu!").
 2. **"Sen…? / Sence…?" sorusu yalnızca iki yerde:** videonun son 5–10 sn'si (seste de sorulur) ve açıklamanın ilk satırı. Başta tekrarlanmaz.
-3. **Orta abone hatırlatması:** en şaşırtıcı anın hemen ardından (~%60–70) hem ekranda animasyonlu "Abone ol" hem seste "Her gün tarihten bir ilk: İlkler." İkisi birden; yalnız ekranda olması yetmez.
+3. **Orta abone hatırlatması:** ~~en şaşırtıcı anın hemen ardından (~%60–70)~~ → 20 Ara'dan itibaren 12.–18. sn (yukarıdaki test); hem ekranda animasyonlu "Abone ol" hem seste "Her gün tarihten bir ilk: İlkler." İkisi birden; yalnız ekranda olması yetmez.
 4. **YouTube da 17:45'te (TR) çıkar, zamanlanarak.** Doğrudan yayın yapma: 15–17 Ara Shorts'ları 20:35–20:50'de çıktı, Instagram/TikTok ise 17:45'te. Yükleme 17:45'ten önce bitmişse yayın zamanı 17:45 olarak ayarlanır.
 5. **Günde tam 1 Shorts:** aynı güne 2 Shorts koyma, gün atlama (15 Ara'da 2 tane çıktı, 14 Ara'da hiç yoktu). Hazır fazla video varsa ertesi günün 17:45'ine zamanla.
 6. **Konu seçerken insan/hayvan bağı öncelikli** (kedi, köpek, aile, çocuk): abone getiren tek konu tipi bu oldu.
 
-**Teslim öncesi kontrol listesi (her Shorts):** ☐ 45–60 sn ☐ hikâye kalıbı (sorun → kim → dönüm → Sence…?) ☐ ilk kare eylem, soru değil ☐ ~%60–70'te ekran + ses abone hatırlatması ☐ son 5–10 sn'de seste "Sence…?" ☐ açıklamanın ilk satırı aynı soru ☐ YouTube 17:45'e zamanlandı ☐ o gün başka Shorts yok.
+**Teslim öncesi kontrol listesi (her Shorts):** ☐ 45–60 sn ☐ hikâye kalıbı (sorun → kim → dönüm → Sence…?) ☐ ilk kare eylem, soru değil ☐ 5.–10. sn'de ikinci sürpriz ☐ 12.–18. sn'de ekran + ses abone hatırlatması (≤2 sn) ☐ son 5–10 sn'de seste "Sence…?" ☐ açıklamanın ilk satırı aynı soru ☐ YouTube 17:45'e zamanlandı ☐ o gün başka Shorts yok.
 
 ## Güncelleme (13 Ara 2026): asıl sorun kalıp, sadece süre değil
 - Beğeni düşüşü **25–27 Kasım'da** başladı: izlenme günde 2.000–3.800'e çıktı ama beğeni günde 15–25'te kaldı (Ekim–Kasım ortası: 500–1.000 izlenmeye 30–50 beğeni).
@@ -60,13 +80,13 @@ Hedefe (1.000'de 2+ abone) ulaşan tek grup 45–70 sn. Kısa video daha çok g�
 2. **Kalıp: hikâye, bilgi vuruşu değil.** Kasım'da 1.000'de 20–40 beğeni getiren yapı:
    1. **Sorun / şaşırtıcı durum (0–3 sn):** kişi + şaşırtıcı eylem + ekranda görünen nesne. Cevap ilk 3 sn'de verilsin ama hikâye bitmesin. Örnek: "Mızrak ucu her darbede kayıp düşüyordu…", "Zürafanın başı kalbinden iki metre yukarıda. Peki eğilip kalkınca neden bayılmaz?"
    2. **Kim, ne denedi (3–20 sn):** tek bir insan, somut adımlar ("Boncuk ustası matkabı azı dişine dayadı").
-   3. **Dönüm noktası / sonuç (20–40 sn):** en şaşırtıcı an burada; abone hatırlatması hemen ardından (kural 4).
+   3. **Dönüm noktası / sonuç (20–40 sn):** en şaşırtıcı an burada (abone hatırlatması artık burada değil, 12.–18. sn'de).
    4. **Neden önemli + "Sence…?" (son 5–10 sn):** izleyiciyi fikir söylemeye çağıran tek soru, seste de sorulsun.
    - Tuttu (açılış): "Bu adam öldükten sonra bile saçına jöle sürdü!" (%72 izlenme yüzdesi)
    - Tutmadı (açılış): "…tuvalette kâğıt kullandı… ama bir kuralı vardı" (%45, merak sonra cevaplanıyor)
    - Tutmadı (kalıp): 30 sn'lik bilgi vuruşunu 40 sn'ye uzatmak (oyun tahtası %34, reçete %49 izlenme yüzdesi).
 3. **Konu: gündelik + komik + insani olanlar kazanıyor.** En iyiler: saç jölesi, okulda sopa yiyen öğrenci, ilk şaka (PIRT), Gılgamış'ı okuyup soyunan adam, öğretmene hediye. Zayıflar: şikâyet, bahane, ilk yazar, papirüs, kadın doktor (önemli ama "kuru" anlatıldı). Önemli bir konu seçersen mutlaka komik/insani açıdan gir.
-4. **Abone çağrısı ve kapanış:** sondaki döngü (loop) kuralı ve "Sıradaki…" teaser'ı korunur, sona ayrıca CTA konmaz. Ortadaki animasyonlu "Abone ol / Takip et" hatırlatması videonun **en şaşırtıcı anının hemen ardına** (~%60–70) konsun ve seste kısa bir cümleyle desteklensin: "Her gün tarihten bir ilk: İlkler." Teaser'da kanal adı geçsin ("Sıradaki ilk…"). Açıklamanın ilk satırı yoruma çeken tek soru olsun. Aralık videolarında yorum ~0.
+4. **Abone çağrısı ve kapanış:** sondaki döngü (loop) kuralı ve "Sıradaki…" teaser'ı korunur, sona ayrıca CTA konmaz. Ortadaki animasyonlu "Abone ol / Takip et" hatırlatması ~~videonun en şaşırtıcı anının hemen ardına (~%60–70)~~ 12.–18. sn'ye (20 Ara testi) konsun ve seste kısa bir cümleyle desteklensin: "Her gün tarihten bir ilk: İlkler." Teaser'da kanal adı geçsin ("Sıradaki ilk…"). Açıklamanın ilk satırı yoruma çeken tek soru olsun. Aralık videolarında yorum ~0.
 5. **Başlık kalıbı:** `Tarihteki İLK X: [tek cümlelik şaşırtıcı detay]! [emoji] #shorts` — iyi çalışıyor, devam.
 6. **Yayın saatleri (TR):** ~~hafta içi 17:00 ve 21:00, hafta sonu 13:00 ve 21:00~~ → 13 Ara'dan itibaren **günde 1, her gün 17:45 (sabit)** (en üstteki KARAR bölümü).
 
@@ -112,6 +132,11 @@ Hedefe (1.000'de 2+ abone) ulaşan tek grup 45–70 sn. Kısa video daha çok g�
 ## Takip ölçüsü
 Haftalık **1.000 gerçek izlenmede abone** sayısı. Şu an ~0,4 (13 Ara). Hedef: 2+. İkinci ölçü: 1.000 gerçek izlenmede beğeni, şu an ~7, hedef 20+ (Kasım seviyesi).
 Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
+
+### Haftalık kontrol (20 Ara 2026, veri 17 Ara'ya kadar)
+- 11–17 Ara: 6.199 gerçek izlenme (önceki hafta 18.379, −%66), 2 abone (önceki 6) → **0,32 / 1.000** (önceki 0,33). Beğeni 33 (önceki 117) → 5,3 / 1.000 (önceki 6,4).
+- Düşüşün bir kısmı daha az videodan (günde 2 → 1), bir kısmı video başına izlenmenin azalmasından: 7–9 Ara videoları 900–3.000, 14–17 Ara videoları 490–740 (yenilerin izlenmesi sürüyor, birebir kıyas değil).
+- En çok abone: evcil kedi (2). Birer abone: doğum günü davetiyesi, reçete, elbise. Saç jölesi yine en çok izlenen, 0 abone.
 
 ### Haftalık kontrol (13 Ara 2026, veri 10 Ara'ya kadar)
 - 4–10 Ara: 18.389 gerçek izlenme (+%12), 6 abone → **0,33 / 1.000** (önceki hafta 0,61; 22–28 Kas 1,2). Beğeni 1.000'de 9,0 → 6,4.
