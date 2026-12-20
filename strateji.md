@@ -20,7 +20,7 @@ Yeni Shorts hazırlamadan önce bunu oku. Kaynak: YouTube Analytics, Eylül–Ar
 - Hatırlatma **12.–18. sn arasına** (videonun ~%22–32'si), ilk küçük sürprizin hemen ardına alınır. Ses + ekran birlikte, en fazla 2 sn; sahne durmaz, hikâye altında akmaya devam eder.
 - Neden: iki videonun izleyici eğrisine bakıldı. Gazete (58 sn) ve Protez (56 sn) videolarında %60–70 noktasına izleyicinin yalnızca ~%14–26'sı ulaşıyor; 12.–18. sn'de ise ~%36–50'si hâlâ orada.
 - Ayrıca ikisinde de 32.–37. sn arasında ikinci bir kopuş var: kalan izleyicinin üçte birinden fazlası çıkıyor. Bu, hatırlatmanın önerilen yerine denk geliyor ama sebebin hatırlatma olduğu **kanıtlanmadı** (videoların o saniyesi izlenmedi).
-- **Asıl kayıp 5.–11. sn'de:** izleyicinin yaklaşık yarısı burada gidiyor. Açılış tutuyor, hemen ardından gelen "kim, nerede, ne zaman" anlatımı tutmuyor. Yeni kural: **5.–10. sn arasına ikinci bir olay/sürpriz koy**; tarih, yer ve isim bilgisi tek kısa cümleyi geçmesin, kalanı sonraya kalsın.
+- **Asıl kayıp 5.–11. sn'de:** izleyicinin yaklaşık yarısı burada gidiyor. İlk 5 sn neredeyse kayıpsız; kopuş hemen ardından geliyor. Muhtemel sebep (videonun kendisi izlenmedi, tahmin): açılıştan sonra "kim, nerede, ne zaman" anlatımına geçilmesi. Denenecek kural: **5.–10. sn arasına ikinci bir olay/sürpriz koy**; tarih, yer ve isim bilgisi tek kısa cümleyi geçmesin, kalanı sonraya kalsın.
 
 **Uzunluk: henüz kanıtlanmadı, kural şimdilik aynı (45–60 sn).**
 
