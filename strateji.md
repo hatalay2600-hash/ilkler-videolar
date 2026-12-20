@@ -141,3 +141,12 @@ Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
 
 ## Filigran (18 Ara 2026, kullanıcı kararı — bütün kanallar, Leo hariç)
 - Hayalet filigran sırayla 2'şer sn döner (yeri her seferinde rastgele değişir, yazı-köşe eşleşmesi sabit değil): "Halit ATALAY" → "ABONE OL" → "TAKİP ET" (İngilizce: SUBSCRIBE / FOLLOW), her seferinde başka boş köşede, yumuşak geçişli. Kanal adı yerine Halit ATALAY. Videonun ortasındaki tek animasyonlu hatırlatma ayrıca kalır.
+
+## YouTube video açıklaması kalıbı (20 Ara 2026, kullanıcı onayladı — bütün YouTube videoları)
+- Kanal adı değişmiyor (Halit ATALAY). Kanal kimliği tartışması sürüyor; şimdilik video açıklamaları bu kalıba geçti.
+- Her açıklama: 1. satır videoya özel tek merak sorusu → videonun kısa hikâyesi/bilgisi (+ varsa kaynak) → sabit imza satırı:
+  "Bu kanalda Lego, el yapımı ürünler ve tarihin ilkleri var — Halit ATALAY"
+- Etiket satırında her videoda #HalitATALAY ilk sırada (+ konu etiketleri, toplam ~7).
+- Videonun içine zorla Lego/tarih köprüsü konmaz; ortak bağ sadece başlık/açıklamadaki "yapmak" dili (Shorts: "nasıl yapılmış", Lego: "yaptım / yapıyorum"). Seri/bölüm zorunlu değil.
+- Kullanıcı: "ne gerekiyorsa ekle/çıkar, YouTube analizlerine göre hareket et" — kalıp vidIQ verisine göre güncellenir (ilk ölçüm: 2 hafta sonra, 3 Oca 2027 civarı).
+- İlk uygulanan video: 1.800 Yıllık Çocuk Mektubu (20 Ara 17:45).
