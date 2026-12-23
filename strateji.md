@@ -10,14 +10,21 @@ Veri (1 Eyl–23 Ara 2026, 134 Shorts, vidIQ):
 - Kare karşılaştırması: **Saç jölesi** (%72) cevabı ilk karede veriyor ("3500 yıllık jöle! öldükten sonra jöle sürdü"), 6 sn tek sahne ve tek kişi. **Masa oyunu** (%34) soruyla açılıyor ("Kurallar nerede?"), 12 sn'de 4 mekân var, karakterler küçük ve ekranın alt üçte birinde, konu 8. sn'de belli oluyor.
 
 Kurallar (her yeni Shorts):
-1. **Başarı ölçüsü (her video için kapı):** izlenme yüzdesi **%60+** ve Studio'da "İzlemeye devam edenler" **%70+**. Abone ve beğeni bunun sonucu. İzlenme sayısı tek başına ölçü değil.
+0. **HEDEF %100 İZLENME (kullanıcı 23 Ara 2026: "%100 yapmaya odaklanarak ilerle, bunu bir daha unutma").** Her Shorts, izleyici sonuna kadar izlesin ve döngüyle başa dönsün diye yapılır: hedef izlenme yüzdesi **%100 ve üstü**. %60 yalnızca alt sınırdır, başarı değildir. Kanalda bunun mümkün olduğunu gösteren videolar: ilnCq6rqWL4 (~53 sn, %94), GtUXG2J8CIw (~45 sn, %127, döngü), ddBpM2dCWiQ (~43 sn, %77), nSK6tbQfpW8 (~50 sn, %75). Bu videolar uzun olmasına rağmen izleyiciyi tuttu.
+   - **Senaryo yazarken:** her cümle "izleyici burada kaydırır mı?" testinden geçer, geçemeyen cümle silinir. Yaklaşık her 5 sn'de yeni bir gösterme/sürpriz olur. Açıklama yapan, tekrar eden ya da "bilgi listesi" olan cümle olmaz.
+   - **Bitiş:** video, son cümle bittiği anda biter. Bitişten sonra kuyruk, logo ya da sessiz kare olmaz. Son cümle ilk cümleye bağlanır (döngü). "Sıradaki…" teaser'ı döngüyü bozuyorsa kısaltılır.
+   - **Süre, tutmaya göre ayarlanır:** hikâye 35 sn'de %100 tutamıyorsa video kısaltılır, uzatılmaz.
+   - **Her video yayından ~2 gün sonra kontrol edilir:** izlenme yüzdesi, "İzlemeye devam edenler" oranı ve izleyici eğrisinde en büyük düşüşün olduğu saniye kaydedilir. Bir sonraki videoda o saniyedeki hatanın tekrarı yasaktır.
+1. **Başarı ölçüsü (her video için kapı):** izlenme yüzdesi **en az %60** (hedef %100, kural 0) ve Studio'da "İzlemeye devam edenler" **%70+**. Abone ve beğeni bunun sonucu. İzlenme sayısı tek başına ölçü değil.
 2. **Açılış = saç jölesi kalıbı:** en şaşırtıcı sonuç ilk karede, büyük yazıyla ve seste ("Bu adam öldükten sonra bile…"). Açılışta soru ve Halit anlatıcı figürü yok. İlk 10 sn'de **tek sahne, tek kişi, mekân değişmez.** Tarih, yer ve isim en fazla 1 kısa cümle, sonraya kalır.
 3. **Karakterler büyük:** ana karakter ekran yüksekliğinin en az yarısı. İlk karede küçük figür ve boş alan olmasın.
 4. **Süre 35–45 sn** (eski "45–60 sn" kuralının yerine). Hikâye kalıbı (sorun → kim → dönüm → "Sence…?") kalır, dolgu atılır. Bir video %60 tutmayı geçerse sonraki benzer videoda 50 sn denenir. Önce tut, sonra uzat.
 5. **Değerlendirme:** bu kalıpla çıkan 7 videodan sonra aynı analiz tekrarlanır (izlenme %, 2.000'i geçen video sayısı, 1.000'de abone/beğeni). Kural o zaman veriye göre güncellenir.
-6. Ölçülemeyen ama olası etken: kanal adı "Halit ATALAY" ve kanalda Lego/oyuncak/tarih karışık olduğu için Shorts izleyicisi kanal sayfasında "İlkler"i görmüyor. Bu durum abone olmayı düşürebilir. Veriyle kanıtlanmadı, karar kullanıcıda.
+6. **Ayrıntı standardı (kullanıcı 23 Ara 2026):** analiz, araştırma ve konu bulma gibi her iş **en ayrıntılı şekilde** yapılır. Bütün videolar ve uygun veri boyutları incelenir, gruplar ve sayılar verilir, video kareleri gerektiğinde açılıp bakılır. Konu önerilerinde her fikir için şunlar yazılır: ilk kare, ilk cümle, 5. sn sürprizi, döngü bitişi ve neden %100 tutabileceği. Yüzeysel özet yazılmaz.
+7. **Yayın ritmi (kullanıcı 21 Ara 2026, "günde 1 / 17:45" kararının yerine; hafızadan aktarıldı):** günde 2 İlkler Shorts, 13:15 ve 17:45 (TR), Instagram, TikTok ve YouTube'da birlikte; ayrıca Pazar günü 1 uzun video.
+8. Ölçülemeyen ama olası etken: kanal adı "Halit ATALAY" ve kanalda Lego/oyuncak/tarih karışık olduğu için Shorts izleyicisi kanal sayfasında "İlkler"i görmüyor. Bu durum abone olmayı düşürebilir. Veriyle kanıtlanmadı, karar kullanıcıda.
 
-## KARAR (13 Ara 2026, kullanıcı): GÜNDE 1 VİDEO — bu bölüm aşağıdaki çelişen kuralların yerine geçer
+## KARAR (13 Ara 2026, kullanıcı): GÜNDE 1 VİDEO (21 Ara: günde 2, 13:15 + 17:45 — ANA KURAL 7) — bu bölüm aşağıdaki çelişen kuralların yerine geçer
 - Kullanıcı: "3 video denedim olmadı, 2 denedim olmadı, 1 deneyelim." Artık **günde tek Shorts**, daha özenli.
 - **Saat (TR): her gün 17:45 — SABİT, değiştirme** (kullanıcı 13 Ara: "21 çok geç, bu saat değişmesin"). Hafta sonu dahil, Çatalhöyük dahil hep 17:45.
 - **Kalıp:** hikâye kalıbı (kural 2) artık **varsayılan**, ~~45–60 sn~~ → **35–45 sn (23 Ara ANA KURAL)**. 2'ye 2 test iptal: günde 1 videoyla 4 gün sürer; Kasım verisi (1.000'de 20–40 beğeni, 3 abone) zaten cevabı veriyor. Kısa bilgi vuruşu kalıbı kullanılmaz.
@@ -61,7 +68,7 @@ Veri (7–17 Ara, 13 Shorts): 1.000 gerçek izlenmede 0,28 abone, 7,5 beğeni. G
 2. **"Sen…? / Sence…?" sorusu yalnızca iki yerde:** videonun son 5–10 sn'si (seste de sorulur) ve açıklamanın ilk satırı. Başta tekrarlanmaz.
 3. **Orta abone hatırlatması:** ~~en şaşırtıcı anın hemen ardından (~%60–70)~~ → 20 Ara'dan itibaren 12.–18. sn (yukarıdaki test); hem ekranda animasyonlu "Abone ol" hem seste "Her gün tarihten bir ilk: İlkler." İkisi birden; yalnız ekranda olması yetmez.
 4. **YouTube da 17:45'te (TR) çıkar, zamanlanarak.** Doğrudan yayın yapma: 15–17 Ara Shorts'ları 20:35–20:50'de çıktı, Instagram/TikTok ise 17:45'te. Yükleme 17:45'ten önce bitmişse yayın zamanı 17:45 olarak ayarlanır.
-5. **Günde tam 1 Shorts:** aynı güne 2 Shorts koyma, gün atlama (15 Ara'da 2 tane çıktı, 14 Ara'da hiç yoktu). Hazır fazla video varsa ertesi günün 17:45'ine zamanla.
+5. ~~**Günde tam 1 Shorts:**~~ (21 Ara: günde 2, ANA KURAL 7) aynı güne 2 Shorts koyma, gün atlama (15 Ara'da 2 tane çıktı, 14 Ara'da hiç yoktu). Hazır fazla video varsa ertesi günün 17:45'ine zamanla.
 6. **Konu seçerken insan/hayvan bağı öncelikli** (kedi, köpek, aile, çocuk): abone getiren tek konu tipi bu oldu.
 
 **Teslim öncesi kontrol listesi (her Shorts):** ☐ 35–45 sn (23 Ara) ☐ hikâye kalıbı (sorun → kim → dönüm → Sence…?) ☐ ilk kare en şaşırtıcı sonuç, büyük yazı, soru değil ☐ ilk 10 sn tek sahne + tek kişi, karakter ekranın yarısı ☐ 5.–10. sn'de ikinci sürpriz ☐ 12.–18. sn'de ekran + ses abone hatırlatması (≤2 sn) ☐ son 5–10 sn'de seste "Sence…?" ☐ açıklamanın ilk satırı aynı soru ☐ YouTube 17:45'e zamanlandı ☐ o gün başka Shorts yok.
