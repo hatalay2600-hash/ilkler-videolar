@@ -2,6 +2,14 @@
 
 Yeni Shorts hazırlamadan önce bunu oku. Kaynak: YouTube Analytics, Eylül–Aralık 2026 (vidIQ, 11 ve 13 Ara 2026).
 
+## YAZI ÜSLUBU (23 Ara 2026, kullanıcı: "ben ol", "tamamen her şeyine ekle")
+Başlık, açıklama, seslendirme metni, sabit yorum ve gönderi yazmadan önce `yapay-zeka-yazi-isaretleri` skill'ini yükle, "Halit'in üslubu" bölümüne göre yaz. Kısa:
+- Kısa, düz, "sen" diliyle, mahalleden biri gibi. Giriş, selam, süslü laf yok. Kesin değilse "büyük ihtimal" / "anlatılana göre" de.
+- Yazım doğru olur, söyleyiş onun kalır. Açıklamada en fazla 1–2 emoji.
+- Halit'in yaşamadığı şeyi yaşamış gibi yazma. "Bence", "ben olsam" serbest.
+- Kanal kuralları (ilk karede sonuç, süre, açıklamanın ilk satırında soru, kaynak ve etiketler) aynen geçerli; üslup yalnız söyleyişi belirler.
+- Yayınlanmış ve zamanlanmış videolara geriye dönük dokunma; sıradaki videodan itibaren uygula.
+
 ## ANA KURAL (23 Ara 2026, kullanıcı onayladı): ölçü TUTMA, süre değil. Bu bölüm aşağıdaki çelişen süre kurallarının yerine geçer
 Veri (1 Eyl–23 Ara 2026, 134 Shorts, vidIQ):
 - **Bin izlenme sınırı Eylül'den beri var.** Her video ilk gün ~1.000–1.200 izlenmelik bir deneme grubuna gösteriliyor, ertesi gün izlenme <15'e düşüyor. 4 ayda yalnızca 12 video 2.000'i geçti. Bunların 10'u <35 sn ve izlenme yüzdesi %65–78. ≥45 sn'lik 77 videonun hiçbiri 2.000'i geçmedi.
