@@ -2,10 +2,25 @@
 
 Yeni Shorts hazırlamadan önce bunu oku. Kaynak: YouTube Analytics, Eylül–Aralık 2026 (vidIQ, 11 ve 13 Ara 2026).
 
+## ANA KURAL (23 Ara 2026, kullanıcı onayladı): ölçü TUTMA, süre değil. Bu bölüm aşağıdaki çelişen süre kurallarının yerine geçer
+Veri (1 Eyl–23 Ara 2026, 134 Shorts, vidIQ):
+- **Bin izlenme sınırı Eylül'den beri var.** Her video ilk gün ~1.000–1.200 izlenmelik bir deneme grubuna gösteriliyor, ertesi gün izlenme <15'e düşüyor. 4 ayda yalnızca 12 video 2.000'i geçti. Bunların 10'u <35 sn ve izlenme yüzdesi %65–78. ≥45 sn'lik 77 videonun hiçbiri 2.000'i geçmedi.
+- **Abone uzunluktan değil tutmadan geliyor.** 40–70 sn videolarda: izlenme %50+ olan 31 video (ort. 30 sn izlenme) 1.000'de **2,42 abone ve 27,8 beğeni** getirdi. %50 altı 9 video (Aralık; ort. 19 sn) 1.000'de 1,05 abone ve 11,5 beğeni getirdi. Aralık'taki 45–60 sn videolar %25–35 izlendi: hem yayılmadı hem abone getirmedi.
+- **Kayıp iki yerde:** (1) ilk saniye: deneme grubunun %40–50'si hemen kaydırıyor (engagedViews/views ≈ %50–60), (2) 5.–11. sn.
+- Kare karşılaştırması: **Saç jölesi** (%72) cevabı ilk karede veriyor ("3500 yıllık jöle! öldükten sonra jöle sürdü"), 6 sn tek sahne ve tek kişi. **Masa oyunu** (%34) soruyla açılıyor ("Kurallar nerede?"), 12 sn'de 4 mekân var, karakterler küçük ve ekranın alt üçte birinde, konu 8. sn'de belli oluyor.
+
+Kurallar (her yeni Shorts):
+1. **Başarı ölçüsü (her video için kapı):** izlenme yüzdesi **%60+** ve Studio'da "İzlemeye devam edenler" **%70+**. Abone ve beğeni bunun sonucu. İzlenme sayısı tek başına ölçü değil.
+2. **Açılış = saç jölesi kalıbı:** en şaşırtıcı sonuç ilk karede, büyük yazıyla ve seste ("Bu adam öldükten sonra bile…"). Açılışta soru ve Halit anlatıcı figürü yok. İlk 10 sn'de **tek sahne, tek kişi, mekân değişmez.** Tarih, yer ve isim en fazla 1 kısa cümle, sonraya kalır.
+3. **Karakterler büyük:** ana karakter ekran yüksekliğinin en az yarısı. İlk karede küçük figür ve boş alan olmasın.
+4. **Süre 35–45 sn** (eski "45–60 sn" kuralının yerine). Hikâye kalıbı (sorun → kim → dönüm → "Sence…?") kalır, dolgu atılır. Bir video %60 tutmayı geçerse sonraki benzer videoda 50 sn denenir. Önce tut, sonra uzat.
+5. **Değerlendirme:** bu kalıpla çıkan 7 videodan sonra aynı analiz tekrarlanır (izlenme %, 2.000'i geçen video sayısı, 1.000'de abone/beğeni). Kural o zaman veriye göre güncellenir.
+6. Ölçülemeyen ama olası etken: kanal adı "Halit ATALAY" ve kanalda Lego/oyuncak/tarih karışık olduğu için Shorts izleyicisi kanal sayfasında "İlkler"i görmüyor. Bu durum abone olmayı düşürebilir. Veriyle kanıtlanmadı, karar kullanıcıda.
+
 ## KARAR (13 Ara 2026, kullanıcı): GÜNDE 1 VİDEO — bu bölüm aşağıdaki çelişen kuralların yerine geçer
 - Kullanıcı: "3 video denedim olmadı, 2 denedim olmadı, 1 deneyelim." Artık **günde tek Shorts**, daha özenli.
 - **Saat (TR): her gün 17:45 — SABİT, değiştirme** (kullanıcı 13 Ara: "21 çok geç, bu saat değişmesin"). Hafta sonu dahil, Çatalhöyük dahil hep 17:45.
-- **Kalıp:** hikâye kalıbı (kural 2) artık **varsayılan**, 45–60 sn. 2'ye 2 test iptal: günde 1 videoyla 4 gün sürer; Kasım verisi (1.000'de 20–40 beğeni, 3 abone) zaten cevabı veriyor. Kısa bilgi vuruşu kalıbı kullanılmaz.
+- **Kalıp:** hikâye kalıbı (kural 2) artık **varsayılan**, ~~45–60 sn~~ → **35–45 sn (23 Ara ANA KURAL)**. 2'ye 2 test iptal: günde 1 videoyla 4 gün sürer; Kasım verisi (1.000'de 20–40 beğeni, 3 abone) zaten cevabı veriyor. Kısa bilgi vuruşu kalıbı kullanılmaz.
 - **Çatalhöyük'te 1 Gün DURDURULDU** (kullanıcı 13 Ara: "Çatalhöyük hikâyesi de olmasın, İlkler nerede kaldıysa oradan devam"). Her gün normal İlkler, konular.md sırasından (sıradaki: İlk gazete). Çatalhöyük Shorts'u ve ondan yapılan haftalık yatay derleme yok.
 - **Oyuncak (toybox) dersi:** eski konuşmasız kutu açma Shorts'ları dilden bağımsız, sessiz izlenince de anlaşılır ve döngüye girdiği için ~10 bine çıkıyordu; kanala bağ kurmadığı için 10 binde kesiliyordu. İlkler'e uyarlanan kısım: **ilk 3 sn sesi kapalı izleyen için de anlaşılır olsun** — ekranda büyük, net bir eylem (kişi + nesne + tepki), yazı tek başına yük taşımasın.
 - **Kanalın iki hattı (kullanıcının asıl planı, 13 Ara):** Shorts = İlkler (bilgi aktarma). **Uzun videolar = Lego / blok setler ve el yapımı ürünler**: kullanıcı kendisi çeker, Claude başlık, açıklama, kapak ve yayın planını hazırlar. Uzun video büyümesi aramadan gelir: başlıkta set adı + model kodu + "nasıl yapılır / yapımı", markette kampanya dönemine denk getir. İki hat ayrı ölçülür (Shorts: 1.000'de abone/beğeni; uzun: arama trafiği, izlenme süresi). İlkler'in uzun/yatay derlemeleri bu hattın yerini almaz.
@@ -49,7 +64,7 @@ Veri (7–17 Ara, 13 Shorts): 1.000 gerçek izlenmede 0,28 abone, 7,5 beğeni. G
 5. **Günde tam 1 Shorts:** aynı güne 2 Shorts koyma, gün atlama (15 Ara'da 2 tane çıktı, 14 Ara'da hiç yoktu). Hazır fazla video varsa ertesi günün 17:45'ine zamanla.
 6. **Konu seçerken insan/hayvan bağı öncelikli** (kedi, köpek, aile, çocuk): abone getiren tek konu tipi bu oldu.
 
-**Teslim öncesi kontrol listesi (her Shorts):** ☐ 45–60 sn ☐ hikâye kalıbı (sorun → kim → dönüm → Sence…?) ☐ ilk kare eylem, soru değil ☐ 5.–10. sn'de ikinci sürpriz ☐ 12.–18. sn'de ekran + ses abone hatırlatması (≤2 sn) ☐ son 5–10 sn'de seste "Sence…?" ☐ açıklamanın ilk satırı aynı soru ☐ YouTube 17:45'e zamanlandı ☐ o gün başka Shorts yok.
+**Teslim öncesi kontrol listesi (her Shorts):** ☐ 35–45 sn (23 Ara) ☐ hikâye kalıbı (sorun → kim → dönüm → Sence…?) ☐ ilk kare en şaşırtıcı sonuç, büyük yazı, soru değil ☐ ilk 10 sn tek sahne + tek kişi, karakter ekranın yarısı ☐ 5.–10. sn'de ikinci sürpriz ☐ 12.–18. sn'de ekran + ses abone hatırlatması (≤2 sn) ☐ son 5–10 sn'de seste "Sence…?" ☐ açıklamanın ilk satırı aynı soru ☐ YouTube 17:45'e zamanlandı ☐ o gün başka Shorts yok.
 
 ## Güncelleme (13 Ara 2026): asıl sorun kalıp, sadece süre değil
 - Beğeni düşüşü **25–27 Kasım'da** başladı: izlenme günde 2.000–3.800'e çıktı ama beğeni günde 15–25'te kaldı (Ekim–Kasım ortası: 500–1.000 izlenmeye 30–50 beğeni).
@@ -81,7 +96,7 @@ Hedefe (1.000'de 2+ abone) ulaşan tek grup 45–70 sn. Kısa video daha çok g�
 | 45 sn+ (Ekim, 1,5–2,5 dk) | 2,2 | 44,7 |
 
 ## Kurallar
-1. **Uzunluk: 45–60 sn** (13 Ara'da 40–50'den güncellendi). 35 sn'nin altına inme. 60 sn'yi geçme (Ekim'deki 2 dk'lık videolar az dağıtıldı). Süre, metni şişirerek değil hikâyenin adımlarıyla dolsun (kural 2).
+1. ~~**Uzunluk: 45–60 sn** (13 Ara'da 40–50'den güncellendi).~~ → 23 Ara: **35–45 sn**, ölçü tutma (%60+), en üstteki ANA KURAL. 35 sn'nin altına inme. 60 sn'yi geçme (Ekim'deki 2 dk'lık videolar az dağıtıldı). Süre, metni şişirerek değil hikâyenin adımlarıyla dolsun (kural 2).
 2. **Kalıp: hikâye, bilgi vuruşu değil.** Kasım'da 1.000'de 20–40 beğeni getiren yapı:
    1. **Sorun / şaşırtıcı durum (0–3 sn):** kişi + şaşırtıcı eylem + ekranda görünen nesne. Cevap ilk 3 sn'de verilsin ama hikâye bitmesin. Örnek: "Mızrak ucu her darbede kayıp düşüyordu…", "Zürafanın başı kalbinden iki metre yukarıda. Peki eğilip kalkınca neden bayılmaz?"
    2. **Kim, ne denedi (3–20 sn):** tek bir insan, somut adımlar ("Boncuk ustası matkabı azı dişine dayadı").
