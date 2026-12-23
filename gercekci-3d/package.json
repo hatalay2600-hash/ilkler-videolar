@@ -1,0 +1,10 @@
+{
+ "name": "gercekci-3d",
+ "private": true,
+ "dependencies": {
+  "three": "0.188.0",
+  "three-mesh-bvh": "0.10.1",
+  "puppeteer-core": "26.3.0",
+  "esbuild": "0.28.2"
+ }
+}

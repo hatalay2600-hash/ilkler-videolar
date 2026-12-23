@@ -13,6 +13,11 @@ Yeni Shorts hazırlamadan önce bunu oku. Kaynak: YouTube Analytics, Eylül–Ar
   - Yayın: **her Pazar 17:45**, Lego uzun videolarıyla aynı hatta, onların yerine geçmez.
   - İçerik: o haftanın 7 İlkler Shorts'u **yatay (1920x1080) olarak yeniden çizilir** ve tek, birbirine bağlı bir yolculuk hâline getirilir. Yeni ElevenLabs sesi yok; Shorts seslerinin aynısı kullanılır. Bölüm geçişlerinde kısa başlık kartı ve Halit köşe anlatıcı olur.
   - **Bulanıklık kuralı:** 34 İlki videosunun başı bulanık çıkmıştı. Dikey kareyi büyütüp yataya koymak yasak; her sahne doğrudan 1920x1080 çizilir ve render edilir. Teslimden önce ilk 30 saniyeden 3 kare alınıp keskinlik gözle kontrol edilir.
+  - **Gerçekçi 3D sahneler (kullanıcı 23 Ara 2026):** Pazar yatay videosunda gerçekçi 3D stil (insan + tilki + Göbeklitepe) kullanılır; videoyu İlkler YouTube sohbeti yapar. Sistem hazır: `gercekci-3d/` (önce README.md). Kredi harcamaz.
+    - Render yavaş (10 sn ≈ 1–1,5 saat), bu yüzden videonun tamamı değil: **ilk ~10 sn açılış + konuya uyan 1–3 kısa ara çekim** 3D, kalanı normal animasyon. İlk hafta hazır 4 çekim (dron, yüz, tilki, geniş) yeter.
+    - 3D render'ı Pazar'a bırakma; en geç Cumartesi arka planda başlat, kareler kaldığı yerden sürer.
+    - Sahne Göbeklitepe'dir (yaklaşık MÖ 9500): başka yer/dönem anlatılırken o dönemmiş gibi gösterme; açılışta "her şeyin başladığı yer" gibi kullan.
+    - Doğrudan 1920x1080 çiz. Tilki görünen videonun açıklamasına README'deki lisans satırını ekle.
 - Başarı ölçüsü değişmedi: 1.000 gerçek izlenmede abone (hedef 2+) ve beğeni (hedef 20+). İlk karşılaştırma 20 Ara haftalık kontrolünde.
 
 ## Güncelleme (20 Ara 2026, haftalık analiz, veri 17 Ara'ya kadar)
