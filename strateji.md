@@ -42,7 +42,7 @@ Kurallar (her yeni Shorts):
 - Ayrıca ikisinde de 32.–37. sn arasında ikinci bir kopuş var: kalan izleyicinin üçte birinden fazlası çıkıyor. Bu, hatırlatmanın önerilen yerine denk geliyor ama sebebin hatırlatma olduğu **kanıtlanmadı** (videoların o saniyesi izlenmedi).
 - **Asıl kayıp 5.–11. sn'de:** izleyicinin yaklaşık yarısı burada gidiyor. İlk 5 sn neredeyse kayıpsız; kopuş hemen ardından geliyor. Muhtemel sebep (videonun kendisi izlenmedi, tahmin): açılıştan sonra "kim, nerede, ne zaman" anlatımına geçilmesi. Denenecek kural: **5.–10. sn arasına ikinci bir olay/sürpriz koy**; tarih, yer ve isim bilgisi tek kısa cümleyi geçmesin, kalanı sonraya kalsın.
 
-**Uzunluk: henüz kanıtlanmadı, kural şimdilik aynı (45–60 sn).**
+**Uzunluk:** ~~henüz kanıtlanmadı, kural şimdilik aynı (45–60 sn)~~ → 23 Ara ANA KURAL: 35–45 sn, ölçü tutma (%60+).
 
 | 3–17 Ara arası çıkan 21 Shorts | Video | Gerçek izlenme | 1.000'de beğeni | 1.000'de abone | İzlenme % |
 |---|---|---|---|---|---|
