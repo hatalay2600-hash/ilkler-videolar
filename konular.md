@@ -40,6 +40,8 @@ Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış ku
 - Lego'nun yangını (Godtfred 1924, patent 1958) — 25 Ara 17:45
 - İlk metal matkap (Badari, 5.300 yıl) — 26 Ara 13:15
 - İlk ameliyat (Borneo, Liang Tebo, 31.000 yıl) — 26 Ara 17:45
+- İlk ninni (Babil, BM 122691) — 27 Ara 13:15
+- İlk pantolon (Turfan, Yanghai) — 27 Ara 17:45
 - Sıradaki planlanan: İlk gazete (Acta Diurna / Relation 1605) — doğrula
 - Eski dönem (vidIQ öncesi, elle yüklenen): ilk bira, ilk tekerlek, ilk at binme, ilk taş alet, el baltası, ilk mumya, ilk altın
 
