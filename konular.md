@@ -35,6 +35,11 @@ Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış ku
 - İlk gülen surat (Karkamış testisi, Gaziantep) — 11 Ara 20:00
 - İlk dünya haritası (Babil, Imago Mundi) — 12 Ara 13:00
 - İlk CV (Leonardo'nun Sforza mektubu) — 12 Ara 20:00
+- İlk çorap (V&A, Mısır, iki parmaklı) — 24 Ara 17:45
+- İlk gözlük (Pisa 1286, Alessandro della Spina, Treviso freski 1352) — 25 Ara 13:15
+- Lego'nun yangını (Godtfred 1924, patent 1958) — 25 Ara 17:45
+- İlk metal matkap (Badari, 5.300 yıl) — 26 Ara 13:15
+- İlk ameliyat (Borneo, Liang Tebo, 31.000 yıl) — 26 Ara 17:45
 - Sıradaki planlanan: İlk gazete (Acta Diurna / Relation 1605) — doğrula
 - Eski dönem (vidIQ öncesi, elle yüklenen): ilk bira, ilk tekerlek, ilk at binme, ilk taş alet, el baltası, ilk mumya, ilk altın
 
