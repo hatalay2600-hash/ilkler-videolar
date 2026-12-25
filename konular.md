@@ -42,6 +42,10 @@ Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış ku
 - İlk ameliyat (Borneo, Liang Tebo, 31.000 yıl) — 26 Ara 17:45
 - İlk ninni (Babil, BM 122691) — 27 Ara 13:15
 - İlk pantolon (Turfan, Yanghai) — 27 Ara 17:45
+- İlk balon yolcusu koyun (Versay 1783, Montgolfier) — 28 Ara 13:15
+- Fotoğraftaki ilk insan (Boulevard du Temple 1838, Daguerre) — 28 Ara 17:45
+- İlk otomat (Heron, kutsal su makinesi) — 29 Ara 13:15
+- Alfabeyle ilk cümle (Lakiş tarağı, bit) — 29 Ara 17:45
 - Sıradaki planlanan: İlk gazete (Acta Diurna / Relation 1605) — doğrula
 - Eski dönem (vidIQ öncesi, elle yüklenen): ilk bira, ilk tekerlek, ilk at binme, ilk taş alet, el baltası, ilk mumya, ilk altın
 
