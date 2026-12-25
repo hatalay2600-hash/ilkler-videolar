@@ -43,10 +43,10 @@ export const Video: React.FC = () => {
   return (
     <AbsoluteFill style={{background: '#0c1024'}}>
       <SahneAlani>
-        <S f={f} bas={0} son={R(1) + 14} gecis="yok" a={[{f: 0, x: 620, y: 700, s: 1.16}, {f: K(0, 5), x: 640, y: 800, s: 1.22}, {f: R(1) + 14, x: 640, y: 880, s: 1.3}]}>
-          <Mekan ad="kule" /><Svg><Kar f={f} /><Top f={f} x={DX} y={inis(0, R(1), 420, 860)} r={150} /><Kisi k={HAL} id="h1" f={f} x={400} olc={1.1} ad={[[0, 'isaret', 'saskin'], [T(0, 5), 'omuz', 'saskin']]} /></Svg>
+        <S f={f} bas={0} son={R(1) + 14} gecis="yok" a={[P(0, 600, 1.14), P(K(0, 5), 620, 1.2), P(R(1) + 14, 625, 1.28)]}>
+          <Mekan ad="kule" /><Svg><Kar f={f} /><Top f={f} x={DX} y={inis(0, R(1), 610, 900)} r={150} /><Kisi k={HAL} id="h1" f={f} x={400} olc={1.1} ad={[[0, 'isaret', 'saskin'], [T(0, 5), 'omuz', 'saskin']]} /></Svg>
         </S>
-        <S f={f} bas={R(1)} son={R(2) + 14} gecis="whip" a={[{f: R(1), x: 560, y: 820, s: 1.12}, {f: R(2) + 14, x: 560, y: 760, s: 1.24}]}>
+        <S f={f} bas={R(1)} son={R(2) + 14} gecis="whip" a={[P(R(1), 540, 1.13), P(R(2) + 14, 550, 1.22)]}>
           <Mekan ad="meydan" /><Svg><Kalabalik f={f} id="a" /><Kar f={f} /><Kisi k={H[0]} id="b1" f={f} x={330} olc={0.98} ad={[[0, 'salla', 'gulumse']]} /><Kisi k={H[1]} id="b2" f={f} x={620} olc={0.94} ad={[[0, 'yan', 'gulumse']]} /></Svg>
         </S>
         <S f={f} bas={R(2)} son={kul + 6} gecis="iris" a={[{f: R(2), x: 560, y: 700, s: 1.14}, {f: kul + 6, x: 560, y: 720, s: 1.22}]}>
@@ -59,8 +59,8 @@ export const Video: React.FC = () => {
           <Mekan ad="meydan" /><Svg><Kar f={f} /><Kisi k={POLIS} id="p1" f={f} x={390} olc={1.12} ad={[[0, 'bel', 'kizgin'], [T(3, 1), 'isaret', 'kizgin']]} />
             {(() => { const s = interpolate(f, [R(3) + 3, R(3) + 10, R(3) + 14], [0, 1.1, 1], sin), u = ip(f, [K(3, 2), K(3, 2) + 9], [0, 1]); return <g transform={`translate(770 1030) scale(${s})`}><rect x={-12} y={150} width={24} height={330} fill="#8a5a2c" stroke="#111" strokeWidth={6} /><circle r={176} fill="#fff" stroke="#111" strokeWidth={8} /><Roket x={6} y={-6} s={0.82} /><circle r={156} fill="none" stroke="#e1261c" strokeWidth={32} strokeDasharray={1} strokeDashoffset={1 - u} pathLength={1} /><path d={`M-110 -110 L${-110 + 220 * u} ${-110 + 220 * u}`} stroke="#e1261c" strokeWidth={32} opacity={u > 0.05 ? 1 : 0} /></g>; })()}</Svg>
         </S>
-        <S f={f} bas={R(4)} son={R(5) + 14} gecis="whip" a={[P(R(4), 560, 1.18), {f: o4, x: 620, y: 860, s: 1.18}, {f: R(5) + 14, x: 650, y: 860, s: 1.28}]}>
-          <Mekan ad="kule" /><Svg><Kar f={f} /><Top f={f} x={DX} y={inis(o4 - 4, R(5) + 10, 60, 740)} r={150} /><Kisi k={OCHS} id="o1" f={f} x={400} olc={1.12} ad={[[0, 'gogus', 'gulumse'], [T(4, 4), 'isaret', 'sinsi'], [T(4, 8), 'iki_el_ac', 'kahkaha']]} /></Svg>
+        <S f={f} bas={R(4)} son={R(5) + 14} gecis="whip" a={[P(R(4), 560, 1.18), P(o4, 610, 1.18), P(R(5) + 14, 625, 1.24)]}>
+          <Mekan ad="kule" /><Svg><Kar f={f} /><Top f={f} x={DX} y={inis(o4 - 4, R(5) + 10, 240, 800)} r={150} /><Kisi k={OCHS} id="o1" f={f} x={400} olc={1.12} ad={[[0, 'gogus', 'gulumse'], [T(4, 4), 'isaret', 'sinsi'], [T(4, 8), 'iki_el_ac', 'kahkaha']]} /></Svg>
         </S>
         <S f={f} bas={R(5)} son={R(6) + 14} gecis="iris" a={[P(R(5), 600, 1.16), P(R(6) + 14, 640, 1.34)]}>
           <Mekan ad="demirci" /><Svg><Top f={f} x={861} y={1095} r={158} don={Math.sin(f * 0.06) * 3} /><Kisi k={STARR} id="t1" f={f} x={440} olc={1.1} ad={[[0, 'isaret', 'gulumse'], [T(5, 2), 'alin', 'saskin']]} /></Svg>
@@ -71,8 +71,8 @@ export const Video: React.FC = () => {
         <S f={f} bas={R(7)} son={e7 + 14} gecis="whip" a={[P(R(7), 520, 1.18), P(e7 + 14, 560, 1.36)]}>
           <Mekan ad="demirci" /><Svg><Top f={f} x={861} y={1095} r={158} /><Kisi k={STARR} id="t2" f={f} x={490} olc={1.13} ad={[[0, 'salla', 'gulumse'], [T(7, 2), 'gogus', 'kahkaha'], [T(7, 4), 'isaret', 'gulumse']]} /></Svg>
         </S>
-        <S f={f} bas={e7} son={R(8) + 14} gecis="whip" a={[P(e7, 560, 1.16), P(R(8) + 14, 590, 1.28)]}>
-          <Mekan ad="kule" /><Svg><Kar f={f} />{(() => { const ty = inis(e7, R(8) + 14, 480, 860); return <><Ip f={f} x={515} y={1190} ty={ty} /><Top f={f} x={DX} y={ty} r={150} /></>; })()}<Kisi k={H[2]} id="q2" f={f} x={210} olc={1.02} ad={[[0, 'uzat', 'kizgin']]} don={-5 + Math.sin(f * 0.16 + 1) * 3} /><Kisi k={STARR} id="q1" f={f} x={400} olc={1.08} ad={[[0, 'uzat', 'kizgin']]} don={-5 + Math.sin(f * 0.16) * 3} /></Svg>
+        <S f={f} bas={e7} son={R(8) + 14} gecis="whip" a={[P(e7, 500, 1.13), P(R(8) + 14, 510, 1.18)]}>
+          <Mekan ad="kule" /><Svg><Kar f={f} />{(() => { const ty = inis(e7, R(8) + 14, 580, 880); return <><Ip f={f} x={515} y={1190} ty={ty} /><Top f={f} x={DX} y={ty} r={150} /></>; })()}<Kisi k={H[2]} id="q2" f={f} x={210} olc={1.02} ad={[[0, 'uzat', 'kizgin']]} don={-5 + Math.sin(f * 0.16 + 1) * 3} /><Kisi k={STARR} id="q1" f={f} x={400} olc={1.08} ad={[[0, 'uzat', 'kizgin']]} don={-5 + Math.sin(f * 0.16) * 3} /></Svg>
         </S>
         <S f={f} bas={R(8)} son={R(9) + 14} gecis="iris" a={[P(R(8), 540, 1.16), P(K(8, 3), 560, 1.26), P(R(9) + 14, 580, 1.42)]}>
           <Mekan ad="lokanta" /><Svg><Kisi k={GAR1} id="g1" f={f} x={350} olc={1.08} ad={[[0, 'gogus', 'gulumse'], [T(8, 1), 'salla', 'kahkaha']]}><Isikli f={f} t="1908" /></Kisi><Kisi k={GAR2} id="g2" f={f} x={740} olc={1.05} ters ad={[[0, 'uzat', 'gulumse']]}><g transform="scale(-1 1)"><Isikli f={f + 5} t="1908" /></g></Kisi></Svg>
