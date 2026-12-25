@@ -217,3 +217,8 @@ Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
 - Açılışlar videodan videoya farklı olur; "Hmm… Sence", "Bence… Hahaha", "Çünkü bu adam…" kalıpları tekrarlanmaz. Shorts 30 sn civarı.
 - Açıklamada da soru sona gelir.
 - Uzun video yapılırken günlük iki Shorts (13:15 ve 17:45) boş bırakılmaz.
+
+## Uzun video (Pazar 17:45, yalnız YouTube)
+- "Tek Hayatta 12 İlk" (27 Ara) baştan sona Blender ile kodla çizildi; vidIQ/ElevenLabs görsel-video üreticileri kullanılmaz (kullanıcı kararı, 24 Ara).
+- Soruyla ve "Vay be" ile başlanmaz; soru en sonda.
+- Kontrolde bakılacaklar: hareket eden araç/kişinin gölgesi onunla gidiyor mu, pantolon altından ten görünüyor mu, sahnede kişi eksik mi, direk kenarında tarak izi var mı.
