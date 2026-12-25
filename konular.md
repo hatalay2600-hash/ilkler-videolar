@@ -46,6 +46,10 @@ Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış ku
 - Fotoğraftaki ilk insan (Boulevard du Temple 1838, Daguerre) — 28 Ara 17:45
 - İlk otomat (Heron, kutsal su makinesi) — 29 Ara 13:15
 - Alfabeyle ilk cümle (Lakiş tarağı, bit) — 29 Ara 17:45
+- Samoa'nın hiç yaşamadığı gün (30 Aralık 2011) — 30 Ara 13:15
+- En uzun yıl, 445 gün (Sezar, MÖ 46) — 30 Ara 17:45
+- Babil'de yılbaşı, krala tokat (Akitu) — 31 Ara 13:15
+- İlk yılbaşı topu (New York 1907, Jacob Starr) — 31 Ara 17:45
 - Sıradaki planlanan: İlk gazete (Acta Diurna / Relation 1605) — doğrula
 - Eski dönem (vidIQ öncesi, elle yüklenen): ilk bira, ilk tekerlek, ilk at binme, ilk taş alet, el baltası, ilk mumya, ilk altın
 
