@@ -2,6 +2,38 @@
 
 Her hafta en üste yeni bölüm eklenir. Yapmadan önce konular.md'ye bak, kaynakları tek tek doğrula.
 
+## 25 Aralık 2026 — sosyal medya konu analizi (YouTube + Instagram + TikTok, vidIQ)
+
+**Durum: ÖNERİ. Kullanıcı üretimi durdurdu ("devam" deyince başlanacak); konu yönünü henüz onaylamadı.**
+
+### Bizim veri
+- YouTube, son ölçülen 9 Shorts (14–18 Ara civarı, çoğu 55–60 sn): hepsi 1.044–1.162 izlenmede durdu, izlenme %26–34. En çok izlenen 5 (2–8 Ara, 27–30 sn): 3.200–4.800 izlenme, %65–78.
+- Instagram (son 50 Reels): Diş macunu 32.017 (415 kaydetme, 148 paylaşım; bütün kaydetmelerin %90'ı), **Malatya kılıcı 16.459**, sonra 5.396 (şaka). Ortası ~1.500.
+- TikTok: Güvercin neden taş yer 8.555, at binme 2.272, **Malatya kılıcı 2.142**.
+- Soruyla ("Sen/Sence") başlayan 17 Reels ortanca 1.260; 13 Ara öncesi olayla başlayan 31 Reels ortanca 1.860. Tarihleri farklı, kesin kanıt değil ama 24 Ara kuralıyla aynı yönde.
+
+### Türkiye'de tutan 3 kalıp (küçük hesaplar + çizim animasyon)
+1. **"Bildiğin şey öyle değil" (çay, sigara, hafta, şehir adı):** çay Türk geleneği değil 2,1 M (@poyrazaozbek, 6,2 bin takipçi); sigara neden "içilir" 1,3 M (@nasilbulmuslar); Sivaslılara neden yiğido 702 bin (@hicsormadin); Denizli'nin adı 636 bin (@bilgi.shorts, 4,9 bin); hafta neden 7 gün 566 bin (@edgutarih, 5,7 bin); kalorifer civcivler için 74 bin (@icatlarinhikayesi, 3,3 bin).
+2. **"Şu ilde sıradan biri şunu buldu":** Yenikapı 37 gemi 2 M (@bicizimbisoz) + 574 bin + 134 bin; Van'daki kapı 2,5 M (@tanetanetarih); Derinkuyu 1 M (@tarihselwojak0, 21 sn); Maraş pulluk/fil 833 bin (@ufaksenaryo, 8,6 bin); Adana 476 bin; Hitit taşı eşik 222 bin (@konyaarsiv).
+3. **Osmanlı'nın gündelik garipliği (savaş değil):** Tiryakiler Çarşısı 3,3 M (@tas_okur); Fatih'e sığınan düşman oğlu 1,6 M (@tegtarih, 2D); cellatlar neden sağır 1,4 M (@fakirmikrofon); Yerebatan'da evin altından balık 1,2 M IG + 528 bin TikTok (@oncesineydi, TikTok 1,6 bin takipçi).
+- YouTube Türkçe, aralıkta küçük kanallar: 3000 yıllık bal yenir mi 181 bin (78 abone); Katolik rahipler neden sakalsız 160 bin (238 abone); Osmanlı askeri neden kazma götürürdü 123 bin.
+- Uyarı: vidIQ yalnız patlayanları gösterir, aynı kalıpla patlamayanlar görünmez. Türkçe Shorts için "outlier" araması desteklenmiyor. Yenikapı doymuş.
+- Uzak dur: dizi kesiti edit'leri (telif), Atatürk/siyaset tartışması, define işaretleri, uydurma köken hikâyeleri (@sitkikulustur mizah hesabıdır, kaynak alma).
+
+### 10 konu (sırayla; açılış cümlesi olay, soru sonda, 27–35 sn)
+1. **Tavuğun bulduğu yeraltı şehri — Derinkuyu 1963.** "Adamın tavukları evin içinde kayboluyordu." Duvarı yıkınca tünel. ~85 m, ~20.000 kişi. Kaynak: BBC, Atlas Obscura. Tavuk ayrıntısı "anlatılana göre"; adamın adı bilinmiyor.
+2. **Çay bizim geleneğimiz değil.** "Bu çay bardağı bizim sofraya kahveden sonra geldi." 1924 kanun, 1938 ilk hasat, 1947 ilk fabrika Rize. Kaynak: TDV, DergiPark, ÇAYKUR.
+3. **Hitit kralının taşına 45 yıl basan aile — Konya Emirgazi, Karaören.** "Evin eşiğinde bir kral yazısı vardı, kimse bilmiyordu." 2015'te basamak kayboldu, 2020'de öbür yarısı sövede bulundu (Dr. Çiğdem Maner, Koç Üni.).
+4. **3.000 yıllık bal yenir mi?** "Mezardan bal çıktı." Diş macunu gibi denenebilir merak. DOĞRULANMALI: Tutankhamun balı iddiasının gerçek kaynağı; Gürcistan'daki ~5.500 yıllık bal.
+5. **İlk kahvehane — Tahtakale 1554 (Peçevi): Halepli Hakem ve Şamlı Şems.** "İki adam dükkân açtı, padişah sonunda hepsini kapattırdı." IV. Murad 1633.
+6. **Kayseri'de 4.000 yıllık boşanma — Kültepe tabletleri.** "Bu karı koca kil tablete imza atıp ayrıldı." Kaynak: Belleten (Hüseyin Sever), Archaeology dergisi.
+7. **Hafta neden 7 gün.** "Babilliler göğe baktı, yedi tane gezen ışık saydı." DOĞRULANMALI.
+8. **Kalorifer civcivler için yapıldı — Bonnemain, Paris 1770'ler.** DOĞRULANMALI.
+9. **Maraş'ta pulluğa takılan fil kemiği.** DOĞRULANMALI (Gavur Gölü fili, Kahramanmaraş Müzesi).
+10. **Denizli'de deniz yok.** Şehir adları serisinin ilki; tutarsa Sivas, Yozgat... DOĞRULANMALI (Tonguzlu/Lâdik/su bolluğu görüşleri).
+
+### Denenecek hafta (14 Shorts): 6 Anadolu buluntusu, 5 "bildiğin gibi değil", 3 Osmanlı gündelik. Kapakta il adı ya da gündelik eşya. Ölçü: 2.000'i geçen sayısı, izlenme %, IG kaydetme/paylaşma; yayından 4 gün sonra eski konularla kıyas.
+
 ## 20 Aralık 2026
 
 Dayanak: vidIQ outliers (İngilizce tarih Shorts, bu ay): "silah sanılan 5.000 yıllık alet" (18x), "125.000 yıl önce insanlar zaten X yapıyordu" (69x), "Neandertal çocuk" (3,2x). Kanal verisi: abone getirenlerde insan/hayvan bağı öne çıkıyor (kedi 2, doğum günü daveti 1), ama sayılar çok küçük. Türkçe "rising" aramasında yine veri çıkmadı.
