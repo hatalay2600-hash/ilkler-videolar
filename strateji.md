@@ -227,7 +227,7 @@ Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
 - İlk uygulanan video: 1.800 Yıllık Çocuk Mektubu (20 Ara 17:45).
 
 ## Açılış ve soru kuralı (kullanıcı, 24 Ara 2026 — kesin)
-- Video SORUYLA BAŞLAMAZ, "Vay be" denmez. İlk cümle doğrudan olayın kendisi. Soru sadece en son cümlede.
+- Video SORUYLA BAŞLAMAZ, "Vay be" denmez. İlk cümle doğrudan olayın kendisi. İzleyiciye sorulan görüş sorusu sadece en son cümlede (26 Ara: 7.–10. sn'deki merak sorusu ayrıdır, en üstteki MERAK SORUSU bölümü).
 - Açılışlar videodan videoya farklı olur; "Hmm… Sence", "Bence… Hahaha", "Çünkü bu adam…" kalıpları tekrarlanmaz. Shorts 30 sn civarı.
 - Açıklamada da soru sona gelir.
 - Uzun video yapılırken günlük iki Shorts (13:15 ve 17:45) boş bırakılmaz.
