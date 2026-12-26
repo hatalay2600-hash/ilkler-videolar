@@ -10,6 +10,20 @@ Başlık, açıklama, seslendirme metni, sabit yorum ve gönderi yazmadan önce 
 - Kanal kuralları (ilk karede sonuç, süre, açıklamanın ilk satırında soru, kaynak ve etiketler) aynen geçerli; üslup yalnız söyleyişi belirler.
 - Yayınlanmış ve zamanlanmış videolara geriye dönük dokunma; sıradaki videodan itibaren uygula.
 
+## MERAK SORUSU, 7.–10. SANİYE (26 Ara 2026, kullanıcı: bütün sohbetlerde, bütün videolarda)
+İzleyici çoğunlukla 10–15. sn'de çıkıyor. Bu yüzden **7. ile 10. sn arasında, cevabı videonun sonunda verilen TEK bir soru** sorulur.
+- **Belli etme:** "cevabı sonda", "sonuna kadar izle", "birazdan söyleyeceğim", "bekle", geri sayım, "?" kutusu gibi hiçbir işaret yok. Soru, hikâyenin doğal cümlesi gibi geçer ve anlatım durmadan sürer.
+- **Senaryo sondan yazılır:** önce son cümle (cevap) seçilir, sonra ona götüren soru yazılır. Soru somut ve bu hikâyeye özel olur; genel "peki sonra ne oldu?" kullanılmaz.
+- **Cevap erken sızmaz:** kapakta, başlıkta, ilk karede, açıklamada, ekran yazısında ve ara sahnelerde cevap görünmez. İlk karedeki en şaşırtıcı sonuç (ANA KURAL 2) aynen kalır; soru, o sonucun **henüz söylenmeyen** kısmını sorar (nasıl, neden, kim, sonunda ne oldu).
+- **Arada ipucu:** ortada merakı canlı tutan 1 küçük gelişme olur, cevabı vermez.
+- **Cevap son 3–6 sn'de, gerçekten ve net verilir.** Cevapsız ya da kandıran soru yasak. Cevap mümkünse ilk cümleye bağlanır (döngü).
+- **Her videoda farklı söyleyiş.** Aynı soru kalıbı iki videoda üst üste kullanılmaz.
+- **Diğer kurallarla sırası:** 0–7 sn açılış (soru yok, konuya dal) → 7–10 sn merak sorusu → 12–18 sn abone hatırlatması → gelişme → cevap → izleyiciye "Sence…?" sorusu yine en sonda, cevaptan sonra ve tek kısa cümle. 24 Ara'daki "soruyu sona sakla" kuralı izleyiciye sorulan bu görüş sorusu içindir.
+- **Örnek (Bertha Benz):** 0 sn "Bu kadın kocasına bir not bırakıp arabayı aldı gitti." → 8 sn "Yolda yakıt bitti, benzinci diye bir şey de yok. Nereden bulacak?" → son "Eczaneden aldı. O eczane bugün dünyanın ilk benzincisi sayılıyor."
+- **Uzun video:** 7–10. sn'deki soru videonun tamamını taşır, cevap finalde. Her bölümün kendi küçük sorusu da olabilir.
+- **Kontrol:** kelime zamanlarında sorunun başlangıcı 7,0–10,0 sn arasında mı, cevap son 6 sn'de mi, arada sızıyor mu? Tutmuyorsa seslendirmeden ÖNCE metni düzelt (kredi boşa gitmesin). Yayından ~2 gün sonra 5.–11. sn'deki düşüş önceki videolarla karşılaştırılır.
+- Yayınlanmış ve zamanlanmış videolara dokunma; sıradaki yeni videodan itibaren.
+
 ## ANA KURAL (23 Ara 2026, kullanıcı onayladı): ölçü TUTMA, süre değil. Bu bölüm aşağıdaki çelişen süre kurallarının yerine geçer
 Veri (1 Eyl–23 Ara 2026, 134 Shorts, vidIQ):
 - **Bin izlenme sınırı Eylül'den beri var.** Her video ilk gün ~1.000–1.200 izlenmelik bir deneme grubuna gösteriliyor, ertesi gün izlenme <15'e düşüyor. 4 ayda yalnızca 12 video 2.000'i geçti. Bunların 10'u <35 sn ve izlenme yüzdesi %65–78. ≥45 sn'lik 77 videonun hiçbiri 2.000'i geçmedi.
@@ -79,7 +93,7 @@ Veri (7–17 Ara, 13 Shorts): 1.000 gerçek izlenmede 0,28 abone, 7,5 beğeni. G
 5. ~~**Günde tam 1 Shorts:**~~ (21 Ara: günde 2, ANA KURAL 7) aynı güne 2 Shorts koyma, gün atlama (15 Ara'da 2 tane çıktı, 14 Ara'da hiç yoktu). Hazır fazla video varsa ertesi günün 17:45'ine zamanla.
 6. **Konu seçerken insan/hayvan bağı öncelikli** (kedi, köpek, aile, çocuk): abone getiren tek konu tipi bu oldu.
 
-**Teslim öncesi kontrol listesi (her Shorts):** ☐ 35–45 sn (23 Ara) ☐ hikâye kalıbı (sorun → kim → dönüm → Sence…?) ☐ ilk kare en şaşırtıcı sonuç, büyük yazı, soru değil ☐ ilk 10 sn tek sahne + tek kişi, karakter ekranın yarısı ☐ 5.–10. sn'de ikinci sürpriz ☐ 12.–18. sn'de ekran + ses abone hatırlatması (≤2 sn) ☐ son 5–10 sn'de seste "Sence…?" ☐ açıklamanın ilk satırı aynı soru ☐ YouTube 17:45'e zamanlandı ☐ o gün başka Shorts yok.
+**Teslim öncesi kontrol listesi (her Shorts):** ☐ 35–45 sn (23 Ara) ☐ hikâye kalıbı (sorun → kim → dönüm → Sence…?) ☐ ilk kare en şaşırtıcı sonuç, büyük yazı, soru değil ☐ ilk 10 sn tek sahne + tek kişi, karakter ekranın yarısı ☐ 5.–10. sn'de ikinci sürpriz ☐ 7.–10. sn'de merak sorusu, cevabı son 3–6 sn'de, "cevap sonda" denmedi, cevap kapak/başlıkta sızmıyor ☐ 12.–18. sn'de ekran + ses abone hatırlatması (≤2 sn) ☐ son 5–10 sn'de seste "Sence…?" ☐ açıklamanın ilk satırı aynı soru ☐ YouTube 17:45'e zamanlandı ☐ o gün başka Shorts yok.
 
 ## Güncelleme (13 Ara 2026): asıl sorun kalıp, sadece süre değil
 - Beğeni düşüşü **25–27 Kasım'da** başladı: izlenme günde 2.000–3.800'e çıktı ama beğeni günde 15–25'te kaldı (Ekim–Kasım ortası: 500–1.000 izlenmeye 30–50 beğeni).
