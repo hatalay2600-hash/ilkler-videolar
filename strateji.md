@@ -26,12 +26,24 @@ Başlık, açıklama, seslendirme metni, sabit yorum ve gönderi yazmadan önce 
 6. **Hassas konuda avatar yok:** sağlık, hukuk, para ve siyasette hiçbir karakter (Halit dahil) uzman gibi tavsiye vermez. Eski reçete, ameliyat gibi konular yalnız "o zaman böyle yapmışlar" diye anlatılır.
 Zamanlanmış 28–31 Ara Shorts'larına dokunulmadı; 1 Oca'dan itibaren her yeni video.
 
+## KAPAK VE BAŞLIK TEKRARI YASAK (27 Ara 2026, kullanıcı: "kapaklar aynı olmasın, sanki tekrarlanıyor gibi; yazı, prompt, renkler, görseller her videoda değişsin; başlıklar birbirine benzemesin, tekrarlayan kelimeler olmasın") — BÜTÜN KANALLAR
+Tespit: 31 eski kapağın hepsi lacivert zemin + sarı yazı + kırmızı etiket; 22–27 Ara'nın 10 kapağında üstte sarı satır, altında kırmızı satır, altta kırmızı etiket, sağda Halit. 19 Ara–31 Ara başlıklarında "yıl", "ilk", "en eski" dönüp duruyor. **Kasım'daki sabit "lacivert zemin %60 + sarı başlık + kırmızı etiket" kapak formülü KALKTI.**
+1. **Kapak boş sayfadan çizilir.** Eski `Kapak.tsx` kopyalanıp yazısı değiştirilmez. Her videoda düzen, renk, yazı tipi, yazının yeri ve ana görsel birlikte değişir. Sabit köşe etiketi, sabit çerçeve yok.
+2. **Düzenler (son 5 kapakta kullanılan seçilmez):** yakın plan nesne / kesit (yerin altı, evin içi) / boydan kişi / ikiye bölünmüş / kuşbakışı / dev yüz / kalabalık sahne / harita / siluet / neredeyse yazısız.
+3. **Renk konudan gelir** (buz → açık mavi-beyaz, kahve → yeşil-kahve, yangın → siyah-turuncu). Son 5 kapağın renk çifti kullanılmaz. Dikkat çekmesi için zıtlık yüksek kalır; hangi renk olduğu değişir.
+4. **Yazı tipi** son 3 kapaktakinden farklı (Anton, Lilita One, Caveat Brush, Alfa Slab One, Abril Fatface, Bebas Neue, Bangers, Baloo 2… `npm i @fontsource/<ad>`, latin-ext gerekir). En fazla 5 kelime, başlığın aynısı olmaz, cevabı sızdırmaz.
+5. **Halit'in yüzü** 4 kapakta en fazla 1. Diğerlerinde o hikâyenin kişisi ya da nesnesi (yeni karakterler; büyük boy çizim `animasyon-3d/kapak_ciz.py`).
+6. **Başlık:** son 5 videonun başlığında ve kapağında geçen hiçbir anlamlı kelime yeniden kullanılmaz ("ilk", "yıl", "en eski", "tarih" ve büyük sayılar dahil). Cümle yapısı da değişir.
+7. **Aynı kalan:** önemli her şey 3:4 ızgara içinde (y 240–1680), yazı ile yüz kesilmez, sağ üst ve sol alt köşe boş, kapak 3:4 kırpılmış hâliyle de bakılır.
+8. **Zorunlu kontrol:** `python3 kontrol/kapak_kontrol.py kapak.json kapak.png` → "UYGUN" çıkmadan gönderme; yayına giden `--kaydet` ile kaydedilip push edilir. Örnekler: `kapak/ornek/` (yalnız çeşit örneği; hiçbiri tekrar kullanılacak şablon değil, bilgileri doğrulanmadı).
+Yayınlanmış ve 28–31 Ara için zamanlanmış videolara dokunulmaz.
+
 ## YENİ KARAKTERLER — BÜTÜN VİDEOLAR (27 Ara 2026, kullanıcı: "tüm videolar o karakterlerle çıksın")
 - `animasyon-3d/` içindeki 125 karakter (adlar `karakterler.py`, görünüm `sayfalar/*.jpg`) artık videoların **varsayılan insanlarıdır**; Remotion'daki `Insan`/`karakterSeti` figürlerinin yerine geçer. Halit köşe anlatıcısı aynen kalır.
 - **Kurulum:** `bash animasyon-3d/kur.sh`. **Hareket + ağız:** `cd /home/claude/toon && python3 cekim.py plan.json <video>/public/karakter` (kelime zamanı verilince ağız sese uyar; kare ~3-4 sn, bu yüzden çekimleri kısa tut, işi arka planda yürüt). **Remotion:** `animasyon-3d/KareKarakter.tsx`.
 - Çağa uyan karakter seçilir. Arşivde o çağ yoksa (Osmanlı, Selçuklu, Orta Çağ…) `karakterler.py`'ye yeni tarif yazılır, depoya eklenir; bir daha çizilmez. Aynı kişi üst üste iki videoda başrol olmaz, koyu kahve ten yok.
 - Arka plan gerçekçi ve hareketli kalır; karakterin ışığı soldan gelir, sahne ona göre kurulur.
-- **Şimdilik dışında (kullanıcıya soruldu):** Leo'nun kendi kadrosu (Leo, Anne, Biscuit, arkadaşlar) ve başlamış seriler (Dracula, Gazali, Barış Manço) kendi yüzleriyle sürer.
+- **Dışında (kullanıcı 27 Ara 2026 onayladı: "kendi yüzleriyle devam etsin"):** Leo'nun kendi kadrosu (Leo, Anne, Biscuit, arkadaşlar) ve başlamış seriler (Dracula, Gazali, Barış Manço) kendi yüzleriyle sürer.
 
 ## MERAK SORUSU, 7.–10. SANİYE (26 Ara 2026, kullanıcı: bütün sohbetlerde, bütün videolarda)
 İzleyici çoğunlukla 10–15. sn'de çıkıyor. Bu yüzden **7. ile 10. sn arasında, cevabı videonun sonunda verilen TEK bir soru** sorulur.
@@ -131,7 +143,7 @@ Veri (7–17 Ara, 13 Shorts): 1.000 gerçek izlenmede 0,28 abone, 7,5 beğeni. G
 5. ~~**Günde tam 1 Shorts:**~~ (21 Ara: günde 2, ANA KURAL 7) aynı güne 2 Shorts koyma, gün atlama (15 Ara'da 2 tane çıktı, 14 Ara'da hiç yoktu). Hazır fazla video varsa ertesi günün 17:45'ine zamanla.
 6. **Konu seçerken insan/hayvan bağı öncelikli** (kedi, köpek, aile, çocuk): abone getiren tek konu tipi bu oldu.
 
-**Teslim öncesi kontrol listesi (her Shorts):** ☐ sablon_kontrol.py UYGUN dedi (süre, başlık, iskelet, bitiş, donma) ☐ yeni karakterler ☐ ilk kare en şaşırtıcı sonuç, büyük yazı, soru değil ☐ ilk 10 sn tek sahne + tek kişi, karakter ekranın yarısı ☐ 5.–10. sn'de ikinci sürpriz ☐ 7.–10. sn'de merak sorusu, cevabı son 3–6 sn'de, "cevap sonda" denmedi, cevap kapak/başlıkta sızmıyor ☐ 12.–18. sn'de ekran + ses abone hatırlatması (≤2 sn) ☐ bitiş öncekinden farklı ☐ YouTube 17:45'e zamanlandı ☐ o gün başka Shorts yok.
+**Teslim öncesi kontrol listesi (her Shorts):** ☐ kapak_kontrol.py UYGUN dedi (kapak, renk, yazı, başlık kelimeleri) ☐ sablon_kontrol.py UYGUN dedi (süre, başlık, iskelet, bitiş, donma) ☐ yeni karakterler ☐ ilk kare en şaşırtıcı sonuç, büyük yazı, soru değil ☐ ilk 10 sn tek sahne + tek kişi, karakter ekranın yarısı ☐ 5.–10. sn'de ikinci sürpriz ☐ 7.–10. sn'de merak sorusu, cevabı son 3–6 sn'de, "cevap sonda" denmedi, cevap kapak/başlıkta sızmıyor ☐ 12.–18. sn'de ekran + ses abone hatırlatması (≤2 sn) ☐ bitiş öncekinden farklı ☐ YouTube 17:45'e zamanlandı ☐ o gün başka Shorts yok.
 
 ## Güncelleme (13 Ara 2026): asıl sorun kalıp, sadece süre değil
 - Beğeni düşüşü **25–27 Kasım'da** başladı: izlenme günde 2.000–3.800'e çıktı ama beğeni günde 15–25'te kaldı (Ekim–Kasım ortası: 500–1.000 izlenmeye 30–50 beğeni).
@@ -174,7 +186,7 @@ Hedefe (1.000'de 2+ abone) ulaşan tek grup 45–70 sn. Kısa video daha çok g�
    - Tutmadı (kalıp): 30 sn'lik bilgi vuruşunu 40 sn'ye uzatmak (oyun tahtası %34, reçete %49 izlenme yüzdesi).
 3. **Konu: gündelik + komik + insani olanlar kazanıyor.** En iyiler: saç jölesi, okulda sopa yiyen öğrenci, ilk şaka (PIRT), Gılgamış'ı okuyup soyunan adam, öğretmene hediye. Zayıflar: şikâyet, bahane, ilk yazar, papirüs, kadın doktor (önemli ama "kuru" anlatıldı). Önemli bir konu seçersen mutlaka komik/insani açıdan gir.
 4. **Abone çağrısı ve kapanış:** sondaki döngü (loop) kuralı ve "Sıradaki…" teaser'ı korunur, sona ayrıca CTA konmaz. Ortadaki animasyonlu "Abone ol / Takip et" hatırlatması ~~videonun en şaşırtıcı anının hemen ardına (~%60–70)~~ 12.–18. sn'ye (20 Ara testi) konsun ve seste kısa bir cümleyle desteklensin: "Her gün tarihten bir ilk: İlkler." Teaser'da kanal adı geçsin ("Sıradaki ilk…"). Açıklamanın ilk satırı yoruma çeken tek soru olsun. Aralık videolarında yorum ~0.
-5. **Başlık kalıbı:** `Tarihteki İLK X: [tek cümlelik şaşırtıcı detay]! [emoji] #shorts` — iyi çalışıyor, devam.
+5. ~~**Başlık kalıbı:** `Tarihteki İLK X: …`~~ KALKTI (27 Ara, KAPAK VE BAŞLIK TEKRARI YASAK 6): sabit başlık kalıbı yok.
 6. **Yayın saatleri (TR):** ~~hafta içi 17:00 ve 21:00, hafta sonu 13:00 ve 21:00~~ → 13 Ara'dan itibaren **günde 1, her gün 17:45 (sabit)** (en üstteki KARAR bölümü).
 
 ## Test planı (13 Ara'dan itibaren) — İPTAL (günde 1 video kararı; hikâye kalıbı varsayılan)
@@ -245,7 +257,7 @@ Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
 - Facebook profilinde boyalı/gerçekçi çizim tarzındaki Reels'ler çok daha fazla izlendi (İlk Köy 60K, İlk Tapınak 58K, Güvercin 54K, İlk Sürü 30K); YouTube'da bu fark yok.
 - Facebook videoları (Türkçe + İngilizce, günde 2, savaş tarihi + "Who Did It First?") bu boyalı, gerçekçi tarzda yapılacak: tablo gibi sahneler + yavaş kamera hareketi, üstüne Halit sesi, köşe anlatıcı, altyazı, gerçek harita/oklar kodla.
 - YouTube/Instagram/TikTok İlkler kod animasyonuyla devam eder.
-- Kapak: ortada büyük başlık + üstte kısa merak cümlesi (Facebook'ta tutan kalıp).
+- Kapak: sabit kalıp yok (27 Ara, KAPAK VE BAŞLIK TEKRARI YASAK).
 
 ## Gerçekçi arka plan (18 Ara 2026, kullanıcı kararı — bütün oturumlar)
 - Kodla çizilen bütün videolarda arka planlar yapılabilecek en gerçekçi şekilde: dokulu gök ve bulut, puslu uzak plan, dokulu duvar/zemin/ahşap/taş, sahne ışığı ve gölge, pencere ışığı, toz/duman, renk derecelendirme (animasyon-uret skill → Atmosfer.tsx). Leo'nun sade tarzı hariç.
