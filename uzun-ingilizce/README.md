@@ -4,3 +4,5 @@
    - Bağ: elden ele geçen ateş. Merak sorusu ~9. sn "Who do you give it to?", cevap finalde.
    - Yapım: bölüm bölüm (3-9 dk), her bölüm ayrı video olabilir; sonunda birleşir. ~49.000 karakter ses.
    - Kanal kararı kullanıcıda (Türkçe kanala koymama önerildi).
+
+**27 Ara, kullanıcı: "11 dakikalık bölümler yap".** 63 dk'lık film 6 bölüm oldu (11:14, 11:42, 10:22, 10:50, 12:03, 11:21; toplam ~67,5 dk). Dağılım `alti_bolum.py`, 1. bölümün tam metni `bolum1.md`. Ses/görüntü başlamadı.
