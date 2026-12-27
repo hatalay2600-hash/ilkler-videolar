@@ -286,3 +286,11 @@ Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
 - "Tek Hayatta 12 İlk" (27 Ara) baştan sona Blender ile kodla çizildi; vidIQ/ElevenLabs görsel-video üreticileri kullanılmaz (kullanıcı kararı, 24 Ara).
 - Soruyla ve "Vay be" ile başlanmaz; soru en sonda.
 - Kontrolde bakılacaklar: hareket eden araç/kişinin gölgesi onunla gidiyor mu, pantolon altından ten görünüyor mu, sahnede kişi eksik mi, direk kenarında tarak izi var mı.
+
+## GLOBALE AÇILMA ANALİZİ (27 Ara 2026) — ÖNERİ, KULLANICI HENÜZ ONAYLAMADI, uygulama
+- **Ülke verisi (1 Eyl–26 Ara, vidIQ):** 207.822 izlenmenin %90'ı Türkiye, %6 Azerbaycan, %2 Almanya, %0,55 ABD. Uzun videolarda yurt dışı %1'in altında.
+- **Sözsüz video sınırı aşıyor:** toybox Short'u 3VRp4GgRP8A'da (sözsüz) ülkesi listelenen 10.262 izlenmenin %51'i yurt dışı (ABD 863, Endonezya 726, Brezilya 646); tutma ABD %62, Türkiye %60. İlkler'de tek istisna Dünya Haritası (swq4eMxnKWQ): 925 izlenmenin 500'ü ABD, ama tutma %38.
+- **Dublaj:** YouTube otomatik dublaj Türkçe→yalnız İngilizce destekliyor (support 15569972); telefondan açılır. Kendi İngilizce sesini eklemek gelişmiş özellik + bilgisayar ister. Ekrandaki Türkçe yazı dublajla değişmez.
+- **Örnekler:** Ruhi Çenet (tek ana kanal + 18 dil sesi; ana kanal 20,4 M); TimeSaverShorts (TR, İngilizce, 245 bin abone, 18–24 sn, "Why do coins have ridged edges" 4,9 M); **uyarı:** Zero Chill History (TR, İngilizce animasyon tarih, bizim biçimin aynısı) Aralık'taki 14 tarih videosu 127–1.476 izlenme. İngilizce tek başına 1.000 duvarını aşmıyor.
+- Küçük kanallarda tutan kalıp: "nasıl yaptılar, dene-bozul" (Romalıların şarap presi 872 bin, 14,5 bin abone; tereyağının bulunuşu 76 bin, 1,6 bin abone).
+- **Öneri:** kanal Türkçe kalır; haftada 14 Shorts'un 3'ü 4 hafta boyunca sözsüz "nasıl yapılmış" (20–25 sn, yazısız, gerçek ses efektleri) + otomatik İngilizce dublaj açık. Başarı: yurt dışı payı %40+, tutma %60+, izlenme 2.000+. Tutmazsa bırakılır, tutarsa ayrı İngilizce kanal konuşulur.
