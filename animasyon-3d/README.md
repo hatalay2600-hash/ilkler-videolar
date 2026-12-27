@@ -19,3 +19,6 @@ Kadın ve çocuk kişi yok, uzun saç yok, ağız sese göre oynamıyor (genel k
 
 ## Çizgi film görünümü (27 Ara 2026, DENEME — onay bekliyor)
 Aynı 3D karakter, elle çizilmiş gibi: düz boya + iki ton gölge + mürekkep çizgi, 12 fps. `cizgi.py` (`kur`, `goz_isik`, `ham`, `boya`), `cz_arsiv.py` hareketleri çizer (~8 sn/kare, 3D'nin yarısı kadar kare), `sahneler_cz.py` arka planlar, `cz_birlestir.py` video. Görünüm: `ornek/cizgi-uc-kisi.jpg`. `pip install OpenEXR` gerekir.
+
+## Anime görünümü (27 Ara 2026, DENEME — onay bekliyor; kullanıcı çizgi tarzı beğendi, "biraz daha anime" istedi)
+`anime.py`: `Anime(T=ANIME|ANIME_K, ...)`; gövde/iskelet aynı, kafa özel, göz-kaş-burun-ağız yüzeye oturan 2B çizim (`ciz_yuz`; ağız `ac,o,gul,genis` ile sürülür, sese bağlamaya uygun). Kişiler `an_dene.py` KIS: usta (erkek), kiz (kadın). Arşiv `arsiv_an/` (12 fps, 620x900): usta yuru/selam/konus, kiz yuru/sasir/gul/selam. Yürüme 24 px/kare. `an_gok.py` anime gökyüzü, `an_birlestir.py` video. Görünüm: `ornek/anime.jpg`.

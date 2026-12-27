@@ -52,8 +52,8 @@ cizgi.kur((.75,.85,-.95) if q=='carsi' else (-.85,.75,-.75),duz=False)
 n_=0
 for o in bpy.data.objects:
     if o.type=='MESH': n_+=1; o.pass_index=n_%250+1
-cizgi.ham('/tmp/bg.exr',w*2,h*2); a,_=cizgi.boya('/tmp/bg.exr',2,kal=.62,golge=(.62,.55,.72) if q=='carsi' else (.66,.52,.66),icz=.25)
-cizgi.cv2.imwrite(sys.argv[5],a)
+cizgi.ham('/tmp/bg.exr',w*2,h*2); a,_=cizgi.boya('/tmp/bg.exr',2,kal=.5,golge=(.62,.55,.72) if q=='carsi' else (.66,.52,.66),icz=.25)
+cizgi.cv2.imwrite(sys.argv[5],a); cizgi.cv2.imwrite(sys.argv[5].replace('.png','_a.png'),a)
 
 
 import cv2

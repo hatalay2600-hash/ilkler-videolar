@@ -101,9 +101,9 @@ class Kisi:
         return n/np.maximum(np.linalg.norm(n,axis=1),1e-9)[:,None]
     def giysi(s,ad,Fq,of,m,sub=2,sol=.006,duz=6,extra=None):
         """helper yuzeyinden kiyafet: disari kaydir, yumusat. Yuz secimi ilk (standart) kisiden alinir, kenarlar duzgun kalsin"""
-        Fq=Kisi.SEC.setdefault(ad,Fq)
+        Fq=Kisi.SEC.setdefault((ad,(getattr(s,'T_',None) or {}).get('tip','')),Fq)
         u=np.unique(np.array(Fq)); mp=-np.ones(len(V),int); mp[u]=np.arange(len(u)); G=[[mp[i] for i in f] for f in Fq]; X=s.R[u].copy()
-        N=s._nrm(X,G); X=X+N*(of(X) if callable(of) else of)[:,None] if callable(of) else X+N*of
+        N=s._nrm(X,G); ks=(getattr(s,'T_',None) or {}).get('giysi',1.); X=X+N*ks*of(X)[:,None] if callable(of) else X+N*of*ks
         ed=set(); cn={}
         for f in G:
             for k in range(len(f)): e=tuple(sorted((f[k],f[k-1]))); cn[e]=cn.get(e,0)+1
@@ -111,6 +111,10 @@ class Kisi:
         for _ in range(duz):
             a=np.zeros_like(X); n=np.zeros(len(X)); np.add.at(a,E[:,0],X[E[:,1]]); np.add.at(a,E[:,1],X[E[:,0]]); np.add.at(n,E[:,0],1); np.add.at(n,E[:,1],1)
             Y=a/np.maximum(n,1)[:,None]; X=np.where(bd[:,None],X,.5*X+.5*Y)
+        bE=np.array([e for e in cn if cn[e]==1] or [[0,0]]); td=(getattr(s,'T_',None) or {}).get('kenar',0)
+        for _ in range(td):
+            a=np.zeros_like(X); n=np.zeros(len(X)); np.add.at(a,bE[:,0],X[bE[:,1]]); np.add.at(a,bE[:,1],X[bE[:,0]]); np.add.at(n,bE[:,0],1); np.add.at(n,bE[:,1],1); X=np.where((n>1)[:,None],.5*X+.5*a/np.maximum(n,1)[:,None],X)
+            a=np.zeros_like(X); n=np.zeros(len(X)); np.add.at(a,E[:,0],X[E[:,1]]); np.add.at(a,E[:,1],X[E[:,0]]); np.add.at(n,E[:,0],1); np.add.at(n,E[:,1],1); X=np.where(bd[:,None],X,.7*X+.3*a/np.maximum(n,1)[:,None])
         if extra: X=extra(X)
         o=s.ob(ad,X*.1,G,m,sub,sol); s.parc.append((o,X,s.wm[u],None)); return o,X,u
     # --- malzeme
@@ -251,17 +255,21 @@ class Kisi:
             q=sakalm(Xh)>.55; tk=np.array([f for f in Gh2 if q[f].all()]); ar=np.linalg.norm(np.cross(Xh[tk[:,2]]-Xh[tk[:,0]],Xh[tk[:,3]]-Xh[tk[:,1]]),axis=1); n=2700; K=orn(n,tk,ar); a,e=aci(K)
             byk=np.abs(K[:,1]-(agz[1]+.2))<.12; yon=fr(np.where(byk&(np.abs(K[:,0])<.45),np.sign(K[:,0])*1.0,K[:,0]*.25),np.full(n,-.8),np.full(n,.12)); L=np.where(byk,.15,.17)*s.r.uniform(.8,1.25,n); P,Q=tut(K,yon+s.r.normal(0,.13,(n,3)),L,.026*s.r.uniform(.8,1.3,n),3,5,h0=.0,lift=.10)
             src=np.repeat([kd0.find(Vector(z))[1] for z in K],len(P)//n); o=s.ob('sakal',P*.1,Q,SAC,1); s.parc.append((o,P,None,src))
+        s._giy(tunik,pant,bot,kus)
+    def _giy(s,tunik,pant,bot,kus):
+        R=s.R
         # ---- kiyafet
         KUM=s.mz('kumas',tunik,.85,sheen=.35,bump=.35,bsc=420,nz=.18,nsc=14); KU2=s.mz('astar',tuple(c*.55 for c in tunik),.9); PAN=s.mz('pantolon',pant,.85,sheen=.2,bump=.3,bsc=380,nz=.2); BOT=s.mz('bot',bot,.5,bump=.5,bsc=90,nz=.35); KUS=s.mz('kusak',kus,.75,sheen=.4,bump=.5,bsc=120,wave=(1,1,7),nz=.25,nsc=22); IC=s.mz('gomlek',(.80,.74,.62),.85,sheen=.3,bump=.3,bsc=420)
         elw=sum(W[b] for q in'LR' for b in I.kol('wrist.'+q)); Ht=F['helper-tights']; Yt=lambda f:R[f][:,1].mean(); Xt=lambda f:abs(R[f][:,0].mean()); kolu=sum(W[b] for q in'LR' for b in I.kol('upperarm01.'+q)); kf=lambda f:kolu[f].mean()
         lw=sum(W[b] for q in'LR' for b in I.kol('lowerarm01.'+q)); y0=s.J[B['upperleg01.L']['head']][1]; dz=s.J[B['lowerleg01.L']['head']][1]; ay=s.J[B['foot.L']['head']][1]; boy=s.J[B['neck01']['head']][1]
-        s.giysi('gomlek',[f for f in Ht if Yt(f)>y0+.4 and Yt(f)<boy+.42 and elw[f].mean()<.3],.055,IC,2,.006,4)
+        s.giysi('gomlek',[f for f in Ht if Yt(f)>y0+.4 and Yt(f)<boy+(.42 if not (getattr(s,'T_',None) or {}).get('kenar') else .26) and elw[f].mean()<.3],.055,IC,2,.006,4)
         s.giysi('tunik',[f for f in Ht if Yt(f)>y0-.5 and (lw[f].mean()<.25) and Yt(f)<boy-.02-.55*max(0,1-Xt(f)/.62)*(R[f][:,2].mean()>.2) and True],.135,KUM,2,.012,8)
         def ete(X): 
             t=np.clip((y0+1.2-X[:,1])/3.6,0,1); an=np.arctan2(X[:,2],X[:,0]); q=1+.10*t+.045*t*np.sin(an*9)+.02*t*np.sin(an*17+1); c=np.array([0,0,.12]); Y=X.copy(); Y[:,[0,2]]=c[[0,2]]+(X[:,[0,2]]-c[[0,2]])*q[:,None]; return Y
-        s.giysi('etek',[f for f in F['helper-skirt'] if Yt(f)>dz+.35],.17,KUM,2,.012,3,ete)
-        SER=s.mz('serit',(.70,.42,.09),.6,sheen=.3,bump=.6,bsc=200,nz=.3,nsc=30); fs=[f for f in F['helper-skirt'] if Yt(f)>dz+.35]; y1=min(Yt(f) for f in fs); s.giysi('serit',[f for f in fs if Yt(f)<y1+.38],.215,SER,2,.008,1,ete)
-        s.giysi('kusak',[f for f in Ht if y0+.95<Yt(f)<y0+1.62 and kf(f)<.5 and Xt(f)<1.9],.235,KUS,2,.012,6)
+        es=(getattr(s,'T_',None) or {}).get('etek',None); es=dz+.35 if es is None else ay+es
+        s.giysi('etek',[f for f in F['helper-skirt'] if Yt(f)>es],.17,KUM,2,.012,3,ete)
+        SER=s.mz('serit',(.70,.42,.09),.6,sheen=.3,bump=.6,bsc=200,nz=.3,nsc=30); fs=[f for f in F['helper-skirt'] if Yt(f)>es]; y1=min(Yt(f) for f in fs); s.giysi('serit',[f for f in fs if Yt(f)<y1+.38],.215+(.10 if (getattr(s,'T_',None) or {}).get('kenar') else 0),SER,2,.008,1,ete)
+        s.giysi('kusak',[f for f in Ht if y0+.95<Yt(f)<y0+1.62 and kf(f)<.5 and Xt(f)<1.9],.235+(.10 if (getattr(s,'T_',None) or {}).get('kenar') else 0),KUS,2,.012,6)
         s.giysi('pant',[f for f in Ht if ay+.1<Yt(f)<y0+.6 and kf(f)<.5],lambda X:.09+.10*np.exp(-((X[:,1]-ay-1.25)/.5)**2),PAN,2,.006,5)
         s.giysi('bot',[f for f in Ht if R[f][:,1].mean()<ay+1.35 and kf(f)<.1],lambda X:np.where(X[:,1]<ay+.2,.11,.17),BOT,2,.01,10)
         s.yer=R[np.unique(np.array(F['body']))][:,1].min()-.12
@@ -288,7 +296,8 @@ class Kisi:
                 q=X[u] if u is not None and len(u)==len(X0) else X0; Mv=np.einsum('vb,bij->vij',w,mm); Q=np.einsum('vij,vj->vi',Mv[:,:3,:3],q)+Mv[:,:3,3]
             yaz(o,Q)
         ax,ay=np.radians(bak[0]),np.radians(bak[1]); Rg=np.array([[cos(ax),0,sin(ax)],[0,1,0],[-sin(ax),0,cos(ax)]])@np.array([[1,0,0],[0,cos(ay),sin(ay)],[0,-sin(ay),cos(ay)]])
-        for e in'lr':
+        s.son=(dun,H)
+        for e in s.goz:
             o,o2,a,b=s.goz[e]; c=s.gozc[e]
             for oo,q in((o,a),(o2,b)): yaz(oo,(q@Rg.T+c)@H[:3,:3].T+H[:3,3])
 def parmak(s,taraf,k):

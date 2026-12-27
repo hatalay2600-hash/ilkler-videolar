@@ -37,7 +37,7 @@ def oku(y):
 def ham(y,w,h):
     S.render.resolution_x=w; S.render.resolution_y=h; S.render.filepath=y; bpy.ops.render.render(write_still=True)
 srgb=lambda x:np.where(x<=.0031308,12.92*x,1.055*np.clip(x,1e-6,None)**(1/2.4)-.055)
-def boya(y,kucult=2,kal=1.0,isikli=(),yumusak=(),golge=(.62,.50,.66),sac=(),icz=.12,duz=0,debug=False):
+def boya(y,kucult=2,kal=1.0,isikli=(),yumusak=(),golge=(.62,.50,.66),sac=(),icz=.12,duz=0,debug=False,yuzcizim=None):
     import re
     f=OpenEXR.File(y); C={q:c for p in f.parts for q,c in p.channels.items()}
     if debug: print(list(C)); 
@@ -58,6 +58,11 @@ def boya(y,kucult=2,kal=1.0,isikli=(),yumusak=(),golge=(.62,.50,.66),sac=(),icz=
     w=2.0*kucult*kal; k=lambda t:cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(max(1,int(round(t)))|1,)*2); u8=lambda m:m.astype(np.uint8)*255
     L1=cv2.dilate(u8(dis),k(w*1.55)); L2=cv2.dilate(u8((idk|zk)&~sm),k(w*.95)); L3=cv2.dilate(u8(nk&~sm),k(w*.55)); L4=cv2.dilate(u8((zk|(dN>.35))&sm&~bos&~skl),k(w*.40))
     L=np.maximum.reduce([L1/255.,L2/255.,L3/255.*.85,L4/255.*.55]).astype(np.float32); L=cv2.GaussianBlur(L,(0,0),.5*kucult)[...,None]
-    r=r*(1-L)+np.float32([.10,.05,.07])*L; A=np.maximum(al,cv2.GaussianBlur(L1/255.,(0,0),.5*kucult).astype(np.float32))[...,None]
+    if yuzcizim is not None:
+        b_=np.isin(ii,list(sac)); n1=N[...,2]*.86+N[...,0]*-.18-N[...,1]*.30; hh=((n1>.70)&(n1<.86)&b_)[...,None]*tt; r=r*(1-hh*.75)+np.clip(r*1.55+.09,0,1)*hh*.75
+        r=r.astype(np.float32); 
+    r=r*(1-L)+np.float32([.10,.05,.07])*L
+    if yuzcizim is not None: r=r.astype(np.float32); yuzcizim(r,Z)
+    r=r*1.0; A=np.maximum(al,cv2.GaussianBlur(L1/255.,(0,0),.5*kucult).astype(np.float32))[...,None]
     o=np.concatenate([np.clip(r,0,1)*A,A],2).astype(np.float32); o=cv2.resize(o,(W//kucult,H//kucult),interpolation=cv2.INTER_AREA); A=np.maximum(o[...,3:],1e-4); o[...,:3]/=A
     return (np.clip(o,0,1)*255).astype(np.uint8)[...,[2,1,0,3]], sm
