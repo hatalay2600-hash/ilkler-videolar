@@ -155,3 +155,9 @@ K['anime 3']=[
 ('Kadim Muhafız',e(kas=1.,sac='#4a3a30',goz='#5a5a5a',sactip='kel',ten=T2,kulaksiz=1,eldiven='#8f98a2',kiyafet=[('zirh','#9aa4ae','#6a727c'),('kayis','#6a4028')],etek=.35,aksesuar=['migfer',('omuzluk','#9aa4ae','#6a727c'),('pelerin','#7a4a38',.8,100)],esya=[('balta','L',D(u='#aab4be'))],poz=D(L='tutyan'),don=-6,ark=('nokta','#8a98a4'))),
 ('Kovboy',e(sac='#4a3024',goz='#5a4028',sactip='uzun',uz=.40,ten=T3,kas=.8,sakal=D(tip='tam',boy=.10),kiyafet=[('gomlek','#b8a47c'),('yelek','#6a4630',D()),('fular','#a8432c',D(uc=1.5)),('kemer','#4a2f20'),pn('#5a5a6a')],aksesuar=['sapka'],poz=D(R='sapka'),ifade=D(gul=.4,kis=.5),don=10,ark=('col','#f2c884'))),
 ]
+K['kuzey']=[  # soguk iklim (tas-tunc cagi) + bugunku patenci; 27 Ara 2026 kemik paten videosu
+('Kemik Patenci',e(kas=.6,yas=.1,sac='#b07a42',goz='#4a86a8',sactip='dagin',ten=T1,sakal=D(tip='kirli',k=.35),kiyafet=[('tunik','#8a5f3c',D(kol=1.9)),('kemer','#4a2f20'),pn('#6b4c34','#3a2820')],etek=.42,aksesuar=[('kukuleta','#6a4428'),('kurk','#c9b08c',None,3,.7,1.35,.2)],poz=D(),ifade=D(gul=.6),don=14)),
+('Kuzeyli Kadın',kd(sac='#d8b878',goz='#5a8a6a',sactip='orgulu',ten=T1,kiyafet=[('tunik','#7a4640',D(kol=1.9)),('kemer','#c8a060'),pn('#5a4438','#3a2820')],etek=.8,aksesuar=[('kurk','#e6dccb',None,3,.62,1.25,.2)],poz=D(),ifade=D(gul=.6),don=14)),
+('Kuzeyli Genç',e(yas=-.25,sac='#6a4a30',goz='#5a7a9a',sactip='dagin',ten=T1,kiyafet=[('tunik','#4f6a62',D(kol=1.9)),('kemer','#3a2820'),pn('#7a6048','#3a2820')],etek=.4,aksesuar=[('bant','#c8a060'),('kurk','#9a948a',None,3,.55,1.2,.2)],poz=D(),ifade=D(gul=.6),don=14)),
+('Buz Patencisi',kd(sac='#7a3e28',goz='#3f7a5a',sactip='orgulu',ten=T1,kiyafet=[('kazak','#d8433a',D(orgu=True)),pn('#2f4a6a','#f2f0ea')],aksesuar=[('bere','#f4efe4','#f4efe4'),('boyunluk','#f0c04a')],poz=D(),ifade=D(gul=.8),don=14)),
+]
