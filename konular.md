@@ -63,3 +63,4 @@ Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış ku
 - Kemikten paten, SÖZSÜZ deneme (Finlandiya, en az 4.000 yıl) — 27 Ara 21:00, kullanıcı yükler
 - Kütükten kayık, SÖZSÜZ (Pesse, ~10.000 yıl) — 28 Ara 21:00, kullanıcı yükler
 - 29 Ara 2026 (sözsüz, 21:00, Halit yükler): İlk trafik lambası, Londra 1868. HAZIR. Kaynak: Smithsonian, BBC, TfL. Arşiv: sozsuz/trafik-lambasi
+- 30 Ara 2026 (sözsüz, 21:00, Halit yükler): İlk paraşüt atlayışı, Garnerin, Paris 22 Ekim 1797. HAZIR (18 sn). Kaynak: Smithsonian Air & Space, Guinness, History.com. Arşiv: sozsuz/ilk-parasut
