@@ -49,8 +49,8 @@ b='<rect width="1080" height="1920" fill="#ff7fa8"/><path d="M640 0H1080V1920H44
 b+=''.join(f'<circle cx="{x}" cy="{y}" r="16" fill="#ff9dbd"/>' for x in range(30,560,90) for y in range(60,1920,90) if x<620-y*.104)+''.join(f'<path d="M{x} {y}h40" stroke="#1da39b" stroke-width="12"/>' for x in range(560,1100,100) for y in range(40,1920,80) if x>680-y*.104)
 b+='<clipPath id="a"><path d="M0 0H640L440 1920H0Z"/></clipPath><clipPath id="c"><path d="M640 0H1080V1920H440Z"/></clipPath>'
 b+=f'<g clip-path="url(#a)">{im("comlekci",-170,300,1000)}</g><g clip-path="url(#c)">{im("tuccar",430,430,1000)}</g><path d="M640 0L440 1920" stroke="#fff" stroke-width="18"/>'
-b+='<rect y="1290" width="1080" height="630" fill="#2b1730"/><path d="M0 1290l70-34 60 40 80-46 70 44 90-38 70 36 80-44 70 46 90-40 80 38 70-44 90 42 60-36 100 40V1330H0Z" fill="#2b1730"/>'
-b+=T('kile yazıp',540,1440,84,'slab','#ffd0de','text-anchor="middle"')+T('BOŞANDILAR',540,1590,122,'slab','#fff','text-anchor="middle"')
+b+='<rect y="1290" width="1080" height="630" fill="#ffe14a"/><path d="M0 1290l70-34 60 40 80-46 70 44 90-38 70 36 80-44 70 46 90-40 80 38 70-44 90 42 60-36 100 40V1330H0Z" fill="#ffe14a"/>'
+b+=T('kile yazıp',540,1440,84,'slab','#c2255c','text-anchor="middle"')+T('BOŞANDILAR',540,1590,122,'slab','#2b1230','text-anchor="middle"')
 K['4-bosanma']=b
 # 5 kuşbakışı
 b='<rect width="1080" height="1920" fill="#1f5b3a"/>'+''.join(f'<g transform="translate({x+(90 if (y//180)%2 else 0)} {y})"><path d="M0-70L70 0 0 70-70 0Z" fill="#2a6f48"/><path d="M0-34L34 0 0 34-34 0Z" fill="#c9a24a" opacity=".55"/></g>' for x in range(0,1200,180) for y in range(0,2000,180))
