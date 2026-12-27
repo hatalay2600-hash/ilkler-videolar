@@ -3,7 +3,7 @@ import numpy as np,subprocess,glob,sys
 SR=48000; O='/home/claude/sfx/Meta-open-sound/corpora/oculus-audio-pack'; Z='/home/claude/sfx/sfx-kit'
 bul=lambda a:sorted(glob.glob(f'{O}/**/{a}*.ogg',recursive=True)+glob.glob(f'{Z}/**/{a}.wav',recursive=True))
 def al(a,k=0,hiz=1.,ss=0,t=None):
-    f=bul(a)[k]; x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-ss',str(ss)]+(['-t',str(t)] if t else [])+['-i',f,'-af',f'asetrate={int(48000*hiz)},aresample=48000' if hiz!=1 else 'anull','-ar','48000','-ac','2','-f','f32le','-'],capture_output=True).stdout,np.float32).reshape(-1,2).copy()
+    L_=bul(a); assert L_,a; f=L_[k%len(L_)]; x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-ss',str(ss)]+(['-t',str(t)] if t else [])+['-i',f,'-af',f'asetrate={int(48000*hiz)},aresample=48000' if hiz!=1 else 'anull','-ar','48000','-ac','2','-f','f32le','-'],capture_output=True).stdout,np.float32).reshape(-1,2).copy()
     p=np.abs(x).max(); return x/p if p else x
 M=None
 def basla(sure):

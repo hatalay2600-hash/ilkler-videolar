@@ -55,7 +55,7 @@ class Tip(Anime):
         s.yer=R[bas][:,1].min()-.12
     # ================= sac
     def _sac_kur(s,L,uzun=False):
-        PP=[];QQ=[];of=0;kis=[]; sp=any((a if isinstance(a,str) else a[0]) in('kep','sapka','bere','silindir','asci','migfer','pilot') for a in s.t.get('aksesuar',()))
+        PP=[];QQ=[];of=0;kis=[]; sp=any((a if isinstance(a,str) else a[0]) in('kep','sapka','bere','silindir','asci','migfer','pilot','bobi') for a in s.t.get('aksesuar',()))
         for q,d,l,k,kw in L:
             if sp and q[1]>.68: continue
             kw=dict(kw); uz=kw.pop('uz',0); P,Q=s.tutam(q,d,l,k,**kw); PP.append(P); QQ+=[[i+of for i in f] for f in Q]; of+=len(P); kis.append(np.full(len(P),uz))
@@ -301,6 +301,10 @@ class Tip(Anime):
         s.ek('siper',s.bas_(np.array(P)),Q,koy_(renk,.85),33,sol=.004)
     def ak_bere(s,renk='#3b4a34',rozet='#e2b13c'):
         s.donel([(.02,.20),(.25,.20),(.44,.14),(.50,.05),(.44,-.01),(.42,-.05),(.41,-.06)],renk,32,c=(.05,.80,-.05),en=(1.02,1.05),eg=0); s._kure(s.yuz_n(-22,.77,.12),.045,rozet,34)
+    def ak_bobi(s,renk='#1f2740'):
+        s.donel([(.02,.66),(.10,.64),(.24,.56),(.36,.36),(.40,.14),(.415,.0),(.50,-.05),(.50,-.08),(.40,-.06)],renk,32,c=(0,.74,-.05),en=(1.05,1.1)); s._kure([0,1.42,-.05],.045,'#d8b050',34); s._kure(s.yuz_n(0,.98,.14),.085,'#d8c070',34,ol=(1,1.25,.5))
+    def ak_bone(s,renk='#e8dcc8',kur='#b8384a'):
+        s._kukla(renk,.10,52,y0=.18); s.bant(.62,.70,kur,34,.12)
     def ak_silindir(s,renk='#5a3a28',bant='#2c1a12'):
         s.donel([(.02,.36),(.34,.36),(.37,.34),(.385,.02),(.40,0),(.56,-.01),(.60,.02),(.56,-.03),(.40,-.03)],renk,32,c=(0,.80,-.05),en=(1.05,1.08)); s.donel([(.39,.02),(.402,.03),(.395,.10),(.38,.11)],bant,34,c=(0,.80,-.05),en=(1.05,1.08))
     def ak_asci(s,renk='#f4f2ec'): s.bant(.70,.86,renk,32,.135); s.donel([(.02,.30),(.25,.29),(.42,.20),(.46,.06),(.42,0)],renk,33,c=(0,.84,-.04),en=(1.02,1.1))
