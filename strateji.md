@@ -292,6 +292,8 @@ Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
 **Tip ve kurgu tekrarı yasak (Halit, 27 Ara 2026: "tip aynı olmasın bunu konuştuk"):**
 - Her videoda her karakter ayrı bir tip olur: yüz şekli, kilo, boy, yaş, saç, sakal, burun ve kıyafet rengi farklı. Önceki videonun başrolüne benzeyen başrol yok (karakterler.py: `yuz=D(uzun=…,burun=…,cene=…,kulak=…)`, `kilo`, `yas`).
 - Kurgu sırası da değişir. "Sorun, fikir, yapım, kullanım, bugün" sırası Kemik Paten ve Kayık'ta kullanıldı. Trafik lambası: patlamayla açılış, geri sarma, başa dönen son.
+- Paraşüt (30 Ara): tek kesintisiz düşüş, 18 sn. Bambu/fişek (31 Ara): bir kıvılcım çağları geziyor, gürültüden korkan canavar sonda kutluyor. 1 Ocak ve sonrası bu kurguları da tekrarlamaz.
+- 27-31 Aralık sözsüz videoların beşi de hazır ve Halit'e gönderildi.
 - İs lekesi yüzü kaplamaz, birkaç gri leke olur.
 - **27–31 Ara:** günde 1 sözsüz video, "anime karakter" düzen sohbetinde üretilir; **kullanıcı kendisi 21:00'de yükler**, Claude yayınlamaz. 27 Ara: Kemik Paten (`sozsuz/kemik-paten`). Plan: 28 kütükten kayık, 29 ilk trafik lambası, 30 sıradaki konu, 31 bambu patlaması → yılbaşı havai fişeği. Durum: konular.md.
 - **1 Oca'dan itibaren İlkler YouTube sohbetinde "devam" = GÜNDE 3 VİDEO:** 2 sözlü İlkler Shorts (13:15 ve 17:45, Claude zamanlar/paylaşır) + 1 sözsüz video (Claude üretip gönderir, **kullanıcı 21:00'de kendisi paylaşır**). Bu, önceki "haftada 3 sözsüz" önerisinin yerine geçer.
