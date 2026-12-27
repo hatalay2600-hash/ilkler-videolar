@@ -161,3 +161,9 @@ K['kuzey']=[  # soguk iklim (tas-tunc cagi) + bugunku patenci; 27 Ara 2026 kemik
 ('Kuzeyli Genç',e(yas=-.25,sac='#6a4a30',goz='#5a7a9a',sactip='dagin',ten=T1,kiyafet=[('tunik','#4f6a62',D(kol=1.9)),('kemer','#3a2820'),pn('#7a6048','#3a2820')],etek=.4,aksesuar=[('bant','#c8a060'),('kurk','#9a948a',None,3,.55,1.2,.2)],poz=D(),ifade=D(gul=.6),don=14)),
 ('Buz Patencisi',kd(sac='#7a3e28',goz='#3f7a5a',sactip='orgulu',ten=T1,kiyafet=[('kazak','#d8433a',D(orgu=True)),pn('#2f4a6a','#f2f0ea')],aksesuar=[('bere','#f4efe4','#f4efe4'),('boyunluk','#f0c04a')],poz=D(),ifade=D(gul=.8),don=14)),
 ]
+K['kuzey']+=[  # 28 Ara 2026 kayik videosu: orta tas cagi ve bugun
+('Kayıkçı Kadın',kd(yas=.1,sac='#8a4a28',goz='#4a7a4a',sactip='dalgali',uz=.55,ten=T2,cil=1,kiyafet=[('post','#a87c50'),('kemer','#5a3a24'),('dis_kolye','#efe4c8'),SD],etek=.45,poz=D(),ifade=D(gul=.6),don=14)),
+('Kıyıdaki Çocuk',e(yas=-.5,sac='#7a4428',goz='#4a7a4a',sactip='dagin',ten=T2,cil=1,kiyafet=[('post','#c09a68'),('kemer','#5a3a24'),SD],etek=.4,poz=D(),ifade=D(gul=.6),don=14)),
+('Kanocu Kadın',kd(yas=.1,sac='#8a4a28',goz='#4a7a4a',sactip='atkuyrugu',ten=T2,cil=1,kiyafet=[('tisort','#2f8fb0'),('yelek','#f07a24'),('kemer','#22262e'),pn('#2a3444')],poz=D(),ifade=D(gul=.6),don=14)),
+('Kanocu Çocuk',e(yas=-.5,sac='#7a4428',goz='#4a7a4a',sactip='dagin',ten=T2,cil=1,kiyafet=[('tisort','#f0d24a'),('yelek','#e8413a'),pn('#2a3444')],poz=D(),ifade=D(gul=.6),don=14)),
+]
