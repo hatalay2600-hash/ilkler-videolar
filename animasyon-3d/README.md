@@ -31,4 +31,4 @@ Aynı 3D karakter, elle çizilmiş gibi: düz boya + iki ton gölge + mürekkep 
 - **Kod:** `tip.py` kıyafet boyama, `tip2.py` kafa/saç/sakal/aksesuar/yüz, `tip3.py` eşya/poz/çizim, `toplu.py <grup> [ad] [--boy]`, `kartlar.py` sayfalar.
 - **Oynatma:** `tip_hareket.py` → `oynat(tarif,'selam|konus|sasir|gul|yuru',kare)`; bir karakterin 2 sn'lik hareketi ~1,5 dk. `dusun` bu sistemde denenmedi. Aynı anda iki iş çalışırken geçici EXR adı işleme göre ayrı.
 - Kurulum: `../gercekci-3d` içindeki `insan.py` (/home/claude/canli) + MakeHuman verisi.
-- Bilinen kahramanların aynısı yapılmadı, tipler özgün. **Günlük videolarda kullanmak için kullanıcı onayı bekleniyor.** Ağız henüz sese bağlı değil.
+- Bilinen kahramanların aynısı yapılmadı, tipler özgün. **27 Ara: kullanıcı onayladı, bütün videolarda kullanılır.** Kurulum `kur.sh`, çekim ve sese uyan ağız `cekim.py`, Remotion `KareKarakter.tsx`.

@@ -10,6 +10,29 @@ Başlık, açıklama, seslendirme metni, sabit yorum ve gönderi yazmadan önce 
 - Kanal kuralları (ilk karede sonuç, süre, açıklamanın ilk satırında soru, kaynak ve etiketler) aynen geçerli; üslup yalnız söyleyişi belirler.
 - Yayınlanmış ve zamanlanmış videolara geriye dönük dokunma; sıradaki videodan itibaren uygula.
 
+## ŞABLON YASAĞI — ALTI MADDE BİZDE OLMAYACAK (27 Ara 2026, kullanıcı: "bizde varsa değiştirelim, bunlar olmasın") — BÜTÜN KANALLAR. Aşağıdaki çelişen süre, bitiş ve kalıp satırlarının YERİNE geçer
+Ölçüm (27 Ara): 18–24 Ara'nın 9 Shorts'u 59–60 sn, 24–31 Ara'nın 15 Shorts'u 28–31 sn; 18–24 Ara metinlerinin sırası birebir aynı. YouTube'un "generic or repetitive" tarifi tam bu. Teslimden önce **zorunlu** kontrol: `python3 kontrol/sablon_kontrol.py yeni.json video.mp4` → "UYGUN" çıkmadan gönderme; yayına giden video `--kaydet` ile `kontrol/kayit.json`'a eklenir ve push edilir.
+1. **Donma yok:** hiçbir görüntü 3 sn'den uzun durmaz. Arka plan sabitse bile kişi, nesne, ışık ya da kamera hareket eder. "İlk 10 sn tek sahne" = tek mekân, donuk resim değil; içinde en az 3 ayrı olay olur.
+2. **Eşit süre yok:** süreyi hikâye belirler. Shorts 22–50 sn; son 3 videonun her birinden en az 5 sn farklı (uzun ve Leo bölümlerinde en az 20 sn).
+3. **Aynı başlık yok:** "Tarihteki İLK…", "X Yıllık/Yıl Önce/Yaşında…", "Bu adam…", "Leo Goes to…", "Who Am I?" kalıplarından biri 3 videoda en fazla 1 kez.
+4. **Aynı istem yok:** her metin boş sayfadan yazılır, önceki metin kopyalanıp konusu değiştirilmez. Leo "Who Am I?" için verilen Gemini istemi her seferinde ayrı mekân, kamera, olay ve son içerir.
+5. **Aynı iskelet yok:** aşağıdaki 8 kalıptan biri seçilir; son 3 videoda kullanılan seçilmez.
+   - **A Kişinin başına gelen:** olay → büyüyen dert → sonuç.  **B Dedektif:** garip bulgu → yanlış tahmin → ipucu → gerçek.  **C Geri sayım:** sondan başlar, geriye gider.  **D İki kişi:** iki taraf çekişir, biri kazanır.
+   - **E Nesnenin yolculuğu:** eşya elden ele, çağdan çağa.  **F Bir gün:** sabahtan akşama o çağdaki biri.  **G Yanlış bilinen:** herkesin bildiği → aslı.  **H Deneme:** Halit bugün yapmaya kalkar, olmaz/olur.
+   - Facebook, Kitap ve Drama da kendi içinde döndürür. Leo'da bölüm sırası (tahmin, gezi, şarkı, oyun, saklambaç) her bölümde değişir, en az bir parça çıkar ya da yenisi girer.
+   - **Bitiş de döner:** soru / cevap / döngü / espri / bilgi / sahne. Üst üste aynı olmaz; "Sen…? / Sence…?" son 5 videonun en fazla 2'sinde. Açıklamanın ilk satırı da her seferinde soru değil.
+   - **Sabit cümle yok:** "Vay be", "Her gün tarihten bir ilk: İlkler" gibi her videoda tekrar eden söz seste kullanılmaz. Abone hatırlatması ekranda kalır; seste söylenecekse o hikâyeye özel bir cümleyle.
+   - Merak sorusu 7.–10. sn'de kalır (kullanıcı kuralı) ama biçimi değişir: soru cümlesi, yarım kalan olay, karakterin kendi sözü, ekranda bir nesne.
+6. **Hassas konuda avatar yok:** sağlık, hukuk, para ve siyasette hiçbir karakter (Halit dahil) uzman gibi tavsiye vermez. Eski reçete, ameliyat gibi konular yalnız "o zaman böyle yapmışlar" diye anlatılır.
+Zamanlanmış 28–31 Ara Shorts'larına dokunulmadı; 1 Oca'dan itibaren her yeni video.
+
+## YENİ KARAKTERLER — BÜTÜN VİDEOLAR (27 Ara 2026, kullanıcı: "tüm videolar o karakterlerle çıksın")
+- `animasyon-3d/` içindeki 125 karakter (adlar `karakterler.py`, görünüm `sayfalar/*.jpg`) artık videoların **varsayılan insanlarıdır**; Remotion'daki `Insan`/`karakterSeti` figürlerinin yerine geçer. Halit köşe anlatıcısı aynen kalır.
+- **Kurulum:** `bash animasyon-3d/kur.sh`. **Hareket + ağız:** `cd /home/claude/toon && python3 cekim.py plan.json <video>/public/karakter` (kelime zamanı verilince ağız sese uyar; kare ~3-4 sn, bu yüzden çekimleri kısa tut, işi arka planda yürüt). **Remotion:** `animasyon-3d/KareKarakter.tsx`.
+- Çağa uyan karakter seçilir. Arşivde o çağ yoksa (Osmanlı, Selçuklu, Orta Çağ…) `karakterler.py`'ye yeni tarif yazılır, depoya eklenir; bir daha çizilmez. Aynı kişi üst üste iki videoda başrol olmaz, koyu kahve ten yok.
+- Arka plan gerçekçi ve hareketli kalır; karakterin ışığı soldan gelir, sahne ona göre kurulur.
+- **Şimdilik dışında (kullanıcıya soruldu):** Leo'nun kendi kadrosu (Leo, Anne, Biscuit, arkadaşlar) ve başlamış seriler (Dracula, Gazali, Barış Manço) kendi yüzleriyle sürer.
+
 ## MERAK SORUSU, 7.–10. SANİYE (26 Ara 2026, kullanıcı: bütün sohbetlerde, bütün videolarda)
 İzleyici çoğunlukla 10–15. sn'de çıkıyor. Bu yüzden **7. ile 10. sn arasında, cevabı videonun sonunda verilen TEK bir soru** sorulur.
 - **Belli etme:** "cevabı sonda", "sonuna kadar izle", "birazdan söyleyeceğim", "bekle", geri sayım, "?" kutusu gibi hiçbir işaret yok. Soru, hikâyenin doğal cümlesi gibi geçer ve anlatım durmadan sürer.
@@ -40,7 +63,7 @@ Kurallar (her yeni Shorts):
 1. **Başarı ölçüsü (her video için kapı):** izlenme yüzdesi **en az %60** (hedef %100, kural 0) ve Studio'da "İzlemeye devam edenler" **%70+**. Abone ve beğeni bunun sonucu. İzlenme sayısı tek başına ölçü değil.
 2. **Açılış = saç jölesi kalıbı:** en şaşırtıcı sonuç ilk karede, büyük yazıyla ve seste ("Bu adam öldükten sonra bile…"). Açılışta soru ve Halit anlatıcı figürü yok. İlk 10 sn'de **tek sahne, tek kişi, mekân değişmez.** Tarih, yer ve isim en fazla 1 kısa cümle, sonraya kalır.
 3. **Karakterler büyük:** ana karakter ekran yüksekliğinin en az yarısı. İlk karede küçük figür ve boş alan olmasın.
-4. **Süre 35–45 sn** (eski "45–60 sn" kuralının yerine). Hikâye kalıbı (sorun → kim → dönüm → "Sence…?") kalır, dolgu atılır. Bir video %60 tutmayı geçerse sonraki benzer videoda 50 sn denenir. Önce tut, sonra uzat.
+4. **Süre: hikâye belirler, 22–50 sn, her video farklı (27 Ara ŞABLON YASAĞI 2).** Eskisi: 35–45 sn (eski "45–60 sn" kuralının yerine). Hikâye kalıbı (sorun → kim → dönüm → "Sence…?") kalır, dolgu atılır. Bir video %60 tutmayı geçerse sonraki benzer videoda 50 sn denenir. Önce tut, sonra uzat.
 5. **Değerlendirme:** bu kalıpla çıkan 7 videodan sonra aynı analiz tekrarlanır (izlenme %, 2.000'i geçen video sayısı, 1.000'de abone/beğeni). Kural o zaman veriye göre güncellenir.
 6. **Ayrıntı standardı (kullanıcı 23 Ara 2026):** analiz, araştırma ve konu bulma gibi her iş **en ayrıntılı şekilde** yapılır. Bütün videolar ve uygun veri boyutları incelenir, gruplar ve sayılar verilir, video kareleri gerektiğinde açılıp bakılır. Konu önerilerinde her fikir için şunlar yazılır: ilk kare, ilk cümle, 5. sn sürprizi, döngü bitişi ve neden %100 tutabileceği. Yüzeysel özet yazılmaz.
 7. **Yayın ritmi (kullanıcı 21 Ara 2026, "günde 1 / 17:45" kararının yerine; hafızadan aktarıldı):** günde 2 İlkler Shorts, 13:15 ve 17:45 (TR), Instagram, TikTok ve YouTube'da birlikte; ayrıca Pazar günü 1 uzun video.
@@ -102,13 +125,13 @@ Kurallar (her yeni Shorts):
 ## Güncelleme (17 Ara 2026, günlük kontrol, kullanıcı: "videolarda uygula") — her yeni Shorts'ta zorunlu
 Veri (7–17 Ara, 13 Shorts): 1.000 gerçek izlenmede 0,28 abone, 7,5 beğeni. Gazete (13 Ara, ~55 sn, hikâye) beğeniyi 10,9'a çıkardı ama 0 abone; izleyicinin çoğu ilk ~19 sn'de çıktı (%34,5 izlenme yüzdesi). En çok abone getiren: evcil kedi (2 abone, %68).
 1. **İlk 3 sn soru DEĞİL, eylem.** Videoyu "Sen…?" / "Sence…?" sorusuyla açma. İlk karede büyük, net bir eylem olsun: kişi + nesne + tepki (sesi kapalı izleyen de anlasın). Seslendirmenin ilk cümlesi de bu eylemi anlatsın ("Johann her hafta haberleri elle kopyalıyordu… ve yetişemiyordu!").
-2. **"Sen…? / Sence…?" sorusu yalnızca iki yerde:** videonun son 5–10 sn'si (seste de sorulur) ve açıklamanın ilk satırı. Başta tekrarlanmaz.
+2. (27 Ara: 5 videonun en fazla 2'sinde) **"Sen…? / Sence…?" sorusu yalnızca iki yerde:** videonun son 5–10 sn'si (seste de sorulur) ve açıklamanın ilk satırı. Başta tekrarlanmaz.
 3. **Orta abone hatırlatması:** ~~en şaşırtıcı anın hemen ardından (~%60–70)~~ → 20 Ara'dan itibaren 12.–18. sn (yukarıdaki test); hem ekranda animasyonlu "Abone ol" hem seste "Her gün tarihten bir ilk: İlkler." İkisi birden; yalnız ekranda olması yetmez.
 4. **YouTube da 17:45'te (TR) çıkar, zamanlanarak.** Doğrudan yayın yapma: 15–17 Ara Shorts'ları 20:35–20:50'de çıktı, Instagram/TikTok ise 17:45'te. Yükleme 17:45'ten önce bitmişse yayın zamanı 17:45 olarak ayarlanır.
 5. ~~**Günde tam 1 Shorts:**~~ (21 Ara: günde 2, ANA KURAL 7) aynı güne 2 Shorts koyma, gün atlama (15 Ara'da 2 tane çıktı, 14 Ara'da hiç yoktu). Hazır fazla video varsa ertesi günün 17:45'ine zamanla.
 6. **Konu seçerken insan/hayvan bağı öncelikli** (kedi, köpek, aile, çocuk): abone getiren tek konu tipi bu oldu.
 
-**Teslim öncesi kontrol listesi (her Shorts):** ☐ 35–45 sn (23 Ara) ☐ hikâye kalıbı (sorun → kim → dönüm → Sence…?) ☐ ilk kare en şaşırtıcı sonuç, büyük yazı, soru değil ☐ ilk 10 sn tek sahne + tek kişi, karakter ekranın yarısı ☐ 5.–10. sn'de ikinci sürpriz ☐ 7.–10. sn'de merak sorusu, cevabı son 3–6 sn'de, "cevap sonda" denmedi, cevap kapak/başlıkta sızmıyor ☐ 12.–18. sn'de ekran + ses abone hatırlatması (≤2 sn) ☐ son 5–10 sn'de seste "Sence…?" ☐ açıklamanın ilk satırı aynı soru ☐ YouTube 17:45'e zamanlandı ☐ o gün başka Shorts yok.
+**Teslim öncesi kontrol listesi (her Shorts):** ☐ sablon_kontrol.py UYGUN dedi (süre, başlık, iskelet, bitiş, donma) ☐ yeni karakterler ☐ ilk kare en şaşırtıcı sonuç, büyük yazı, soru değil ☐ ilk 10 sn tek sahne + tek kişi, karakter ekranın yarısı ☐ 5.–10. sn'de ikinci sürpriz ☐ 7.–10. sn'de merak sorusu, cevabı son 3–6 sn'de, "cevap sonda" denmedi, cevap kapak/başlıkta sızmıyor ☐ 12.–18. sn'de ekran + ses abone hatırlatması (≤2 sn) ☐ bitiş öncekinden farklı ☐ YouTube 17:45'e zamanlandı ☐ o gün başka Shorts yok.
 
 ## Güncelleme (13 Ara 2026): asıl sorun kalıp, sadece süre değil
 - Beğeni düşüşü **25–27 Kasım'da** başladı: izlenme günde 2.000–3.800'e çıktı ama beğeni günde 15–25'te kaldı (Ekim–Kasım ortası: 500–1.000 izlenmeye 30–50 beğeni).

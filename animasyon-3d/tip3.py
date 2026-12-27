@@ -257,7 +257,7 @@ def temizle():
         if o.type in('MESH','CAMERA'): bpy.data.objects.remove(o)
     for m in list(bpy.data.meshes): bpy.data.meshes.remove(m)
     for m in list(bpy.data.materials): bpy.data.materials.remove(m)
-def kur_isik(): cizgi.kur((.50,1.0,-.62)); bpy.context.view_layer.use_pass_uv=True
+def kur_isik(): cizgi.kur((.50,1.0,-.62)); bpy.context.view_layer.use_pass_uv=True; bpy.context.scene.cycles.samples=1
 def portre(t,W=620,H=460,boydan=False,ku=2,don=None):
     temizle(); k=Tip(t); kur_isik(); p=t.get('poz',{}); q=dict(t.get('ifade',{})); bak=t.get('bak',(0,0)); d=t.get('don',14) if don is None else don
     if boydan: ust=k.uz([0,1.12,0])[1]*k.HH+k.C0[1]-k.yer; kam((0,-14,ust*.05),(0,0,ust*.05),14*36/(ust*.1*1.10)*H/max(W,H)*1.0)
