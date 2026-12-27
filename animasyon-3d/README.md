@@ -1,0 +1,16 @@
+# Animasyon tarzı 3D karakterler (kod, kredi harcamaz) — DENEME, kullanıcı onayı bekliyor (27 Ara 2026)
+Karakter bir kere kurulur; hareketleri arka plansız çizilip `arsiv/<kişi>/<hareket>/NNN.webp` (600x914, alfa, 24 fps) olarak saklanır. Videoda yeniden ÇİZİLMEZ, sahneye konur. Görünüm: `ornek/uc-kisi.jpg`.
+**Kullanıcı onaylamadan günlük videolarda kullanma, mevcut animasyon stilini değiştirme.**
+
+## Arşivdekiler
+`usta`: yuru (24 kare, döngü, sağa), selam (40), konus (44), sasir (34), gul (36). Hareketler dinlenme pozunda başlayıp bittiği için art arda bağlanır. `dusun` kodda hazır, arşivde yok.
+
+## Kullanım
+- `birlestir.py`: arşiv + arka plan → video. Gölge, renk uyumu, yakın plan içinde. Yürüme hızı 18,8 px/kare (ölçek 1,02); değiştirirsen ayak kayar.
+- `toon.py`: `Kisi(...)` karakteri kurar. Yüz `T` (MakeHuman hedefleri), `ten, goz, sac, tunik, pant, bot, kus` renkleri, `sakal`. Yeni kişi örnekleri `kisiler.py`. Önce standart kişi kurulmalı (kıyafet kenarları ondan alınır).
+- `hareket.py`: yeni hareket ekle; `kol()` eli istenen noktaya götürür. `arsiv.py`: çizip arşivler (~11 sn/kare, yarıda kalırsa sürer).
+- `sahneler.py carsi|col`: arka planlar (dosyalardaki /home/claude/... yollarını kendi klasörüne göre düzelt).
+- Gerekenler: `pip install bpy`, `git clone https://github.com/makehumancommunity/makehuman` (insan.py içindeki D yolu). Modeller CC0.
+
+## Eksikler
+Kadın ve çocuk kişi yok, uzun saç yok, ağız sese göre oynamıyor (genel konuşma hareketi), kıyafet tek kalıp (tunik).
