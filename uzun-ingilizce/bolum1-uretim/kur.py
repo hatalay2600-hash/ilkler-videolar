@@ -11,7 +11,7 @@ def gur(n,okt,s):
         g=r.random((o,o),dtype=f32); g=np.pad(g,2,mode='wrap'); q=cv2.resize(g,None,fx=n/o,fy=n/o,interpolation=cv2.INTER_CUBIC); k=int(2*n/o); a+=m*q[k:k+n,k:k+n]; m*=.55
     a-=a.min(); return a/a.max()
 G1=gur(256,(4,8,16,32),1); G2=gur(256,(8,16,32,64),2)
-vv,uu=np.mgrid[0:300,0:200].astype(f32); vv=1-vv/299; uu=(uu/199-.5)*2
+vv,uu=np.mgrid[0:300,0:200].astype(f32); vv=np.maximum(1-vv/299,0); uu=(uu/199-.5)*2
 def alev(t,guc=1.,ruz=0.,s=0):
     """300x200x3 toplamsal RGB(0..1.6)"""
     n1=cv2.remap(G1,((uu*42+s*31)%256).astype(f32),((vv*95-t*230+s*17)%256).astype(f32),1,borderMode=cv2.BORDER_WRAP); n2=cv2.remap(G2,((uu*60+s*11)%256).astype(f32),((vv*110-t*330)%256).astype(f32),1,borderMode=cv2.BORDER_WRAP)
@@ -101,10 +101,10 @@ class Arazi:
     def __init__(s,w,h): s.w,s.h=w,h; s.p=subprocess.Popen(['/home/claude/ates/arazi',str(w),str(h)],stdin=subprocess.PIPE,stdout=subprocess.PIPE)
     def al(s,p): s.p.stdin.write((' '.join(f'{q:.5f}' for q in p)+'\n').encode()); s.p.stdin.flush(); b=s.p.stdout.read(s.w*s.h*3); return np.frombuffer(b,np.uint8).reshape(s.h,s.w,3)
 _A={}
-def zemin(cam,bak,fov,T,ates=(0,0,0),guc=0,gun=(.3,1),gg=.5,sis=.0012,par=1,roll=0,yh=0,E=1.2,yari=True,bul=0):
+def zemin(cam,bak,fov,T,ates=(0,0,0),guc=0,gun=(.3,1),gg=.5,sis=.0012,par=1,roll=0,yh=0,E=1.2,yari=True,bul=0,gunduz=0.,kizil=0.):
     k=(W//2,H//2) if yari else (W,H)
     if k not in _A: _A[k]=Arazi(*k)
-    a=_A[k].al([*cam,*bak,fov,T,*ates,guc,*gun,gg,sis,par,roll,yh,E,0,0,0,0]); 
+    a=_A[k].al([*cam,*bak,fov,T,*ates,guc,*gun,gg,sis,par,roll,yh,E,gunduz,kizil,0,0]); 
     if yari: a=cv2.resize(a,(W,H),interpolation=cv2.INTER_CUBIC)
     if bul: a=cv2.resize(cv2.GaussianBlur(cv2.resize(a,(W//4,H//4),interpolation=cv2.INTER_AREA),(0,0),bul/4),(W,H),interpolation=cv2.INTER_CUBIC)
     return a.astype(f32)*(1/255)
@@ -120,14 +120,17 @@ _y2={}
 def yazi(s,boy,renk,kontur=0,font='Anton'):
     k=(s,boy,renk,kontur)
     if k not in _y2:
+        if len(_y2)>40: _y2.clear()
         su=cairo.ImageSurface(cairo.FORMAT_ARGB32,1700,int(boy*2)); c=cairo.Context(su); c.select_font_face(font); c.set_font_size(boy); e=c.text_extents(s); c.move_to(850-e[2]/2-e[0],boy*1.45); c.text_path(s); c.set_line_join(cairo.LINE_JOIN_ROUND)
         if kontur: c.set_source_rgba(.03,.02,.03,1); c.set_line_width(kontur*2); c.stroke_preserve()
         c.set_source_rgba(*renk,1); c.fill(); a=np.frombuffer(su.get_data(),np.uint8).reshape(su.get_height(),1700,4).astype(f32)/255; _y2[k]=a[...,[2,1,0,3]].copy()
     return _y2[k]
 def bas(I,a,x,y,o=1.,op=1.):
     if abs(o-1)>.003: a=cv2.resize(a,None,fx=o,fy=o,interpolation=cv2.INTER_LINEAR)
-    h,w=a.shape[:2]; x,y=int(x-w/2),int(y-h/2); X0,Y0,X1,Y1=max(0,x),max(0,y),min(W,x+w),min(H,y+h); s=a[Y0-y:Y1-y,X0-x:X1-x]*op; q=I[Y0:Y1,X0:X1]; q*=1-s[...,3:]; q+=s[...,:3]
-KEL=[(w['text'],w['start'],w['end']) for w in json.load(open('/home/claude/ates/ses/p1.json')) if not w['text'].startswith('[') and w['start']<31.5]
+    h,w=a.shape[:2]; x,y=int(x-w/2),int(y-h/2); X0,Y0,X1,Y1=max(0,x),max(0,y),min(W,x+w),min(H,y+h)
+    if X1<=X0 or Y1<=Y0 or op<=0: return
+    s=a[Y0-y:Y1-y,X0-x:X1-x]*op; q=I[Y0:Y1,X0:X1]; q*=1-s[...,3:]; q+=s[...,:3]
+KEL=[(w['text'],w['start'],w['end']) for w in json.load(open('/home/claude/ates/ses/p1.json')) if not w['text'].startswith('[') and w['start']<112.8]
 def obek():
     O=[];g=[]
     for i,(w,a,b) in enumerate(KEL):
@@ -136,15 +139,15 @@ def obek():
     if g: O.append([' '.join(q[0] for q in g),g[0][1],g[-1][2]])
     for i in range(len(O)): O[i][2]=min(O[i+1][1] if i+1<len(O) else O[i][2]+.4,O[i][2]+.45)
     return O
-OB=obek(); VUR={'STICK','FIRE','RAIN','YOU','TIRED','LIGHTNING','ASLEEP','EYES','DARK'}
+OB=obek(); VUR={'ROCKS','KENYA','MILLION','BREAKS','CUTS','CHIP','TURN','AXE','UPDATE','DEAD','ANGRY','YELLOW','EGGS','NOTHING','SMOKE','ENGLAND','BARNHAM','THOUSAND','LIGHTER','PAIN','STICK','FIRE','RAIN','YOU','TIRED','LIGHTNING','ASLEEP','EYES','DARK'}
 def altyazi(I,t):
     for s,a,b in OB:
         if a<=t<b:
-            S=s.upper().strip('.,'); v=any(q.strip('.,?') in VUR for q in S.split()); o=.90+.10*sm(0,.10,t-a); bas(I,yazi(S,92,(1.,.80,.28) if v else (1,1,1),9),450 if 14.3<=t<18.2 else W/2,948,o)
+            S=s.upper().strip('.,'); v=any(q.strip('.,?') in VUR for q in S.split()); o=.90+.10*sm(0,.10,t-a); bas(I,yazi(S,92,(1.,.80,.28) if v else (1,1,1),9),450 if 14.3<=t<18.2 or t>=111.2 else W/2,948,o)
 FL=['Halit ATALAY','SUBSCRIBE','FOLLOW']; YR=[(300,150),(1600,330),(320,620),(1640,130),(1610,640),(960,110)]
 def filig(I,t): i=int(t/2); a=min(1,(t%2)/.35,(2-t%2)/.35); x,y=YR[(i*4+i//3)%6]; bas(I,yazi(FL[i%3],50,(1,1,1)),x,y,1,.17*a)
 VG=1-.42*np.clip(((np.mgrid[0:H,0:W][1]/W-.5)*2)**2*.55+((np.mgrid[0:H,0:W][0]/H-.5)*2)**2*.45,0,1).astype(f32)[...,None]**1.4
-exec(open('/home/claude/ates/sahneler.py').read())
+exec(open('/home/claude/ates/sahneler.py').read()); exec(open('/home/claude/ates/sahneler2.py').read()) if os.path.exists('/home/claude/ates/sahneler2.py') else 0
 def kare(t):
     for a,b,f in SAHNE:
         if a<=t<b: I=f(t-a,t,b-a); break
