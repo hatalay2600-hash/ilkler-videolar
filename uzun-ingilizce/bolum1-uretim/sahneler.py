@@ -1,11 +1,11 @@
-KARA=(.20,.26,.38)
+KARA=(.36,.39,.46)
 def y_(x,z,h=0): return yer(x,z)+h
 def s1(t,T,D): # tek dal
     z=1.18+.09*sm(0,1.8,t); I=zemin((0,1.5,0),(6-.3*t,2.1,14),.42,T,(3.2,1.1,6.5),1.6,(.6,1),.75,bul=7)
     x,y=850,1275+20*sm(0,1.8,t); z*=.95; uc=(bilgi('s1')['uc'][min(int(t*12),bilgi('s1')['n']-1)]); fx=x+(uc[0]-600)*z*1.12; fy=y-(900-uc[1])*z*1.12; g=titre(T)
     kisi(I,'s1',t,x,y,z*1.12,(fx+10,fy-110,1.75*g),(.24,.30,.43),T=T); alevkoy(I,fx,fy+14,370,T,1,-.10); return I
 def s2(t,T,D): # dron
-    e=sm(-.3,2.3,t); F=(0,y_(0,60,1.9),60); c=(L(10,-34,e),L(13,78,e**1.25),L(26,-95,e)); b=(0,L(1.2,6,e),L(60,75,e)); I=zemin(c,b,.46,T,F,34*titre(T),(-.35,1),.62,.0011,1,0,.9,1.25,yari=False)
+    e=sm(-.25,3.1,t); F=(0,y_(0,60,1.9),60); c=(L(10,-34,e),L(13,78,e**1.25),L(26,-95,e)); b=(0,L(1.2,6,e),L(60,75,e)); I=zemin(c,b,.46,T,F,34*titre(T),(-.35,1),.62,.0011,1,0,.9,1.25,yari=False)
     P=[(0,60,'y1',1),(1.5,60.9,'y2',-1),(-1.5,61.1,'y3',1),(1.1,58.5,'y4',-1),(-1.3,58.6,'y5',1)]; q=[]
     for i,(x,z,ad,yn) in enumerate(P): X,Y,s=iz((x,y_(x,z),z),c,b,.46); q.append((-s,X,Y,ad,yn,s,i))
     fx,fy,fs=iz(F,c,b,.46)
@@ -19,8 +19,8 @@ def s3(t,T,D): # yuzler
     alevkoy(I,fx,1175,560,T,1,.05); return I
 def s4(t,T,D): # yagmur geliyor
     k=sm(0,1.3,t); c=(0,3.2,-14); b=(6,10+5*k,60); I=zemin(c,b,.62,T*1.6,(0,1.9,2),22,(-.5,1),.75,.0011,1,0,0,1.15,yari=False)
-    p=(np.mgrid[0:270,0:480][1]/480).astype(f32); q=(np.mgrid[0:270,0:480][0]/270).astype(f32); u=p+q*.16; e=1.02-.62*sm(-.2,1.4,t); n=cv2.remap(G2,((u*300)%256).astype(f32),((q*20-T*160)%256).astype(f32),1,borderMode=cv2.BORDER_WRAP); v=np.clip((u-e)/.22,0,1)*np.clip((q-.12)/.25,0,1)*np.clip((.80-q)/.10,0,1)*(.62+.38*n); v=cv2.resize(cv2.GaussianBlur(v,(0,0),1.5),(W,H))[...,None]*.80
-    I=I*(1-v)+f32([.115,.135,.175])*v; q=[]
+    p=(np.mgrid[0:270,0:480][1]/480).astype(f32); q=(np.mgrid[0:270,0:480][0]/270).astype(f32); u=p+q*.16; e=1.02-.62*sm(-.2,1.4,t); n=cv2.remap(G2,((u*300)%256).astype(f32),((q*20-T*160)%256).astype(f32),1,borderMode=cv2.BORDER_WRAP); v=np.clip((u-e)/.22,0,1)*np.clip((q-.12)/.25,0,1)*np.clip((.80-q)/.10,0,1)*(.62+.38*n); v=cv2.resize(cv2.GaussianBlur(v,(0,0),1.5),(W,H))[...,None]*.88
+    I=I*(1-v)+f32([.225,.260,.325])*v; q=[]
     for i,(x,z,ad,yn) in enumerate([(0,2,'y1',1),(1.3,2.9,'y2',-1),(-1.6,2.6,'y3',1),(2.3,2.2,'y4',-1)]): X,Y,s=iz((x-3.2,y_(x-3.2,z),z),c,b,.62); q.append((Y,X,ad,yn,s,i))
     fx=fy=0
     for Y,X,ad,yn,s,i in sorted(q): 
@@ -29,21 +29,21 @@ def s4(t,T,D): # yagmur geliyor
     alevkoy(I,fx,fy+2,70,T,1,-.35); yagmur(I,T,.16*sm(.7,1.3,t),None); return I
 def s5(t,T,D): # kime vereceksin
     k=sm(0,1.5,t); I=zemin((0,1.4,0),(1.2*k,2.1,12),.45,T,(-1.2,1.8,4),2.2,(.3,1),.5,bul=9); x,o=1010,1.30+.05*k; y=1300; B=bilgi('sirt'); uc=B['uc'][min(int(t*12),B['n']-1)]; fx=x+(uc[0]-600)*o; fy=y-(900-uc[1])*o; tt=2.95+t
-    grup(I,tt,T,fx+80,fy,1.7,[('g2',640+10*k,1010,.86,0),('g4',1395-10*k,1015,.84,0),('g1',250+16*k,1090,1.04,0),('g3',1730-16*k,1100,1.02,0)])
-    alevkoy(I,fx,fy+14,330,T,1,.12); kisi(I,'sirt',t,x,y,o,(fx+130,fy-250,.55),(.10,.13,.20),T=T); yagmur(I,T,.30+.15*k,(fx,fy,1,1)); return I
+    grup(I,tt,T,fx+80,fy,1.7,[('g2',640+10*k,1094,.93,0),('g4',1395-10*k,1094,.91,0),('g1',250+16*k,1090,1.04,0),('g3',1730-16*k,1100,1.02,0)])
+    alevkoy(I,fx,fy+14,330,T,1,.12); kisi(I,'sirt',t,x,y,o,(fx+130,fy-250,.75),(.40,.40,.44),T=T); yagmur(I,T,.30+.15*k,(fx,fy,1,1)); return I
 def s6(t,T,D): # kolun yoruldu
     k=sm(0,3.2,t); z=1.12+.16*k; I=zemin((0,1.4,0),(-2.5+.5*k,2.0,12),.42,T,(1.6,1.0,4.5),1.5,(-.5,1),.45,bul=8); x,y=800-40*k,1160+70*k; B=bilgi('s6'); uc=B['uc'][min(int(t*12),B['n']-1)]; fx=x+(uc[0]-600)*z; fy=y-(900-uc[1])*z; g=1.75-.35*k
     kisi(I,'s6',t,x,y,z,(fx+20,fy-110,g*titre(T)),KARA,isla=.45,T=T); alevkoy(I,fx,fy+14,L(380,300,k),T,L(1,.80,k),-.28-.15*sin(T*3)); yagmur(I,T,.55,(fx,fy,1,1)); return I
 def s7(t,T,D): # uzatiyorsun
-    k=sm(0,1.6,t); I=zemin((0,1.4,0),(.8*k,2.0,12),.45,T,(0,1.1,4.6),1.6,(.4,1),.5,bul=8); o=1.0; y=1110; xa,xb=560+60*k,1420-75*k; B=bilgi('s7a'); uc=B['uc'][min(int(t*12),B['n']-1)]; fx=xa+(uc[0]-600)*o; fy=y-(900-uc[1])*o
-    kisi(I,'s7a',t,xa,y,o,(fx,fy-60,1.7*titre(T)),KARA,isla=.45,T=T); alevkoy(I,fx,fy+12,290,T,.92,-.30-.12*sin(T*3)); kisi(I,'s7b',t,xb,y+8,o,(fx-10,fy-60,1.7*titre(T)),KARA,isla=.45,T=T); yagmur(I,T,.75,(fx,fy,1,1)); return I
+    k=sm(0,1.6,t); I=zemin((0,1.4,0),(.8*k,2.0,12),.45,T,(0,1.1,4.6),1.6,(.4,1),.5,bul=8); o=1.0; y=1110; xa,xb=560+60*k,1430-318*sm(.1,1.45,t); B=bilgi('s7a'); uc=B['uc'][min(int(t*12),B['n']-1)]; fx=xa+(uc[0]-600)*o; fy=y-(900-uc[1])*o
+    kisi(I,'s7a',t,xa,y,o,(fx,fy-60,1.7*titre(T)),KARA,isla=.45,T=T); alevkoy(I,fx,fy+12,290,T,.92,-.30-.12*sin(T*3)); kisi(I,'s7b',t,xb,y-26,o,(fx-10,fy-60,1.7*titre(T)),KARA,isla=.45,T=T); yagmur(I,T,.75,(fx,fy,1,1)); return I
 def s8(t,T,D): # uzerine kapaniyor
-    k=sm(0,4,t); z=1.16+.10*k; I=zemin((0,1.3,0),(3-.6*k,1.6,12),.42,T,(1.4,.8,4),1.1,(-.6,1),.4,bul=8); x,y=860-20*k,1120+60*k; B=bilgi('s8'); uc=B['uc'][min(int(t*12),B['n']-1)]; fx=x+(uc[0]-600)*z; fy=y-(900-uc[1])*z; _at[:]=[fx,fy]
+    k=sm(0,4,t); z=1.12+.08*k; I=zemin((0,1.3,0),(3-.6*k,1.6,12),.42,T,(1.4,.8,4),1.1,(-.6,1),.4,bul=8); x,y=1080-20*k,1084+36*k; B=bilgi('s8'); uc=B['uc'][min(int(t*12),B['n']-1)]; fx=x+(uc[0]-600)*z; fy=y-(900-uc[1])*z; _at[:]=[fx,fy]
     kisi(I,'s8',t,x,y,z,(fx-60,fy-70,1.85*titre(T)),(.20,.26,.38),isla=.75,T=T,cep=True); alevkoy(I,fx-6,fy+10,250,T,.92,-.22-.06*sin(T*4)); yagmur(I,T,1.05,(fx,fy,.8,1)); sicra(I,T,'s8',(x-330*z,x+190*z),70,.9*sm(.2,1,t),.9); return I
 YUR=[('y1',0),('y2',-1.5),('y4',-2.7),('y3',-4.0),('y5',-5.4)]
 def yuruyen(t,T,kx,mes,h,bx,fov,liste,isik,gun,gg,E,g,X0=0,z0=0,hiz=1.35):
-    c=(X0+kx+hiz*t*.9,y_(X0+kx,z0-mes)*.0+h,z0-mes); b=(c[0]+bx,h*.95+.25,z0); on=liste[0][1]; F=[X0+hiz*t+on+.55,y_(X0,z0,1.9),z0]; I=zemin(c,b,fov,T,F,2.6*titre(T),gun,gg,.0011,1,0,0,E,yari=False); Q=[]
-    for i,(ad,dx) in enumerate(liste): x=X0+hiz*t+dx; Q.append((iz((x,(y_(round(x*2)/2,z0)+y_(math.floor(x*2)/2,z0))/2*0+yumus(x,z0),z0),c,b,fov),ad,i))
+    c=(X0-kx-hiz*t*.9,h,z0-mes); b=(c[0]-bx,h*.95+.25,z0); on=liste[0][1]; F=[X0-hiz*t-on-.55,y_(X0,z0,1.9),z0]; I=zemin(c,b,fov,T,F,2.6*titre(T),gun,gg,.0011,1,0,0,E,yari=False); Q=[]
+    for i,(ad,dx) in enumerate(liste): x=X0-hiz*t-dx; Q.append((iz((x,(y_(round(x*2)/2,z0)+y_(math.floor(x*2)/2,z0))/2*0+yumus(x,z0),z0),c,b,fov),ad,i))
     fx,fy=iz(F,c,b,fov)[:2]
     for (X,Y,s),ad,i in Q:
         gl=np.zeros((60,300),f32); cv2.ellipse(gl,(150,30),(int(.62*s*.32),max(2,int(.05*s))),0,0,360,.62,-1); gl=cv2.GaussianBlur(gl,(0,0),6)[...,None]; X0_,Y0_=int(X-150-.12*s),int(Y-30)
@@ -52,7 +52,7 @@ def yuruyen(t,T,kx,mes,h,bx,fov,liste,isik,gun,gg,E,g,X0=0,z0=0,hiz=1.35):
     for (X,Y,s),ad,i in Q[::-1]: o=s*(1.74 if ad in('y1','y3') else 1.62)/818; u=kisi(I,ad,t+i*.21,X,Y+41*o,o,(fx,fy,1.55*titre(T)),isik,dongu=True,isla=.3,dz=200); uc=u if i==0 else uc
     return I,uc,Q[0][0][2]
 def yumus(x,z): a=np.floor(x); f=x-a; q=[(yer(float(a+i),z)) for i in(-1,0,1,2)]; k=[(1-f)**3/6,(3*f**3-6*f*f+4)/6,(-3*f**3+3*f*f+3*f+1)/6,f**3/6]; return sum(p*w for p,w in zip(q,k))
-def s9(t,T,D): I,u,s=yuruyen(t,T,-2.4,7.4,1.15,.15,.42,YUR,(.30,.35,.46),(-.3,1),.95,1.35,.5,X0=20); alevkoy(I,*u,s*.55,T,1,-.45); yagmur(I,T,.45,(*u,.8,.8)); return I
+def s9(t,T,D): I,u,s=yuruyen(t,T,-2.4,7.4,1.15,.15,.42,YUR,(.42,.47,.58),(-.3,1),.95,1.35,.5,X0=20); alevkoy(I,*u,s*.55,T,1,-.45); yagmur(I,T,.45,(*u,.8,.8)); return I
 def s10(t,T,D): # yakamiyorduk
     k=sm(0,1.4,t); z=1.18+.06*k; I=zemin((0,1.4,0),(-1+.4*k,1.7,12),.42,T,(0,0,0),0,(.5,1),.75,bul=8,E=1.3); kisi(I,'s10',t,960,1150+30*k,z,(400,300,.0),(.62,.60,.62),isla=.3,T=T); yagmur(I,T,.35); return I
 def agac():
@@ -84,7 +84,7 @@ def s11(t,T,D): # yildirim, yanan agac (flas yok: isik yumusak artar)
 def s12(t,T,D): I,u,s=yuruyen(t,T,-.6,3.9,1.25,.1,.42,[('y5',0),('y4',-1.35),('y2',-2.6)],(.22,.27,.38),(.4,1),.6,1.2,.5,X0=60); alevkoy(I,*u,s*.55,T,1,-.45); yagmur(I,T,.6,(*u,1,1)); return I
 def s13(t,T,D): # uyuyakaldi
     k=sm(0,3.6,t); z=1.14+.12*k; s=1-sm(1.15,2.15,t); kor=sm(1.2,2.0,t)*(1-sm(2.8,3.8,t)); g=max(.0,s); I=zemin((0,1.4,0),(2-.4*k,1.8,12),.42,T,(1.2,1,4.4),1.4*g,(.6,1),.32,bul=8,E=L(1.05,.72,1-s)); x,y=820,1150+55*k; B=bilgi('s12'); uc=B['uc'][min(int(t*12),B['n']-1)]; fx=x+(uc[0]-600)*z; fy=y-(900-uc[1])*z
-    am=np.array([.125,.165,.26]); kisi(I,'s12',t,x,y,z,(fx+10,fy-90,1.75*g*titre(T)+.16*kor),tuple(am+.06*s),isla=.25,T=T)
+    am=np.array([.23,.28,.38]); kisi(I,'s12',t,x,y,z,(fx+10,fy-90,1.75*g*titre(T)+.16*kor),tuple(am+.06*s),isla=.25,T=T)
     if kor>0: q=cv2.resize(hale(fx,fy+16,52),(W,H))[...,None]*kor*(.8+.2*sin(T*5)); I+=q*f32([.75,.20,.04]); cv2.circle(I,(int(fx),int(fy+18)),9,(1.1*kor,.38*kor,.08*kor),-1,cv2.LINE_AA)
     if g>.03: alevkoy(I,fx,fy+14,330*g**.6,T,max(.35,g),-.25)
     du=sm(1.6,2.3,t)*.30 # duman
@@ -122,4 +122,4 @@ def s15(t,T,D): # karanlikta gozler
             g=cv2.resize(hale(ex,ey,S*.34),(W,H))[...,None]*.40*v*kp; I+=g*f32([.62,.72,.22])
             for w_,c in((.17,(.62,.66,.20)),(.13,(.92,.95,.48)),(.07,(1.,1.,.86))): cv2.ellipse(I,(int(ex*8),int(ey*8)),(int(w_*S*8),int(h*w_/.17*8)),float(-16*sg),0,360,c,-1,cv2.LINE_AA,3)
     yagmur(I,T,.24); I*=1-sm(2.05,2.35,t); return I
-SAHNE=[(0,1.72,s1),(1.72,3.80,s2),(3.80,6.50,s3),(6.50,7.80,s4),(7.80,9.15,s5),(9.15,12.40,s6),(12.40,14.0,s7),(14.0,18.20,s8),(18.20,22.0,s9),(22.0,23.36,s10),(23.36,24.60,s11),(24.60,25.58,s12),(25.58,29.28,s13),(29.28,30.20,s14),(30.20,32.6,s15)]
+SAHNE=[(0,1.72,s1),(1.72,3.80,s2),(3.80,6.50,s3),(6.50,7.80,s4),(7.80,9.15,s5),(9.15,12.40,s6),(12.40,14.30,s7),(14.30,18.20,s8),(18.20,22.0,s9),(22.0,23.36,s10),(23.36,24.60,s11),(24.60,25.58,s12),(25.58,29.28,s13),(29.28,30.20,s14),(30.20,32.6,s15)]

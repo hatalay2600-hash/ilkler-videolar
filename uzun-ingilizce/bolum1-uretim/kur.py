@@ -91,7 +91,10 @@ def sicra(I,t,ad,xs,n,g,ates): # sirttan sicrayan damlalar
         c=np.flatnonzero(A[:,X]>.6); 
         if len(c)==0: continue
         yb=c[0]+y0; a=(i%4)/3; k=ates/(1+((X+x0-_at[0])/500)**2); col=tuple(float(q*g*(1-a*.75)) for q in(.62+.5*k,.72+.15*k,.86))
-        for j in range(4): an=r.uniform(-1.25,1.25); v=r.uniform(14,40); px=X+x0+sin(an)*v*(a+.15)*1.2; py=yb-cos(an)*v*(a+.1)+a*a*30; cv2.circle(I,(int(px*8),int(py*8)),int(r.uniform(1.2,2.8)*8),col,-1,cv2.LINE_AA,3)
+        for j in range(4):
+            an=r.uniform(-1.25,1.25); v=r.uniform(14,40); px=X+x0+sin(an)*v*(a+.15)*1.2; py=yb-cos(an)*v*(a+.1)+a*a*30; 
+            if not(0<=px<W and 0<=py<H): continue
+            cv2.circle(I,(int(px*8),int(py*8)),int(r.uniform(1.2,2.8)*8),tuple(float(max(p,w)) for p,w in zip(col,I[int(py),int(px)]*1.12)),-1,cv2.LINE_AA,3)
 _at=[0,0]
 # ---------- arazi
 class Arazi:
@@ -137,8 +140,8 @@ OB=obek(); VUR={'STICK','FIRE','RAIN','YOU','TIRED','LIGHTNING','ASLEEP','EYES',
 def altyazi(I,t):
     for s,a,b in OB:
         if a<=t<b:
-            S=s.upper().strip('.,'); v=any(q.strip('.,?') in VUR for q in S.split()); o=.90+.10*sm(0,.10,t-a); bas(I,yazi(S,92,(1.,.80,.28) if v else (1,1,1),9),W/2,948,o)
-FL=['Halit ATALAY','SUBSCRIBE','FOLLOW']; YR=[(300,150),(1600,330),(320,620),(1590,130),(1610,640),(960,110)]
+            S=s.upper().strip('.,'); v=any(q.strip('.,?') in VUR for q in S.split()); o=.90+.10*sm(0,.10,t-a); bas(I,yazi(S,92,(1.,.80,.28) if v else (1,1,1),9),450 if 14.3<=t<18.2 else W/2,948,o)
+FL=['Halit ATALAY','SUBSCRIBE','FOLLOW']; YR=[(300,150),(1600,330),(320,620),(1640,130),(1610,640),(960,110)]
 def filig(I,t): i=int(t/2); a=min(1,(t%2)/.35,(2-t%2)/.35); x,y=YR[(i*4+i//3)%6]; bas(I,yazi(FL[i%3],50,(1,1,1)),x,y,1,.17*a)
 VG=1-.42*np.clip(((np.mgrid[0:H,0:W][1]/W-.5)*2)**2*.55+((np.mgrid[0:H,0:W][0]/H-.5)*2)**2*.45,0,1).astype(f32)[...,None]**1.4
 exec(open('/home/claude/ates/sahneler.py').read())

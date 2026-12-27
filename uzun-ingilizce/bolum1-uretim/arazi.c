@@ -24,10 +24,15 @@ static float yer(float x,float z,float t){float h=hg(x,z,t);return h<SU?SU:h;}
 static V gok(V d,float T,V gd,float guc,float ay){ // firtina gogu
  float y=d.y<.0f?0:d.y; float k=1/(y+.12f); float u=d.x*k*34+T*2.2f,w=d.z*k*34+T*.7f; float n=.62f*bil(NZ,1024,u,w)+.28f*bil(NZ,1024,u*2.7f+90,w*2.7f)+.14f*bil(NZ,1024,u*6.3f,w*6.3f+40); float n2=.62f*bil(NZ,1024,u-gd.x*7,w-gd.z*7)+.28f*bil(NZ,1024,(u-gd.x*4)*2.7f+90,(w-gd.z*4)*2.7f)+.14f*.5f; float yg=ss(.30f,.62f,n), kab=cl((n2-n)*3.2f+.45f,0,1.2f);
  V a=v(.016f,.024f,.044f),b=v(.085f,.115f,.175f); V c=add(mul(a,1-yg*.55f),mul(b,kab*(.25f+.45f*yg))); float s=powf(cl(dot(nor(v(d.x,0,d.z)),gd),0,1),3)*expf(-y*7)*guc; c=add(c,mul(v(.62f,.27f,.11f),s*(.30f+.75f*(1-yg)+.35f*kab))); c=add(c,mul(v(.10f,.125f,.165f),expf(-y*9)*.6f)); (void)ay; return c;}
-static void satir(int y){
+static float *DP; static int DW,DH;
+#define BL 8
+static float yuru_(V cp,V d,float t,int*hit,float*pp){float pt=t*.98f;*hit=0;for(int i=0;i<220&&t<5200;i++){V p=add(cp,mul(d,t));float h=p.y-yer(p.x,p.z,t);if(h<.0008f*t){*hit=1;break;}pt=t;t+=cl(h*.55f,.004f*t+.004f,120+t*.1f);if(p.y>330&&d.y>0)break;}*pp=pt;return t;}
+static void satir(int y,int on){
  V cp=v(P[0],P[1],P[2]); V f=nor(sub(v(P[3],P[4],P[5]),cp)),r=nor(cro(f,v(0,1,0))),u=cro(r,f); float fov=P[6],T=P[7]; V F=v(P[8],P[9],P[10]); float FI=P[11]; V gd=nor(v(P[12],0,P[13])); float gg=P[14],sis=P[15],par=P[16],roll=P[17],yh=P[18]; float cr=cosf(roll),sr=sinf(roll);
- for(int x=0;x<W;x++){float a=(x+.5f-W*.5f)/H*2*fov,b=-(y+.5f-H*.5f)/H*2*fov;float a2=a*cr-b*sr,b2=a*sr+b*cr;V d=nor(add(f,add(mul(r,a2),mul(u,b2)))); float t=.15f,pt=0;int hit=0;
-  if(d.y<.35f){for(int i=0;i<220&&t<5200;i++){V p=add(cp,mul(d,t));float h=p.y-yer(p.x,p.z,t);if(h<.0008f*t){hit=1;break;}pt=t;t+=cl(h*.55f,.004f*t+.004f,120+t*.1f);if(p.y>330&&d.y>0)break;}
+ for(int x=0;x<(on?DW:W);x++){float px_=on?x*BL:x+.5f,py_=on?y*BL:y+.5f;float a=(px_-W*.5f)/H*2*fov,b=-(py_-H*.5f)/H*2*fov;float a2=a*cr-b*sr,b2=a*sr+b*cr;V d=nor(add(f,add(mul(r,a2),mul(u,b2)))); float t=.15f,pt=0;int hit=0;
+  if(on){float q=1e9f;if(d.y<.35f){q=yuru_(cp,d,.15f,&hit,&pt);if(!hit)q=1e9f;else q=pt;}DP[y*DW+x]=q;continue;}
+  if(d.y<.35f){int gx=x/BL,gy=y/BL;float m=1e9f,mx=0;for(int q=-1;q<3;q++)for(int w=-1;w<3;w++){int A=gx+w,B=gy+q;A=A<0?0:A>=DW?DW-1:A;B=B<0?0:B>=DH?DH-1:B;float z=DP[B*DW+A];if(z<m)m=z;if(z>mx)mx=z;}
+   if(m<1e8f){t=(mx<140&&mx<m*3.2f)?fmaxf(.15f,m*.86f):.15f;V p0=add(cp,mul(d,t));if(p0.y-yer(p0.x,p0.z,t)<0)t=.15f;t=yuru_(cp,d,t,&hit,&pt);}
    if(hit){float lo=pt,hi=t;for(int i=0;i<7;i++){float m=(lo+hi)/2;V p=add(cp,mul(d,m));if(p.y<yer(p.x,p.z,m))hi=m;else lo=m;}t=hi;}}
   V sk=gok(d,T,gd,gg,0),c;
   if(!hit)c=sk; else{V p=add(cp,mul(d,t));float e=.0016f*t+.010f;float h0=hg(p.x,p.z,t);int su=h0<SU;V n;
@@ -42,12 +47,12 @@ static void satir(int y){
   if(FI>0&&yh>0){V l=sub(F,cp);float tb=dot(l,d);if(tb>0&&(!hit||tb<t+1)){V k=sub(l,mul(d,tb));float dd=dot(k,k);c=add(c,mul(v(1,.40f,.10f),yh*FI*.02f/(dd+.02f+tb*tb*.00002f)));}}
   float E=P[19]; float ch[3]={c.x*E,c.y*E,c.z*E}; for(int k=0;k<3;k++){float q=ch[k];q=(q*(2.51f*q+.03f))/(q*(2.43f*q+.59f)+.14f);q=powf(cl(q,0,1),1/2.2f)*255+rn(x,y,k+(int)(T*24))*1.2f-.1f;O[(y*W+x)*3+k]=cl(q,0,255);}
  }}
-static int ns; static pthread_mutex_t mu=PTHREAD_MUTEX_INITIALIZER; static void*is(void*_){for(;;){pthread_mutex_lock(&mu);int y=ns++;pthread_mutex_unlock(&mu);if(y>=H)return 0;satir(y);}}
-int main(int c,char**a){W=atoi(a[1]);H=atoi(a[2]);O=malloc(W*H*3);H1=malloc(4*N1*N1);H2=malloc(4*N2*N2);H3=malloc(4*N3*N3);NZ=malloc(4*1024*1024);
+static int ns,asama; static pthread_mutex_t mu=PTHREAD_MUTEX_INITIALIZER; static void*is(void*_){for(;;){pthread_mutex_lock(&mu);int y=ns++;pthread_mutex_unlock(&mu);if(y>=(asama?DH:H))return 0;satir(y,asama);}}
+int main(int c,char**a){W=atoi(a[1]);H=atoi(a[2]);O=malloc(W*H*3);DW=W/BL+2;DH=H/BL+2;DP=malloc(4*DW*DH);H1=malloc(4*N1*N1);H2=malloc(4*N2*N2);H3=malloc(4*N3*N3);NZ=malloc(4*1024*1024);
  FILE*ff=fopen("harita.bin","rb");if(ff){size_t z=fread(H1,4,N1*N1,ff)+fread(H2,4,N2*N2,ff)+fread(H3,4,(size_t)N3*N3,ff)+fread(NZ,4,1<<20,ff);(void)z;fclose(ff);}else{
  for(int j=0;j<N1;j++)for(int i=0;i<N1;i++){float x=i*8.f/N1,y=j*8.f/N1;float n=fb(x,y,8,9,11,.5f),r=1-fabsf(2*fb(x+3,y+5,8,8,31,.48f)-1);H1[j*N1+i]=cl((.55f*n+.75f*r*r-.42f),-.02f,1)*1.25f;}
  for(int j=0;j<N2;j++)for(int i=0;i<N2;i++){float x=i/(float)N2,y=j/(float)N2;H2[j*N2+i]=(fb(x*32,y*32,32,6,51,.5f)-.5f)*2.4f+.85f*tas(x*110,y*110,110,71,.80f)+.05f;}
  for(int j=0;j<N3;j++)for(int i=0;i<N3;i++){float x=i/(float)N3,y=j/(float)N3;H3[j*N3+i]=.19f*tas(x*52,y*52,52,91,.35f)+.085f*tas(x*150,y*150,150,95,.25f)+.035f*tas(x*420,y*420,420,98,.15f)+.05f*(fb(x*64,y*64,64,6,99,.55f)-.5f);}
  for(int j=0;j<1024;j++)for(int i=0;i<1024;i++)NZ[j*1024+i]=fb(i/32.f,j/32.f,32,6,7,.52f);
  ff=fopen("harita.bin","wb");fwrite(H1,4,N1*N1,ff);fwrite(H2,4,N2*N2,ff);fwrite(H3,4,(size_t)N3*N3,ff);fwrite(NZ,4,1<<20,ff);fclose(ff);}
- for(;;){for(int k=0;k<24;k++)if(scanf("%f",&P[k])!=1)return 0; if(c>3){fprintf(stderr,"%f\n",yer(P[0],P[2],1));} ns=0;pthread_t t[2];for(int i=0;i<2;i++)pthread_create(t+i,0,is,0);for(int i=0;i<2;i++)pthread_join(t[i],0);fwrite(O,3,W*H,stdout);fflush(stdout);}}
+ for(;;){for(int k=0;k<24;k++)if(scanf("%f",&P[k])!=1)return 0; if(c>3){fprintf(stderr,"%f\n",yer(P[0],P[2],1));} for(asama=1;asama>=0;asama--){ns=0;pthread_t t[2];for(int i=0;i<2;i++)pthread_create(t+i,0,is,0);for(int i=0;i<2;i++)pthread_join(t[i],0);}fwrite(O,3,W*H,stdout);fflush(stdout);}}

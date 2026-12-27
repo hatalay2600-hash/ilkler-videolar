@@ -6,3 +6,5 @@
    - Kanal kararı kullanıcıda (Türkçe kanala koymama önerildi).
 
 **27 Ara, kullanıcı: "11 dakikalık bölümler yap".** 63 dk'lık film 6 bölüm oldu (11:14, 11:42, 10:22, 10:50, 12:03, 11:21; toplam ~67,5 dk). Dağılım `alti_bolum.py`, 1. bölümün tam metni `bolum1.md`. Ses/görüntü başlamadı.
+
+**27 Ara 23:20:** 1. bölümün sesi alındı (`bolum1-uretim/p1..p3.mp3`, kelime zamanları `.json`; toplam 8:52, plan 11 dk idi, metin ~2 dk uzatılacak). Açılış parçası (0–32,6 sn, 15 çekim) çizildi ve kullanıcıya gönderildi, TARZ ONAYI BEKLENİYOR. Onaysız kalanı çizme. Kod: `arazi.c` (gcc -O3 -march=native -ffast-math ... -lm -lpthread), `cekim2.py plan.py`, `kur.py`, `mix.py`. Çalışma yeri /home/claude/ates. Render ~2-4 sn/kare.
