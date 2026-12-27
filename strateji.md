@@ -46,6 +46,21 @@ Kurallar (her yeni Shorts):
 7. **Yayın ritmi (kullanıcı 21 Ara 2026, "günde 1 / 17:45" kararının yerine; hafızadan aktarıldı):** günde 2 İlkler Shorts, 13:15 ve 17:45 (TR), Instagram, TikTok ve YouTube'da birlikte; ayrıca Pazar günü 1 uzun video.
 8. Ölçülemeyen ama olası etken: kanal adı "Halit ATALAY" ve kanalda Lego/oyuncak/tarih karışık olduğu için Shorts izleyicisi kanal sayfasında "İlkler"i görmüyor. Bu durum abone olmayı düşürebilir. Veriyle kanıtlanmadı, karar kullanıcıda.
 
+## Haftalık kontrol (27 Ara 2026, vidIQ, veri 24 Ara'ya kadar). Kural değişmedi, %100 hedefi ve ayrıntı standardı aynen geçerli
+- **Hafta (18–24 Ara) / önceki (11–17 Ara):**
+  - Shorts gerçek izlenme (engagedViews): 7.388 / 6.198.
+  - Abone: 5 / 2. 1.000'de abone 0,68 / 0,32 (hedef 2+).
+  - Beğeni: 75 / 33. 1.000'de beğeni 10,2 / 5,3 (hedef 20+).
+  - **Ortalama izlenme yüzdesi: %34,1 / %39,3 (düştü; hedef %100).** Ortalama izleme süresi 17,8 / 17,6 sn.
+  - engagedViews/views %57 / %54: deneme grubunun ~%43'ü hâlâ ilk saniyede kaydırıyor.
+- **23 Ara ANA KURALI bu veride henüz denenmedi:** 13–24 Ara'da çıkan 15 Shorts'un 14'ü 47–60 sn (22–24 Ara'dakiler tam 60 sn). 35–45 sn'lik video yok. Tek kısa video Çorap (24 Ara 17:45, 28 sn), kuraldaki alt sınırın da altında.
+- **Süreye göre (13–26 Ara analitiği):** 28 sn (1 video) %57,6, 1.000'de 10,7 beğeni ve 1,19 abone. 47–60 sn (14 video) %31,6, 1.000'de 11,3 beğeni ve 0,55 abone.
+  - Çorap herkese açık sayaçta 2.381'e ulaştı (27 Ara); son 14 günde 2.000'i geçen tek video o. 47–60 sn'lik 14 videonun hepsi 983–1.291 izlenmede durdu.
+- **En önemli bulgu:** ortalama izleme süresi videonun uzunluğundan bağımsız olarak 15–20 sn (Çorap 16 sn, 60 sn'likler 15–20 sn). Yani kısaltmak yüzdeyi yükseltiyor ama izleyiciyi daha uzun tutmuyor. %100'e giden yol 10.–16. sn'deki kopuşu kapatmak. Bu, 26 Ara'daki 7.–10. sn merak sorusu kuralını destekliyor (henüz ölçülmedi).
+- **Saat (az örnek, hüküm yok):** 13:15 (3 video) %29,4, 0 abone, 1.000'de 8,4 beğeni. 17:45 (≥45 sn, 9 video) %31,3, 5 abone, 1.000'de 12,9 beğeni.
+- **20 Ara'daki 27 Ara karar noktası:** 18–24 Ara videolarında izlenme yüzdesi %45'e (gerçekleşen ~%30) ve 1.000'de beğeni 15'e (gerçekleşen ~12) çıkmadı. Kural gereği süre kullanıcıya yeniden soruluyor. Ayrıca iki kural çelişiyor: ANA KURAL "35–45 sn" diyor, 24 Ara'daki açılış kuralı "Shorts 30 sn civarı" diyor. Karar kullanıcıda; o zamana kadar ANA KURAL (35–45 sn) geçerli.
+- **Sonraki ölçüm:** 25 Ara ve sonrası Shorts'lar (gözlük, Lego, matkap, ameliyat, ninni, pantolon…) 3 Oca haftalık kontrolünde ilk 35–45 sn / merak sorusu grubu olarak ölçülecek. 7 video dolunca ANA KURAL 5'teki değerlendirme yapılacak.
+
 ## KARAR (13 Ara 2026, kullanıcı): GÜNDE 1 VİDEO (21 Ara: günde 2, 13:15 + 17:45 — ANA KURAL 7) — bu bölüm aşağıdaki çelişen kuralların yerine geçer
 - Kullanıcı: "3 video denedim olmadı, 2 denedim olmadı, 1 deneyelim." Artık **günde tek Shorts**, daha özenli.
 - **Saat (TR): her gün 17:45 — SABİT, değiştirme** (kullanıcı 13 Ara: "21 çok geç, bu saat değişmesin"). Hafta sonu dahil, Çatalhöyük dahil hep 17:45.

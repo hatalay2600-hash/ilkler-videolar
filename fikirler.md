@@ -2,6 +2,89 @@
 
 Her hafta en üste yeni bölüm eklenir. Yapmadan önce konular.md'ye bak, kaynakları tek tek doğrula.
 
+## 27 Aralık 2026 — haftalık analiz (YouTube, vidIQ)
+
+**Dayanak.**
+- Kanal verisi (13–26 Ara, 15 Shorts): tek 28 sn'lik video (Çorap) %57,6 izlendi. 47–60 sn'lik 14 video ortalama %31,6'da kaldı.
+- Ortalama izleme süresi uzunluktan bağımsız olarak 15–20 sn. İzleyici 16. sn civarında gidiyor; yani 7.–16. sn'deki merak sorusu ve sürpriz her şeyi belirliyor.
+- Beğeni hedefini (1.000'de 20+) geçen tek video Bertha Benz oldu (23,0). En çok abone getiren video Çocuk mektubu (2 abone, 1.000'de 3,3).
+- vidIQ outliers (İngilizce Shorts, bu ay, etkileşim %2+): "sıradan biri kazarken buldu" (18x, 22x, 148x), "neredeyse çöpe atıyorlardı" (ilk Neandertal, 5,5x), "mağara adamının dişi çürüyünce ne yaptı" (96x, gündelik dert), "Hasanlu âşıkları" (19 sn, 2,8x, insan bağı).
+- Türkçe "rising" aramasında arkeolojiyle ilgili sonuç yok; tek satır bir dizi adı ("kuruluş orhan"). Bu hafta da Türkçe arama verisi konu seçimine yardım etmiyor.
+
+Hepsinde sıra aynı: 0–7 sn açılış (sonuç önce, tek sahne + tek kişi, soru yok) → 7–10 sn tek merak sorusu (doğal cümle, "cevap sonda" denmez) → 12–18 sn abone hatırlatması → gelişme → son 3–6 sn'de cevap, ilk cümleye bağlanır → tek kısa "Sence…?". Hedef süre 35–40 sn.
+
+### 1. Sesini kaydetti, ama hiç dinleyemedi — Scott de Martinville, 1860 ← önce bunu yap
+- **Konu:** Fransız matbaacı Édouard-Léon Scott de Martinville, 1860'ta fonotograf denen aletiyle "Au clair de la lune" şarkısını isli kâğıda çizgi olarak kaydetti. Alet sesi geri çalamıyordu. 2008'de First Sounds grubu ve ABD'deki Lawrence Berkeley Ulusal Laboratuvarı kâğıdı tarayıp çizgiyi sese çevirdi. Önce kadın ya da çocuk sesi sanıldı. Sonra kaydın yanlış hızda çalındığı anlaşıldı: yavaşlatılınca bir erkek sesi çıktı, büyük ihtimal Scott'ın kendisi.
+- **Kaynak tipi:** ulusal laboratuvar (LBNL, Carl Haber), First Sounds (David Giovannoni) yayınları, Paris'teki Fransız Bilimler Akademisi arşivi. *Doğrulanmalı:* kâğıdın tam olarak hangi arşivden çıktığı (Akademi mi, INPI mi), kayıt tarihi (9 Nisan 1860), hız düzeltmesinin yılı (2009?). Ayrıca sesin videoda çalınıp çalınamayacağı: 1860 kaydı telifsiz, ama First Sounds'un yaptığı ses dönüşümünün kullanım izni kontrol edilmeli.
+- **İlk kare:** tek adam, ekranın yarısından büyük. Boru biçiminde bir huniye ağzını dayamış şarkı söylüyor. Yanında dönen silindirde isli kâğıt var, üstünde dalgalı bir çizgi uzuyor. Büyük yazı: "SESİNİ KAYDETTİ… HİÇ DUYAMADI".
+- **İlk cümle:** "Bu adam 1860'ta kendi sesini kaydetti, ama ömrü boyunca bir kez bile dinleyemedi."
+- **5. sn sürprizi:** "Çünkü makinesi sesi çalmıyordu. Sadece kâğıda çizgi çiziyordu." (Sahne aynı, kâğıda yakın plan.)
+- **Merak sorusu (7–10 sn):** "148 yıl sonra o çizgiler çalındığında şarkıyı kim söylüyordu?"
+- **Arada ipucu:** 2008'de Amerika'da bir laboratuvar kâğıdı taradı ve bilgisayar çizgiyi sese çevirdi. Kulaklıktan ince bir kadın sesi geldi, gazeteler "ilk kayıttaki kız" diye yazdı.
+- **Dönüm noktası:** bir yıl sonra kaydı iki kat hızlı çaldıkları fark edildi.
+- **Son cümle (döngü):** "Yavaşlatınca çıkan ses kızın değil, Scott'ındı. Kendi sesini 148 yıl sonra ilk kez başkaları dinledi." → başa dönünce yine "kendi sesini kaydetti…" diye açılıyor. Ardından tek kısa cümle: "Sence sesini duysa tanır mıydı?"
+- **Tahmini süre:** 38 sn.
+- **Başlık:** `Sesini Kaydetti, 148 Yıl Kimse Duyamadı! 🎙️ #shorts` (cevap başlıkta sızmıyor).
+- **Neden %100 tutabilir:** tek kişi, tek nesne. Sürpriz iki kez ters dönüyor (sesi çalamıyor → kız sesi → aslında kendisi). Son saniyede gerçek sesin duyulması (izin varsa) izleyiciyi sona kadar tutar. Döngü doğal, çünkü son cümle ilk cümlenin tamamlanmış hâli.
+
+### 2. İnek kemiğiyle buzda kaymak — bilinen en eski patenler (Finlandiya)
+- **Konu:** binlerce yıl önce Kuzey Avrupa'da insanlar hayvan kemiğini (at ya da sığır ayak kemiği) ayakkabısına bağlayıp donmuş göllerde kaydı. Oxford Üniversitesi'nden Federico Formenti ve Alberto Minetti, bu patenlerin en çok Finlandiya'da işe yaradığını öne sürdü. Kemik patenlerin kopyalarını gönüllülerin ayağına bağlayıp buz pistinde hız ve enerji ölçtüler.
+- **Kaynak tipi:** hakemli yayın (Formenti & Minetti, *Biological Journal of the Linnean Society*, 2008; Oxford Üniversitesi). Müze tarafı: kemik patenler pek çok Kuzey Avrupa müzesinde var (örnek müze adı doğrulanmalı). *Doğrulanmalı:* yaş (~MÖ 3000 / "5.000 yıl" ifadesi), ölçülen hız ve enerji kazancı, "ilk" iddiası. "Bilinen en eski patenlerden" demek daha güvenli.
+- **İlk kare:** donmuş göl, tek adam, büyük ve yakın. Kalın bir inek kemiğini deri kayışla botuna bağlıyor, kalkıyor ve sopasını buza dayayıp kaymaya başlıyor. Büyük yazı: "5.000 YIL ÖNCE KEMİKLE PATEN".
+- **İlk cümle:** "Bu adam ayağına inek kemiği bağladı ve gölün üstünde kaymaya başladı."
+- **5. sn sürprizi:** "Kemiğin altı bilenmemişti. Kaymayı sağlayan, kemiğin kendi yağlı yüzeyiydi." (*Doğrulanmalı*; kaynakta yoksa yerine "Patenin ucu yoktu, fren de yoktu; durmak için tek şey elindeki sopaydı.")
+- **Merak sorusu (7–10 sn):** "Bu kemiklerle kış boyunca ne kadar yol gidebiliyorlardı?"
+- **Arada ipucu:** 2008'de bilim insanları bunu denemek için aynı kemiklerin kopyasını kendi ayaklarına bağlayıp buz pistine çıktı (komik, insani an).
+- **Dönüm noktası:** ölçüm sonucu: yürümekten çok daha az yorulduklarını gördüler (rakam doğrulanmalı).
+- **Son cümle (döngü):** cevap (kaynaktaki hız ya da günlük mesafe) + "Bugünkü buz pateni de işte bu inek kemiğinden çıktı, o göl üstünde kayan adamdan." → başa dönünce aynı adam kemiği bağlıyor. Sonra: "Sence sen bununla kaç adım giderdin?"
+- **Tahmini süre:** 37 sn.
+- **Başlık:** `5.000 Yıl Önce İnek Kemiğiyle Paten Kaydılar! ⛸️ #shorts`
+- **Neden %100 tutabilir:** sessiz izleyen de ilk karede anlıyor (kemik + bot + buz). Ortada bilim insanlarının kemikle kayması komik bir ikinci sürpriz. Aralık–Ocak'ta mevsimine de uyuyor. Gündelik ve elle tutulur olması Çorap videosunu andırıyor (%57,6).
+
+### 3. Firavunun köpeği Abuwtiyuw — adı bilinen ilk köpeklerden
+- **Konu:** Eski Krallık Mısır'ında hükümdarın muhafız köpeği Abuwtiyuw öldüğünde, kral ona kraliyet hazinesinden tabut, ince keten, tütsü ve kokulu yağ verilmesini emretti ve taş ustalarına mezar yaptırdı. Bunu anlatan yazıtlı taş 1935'te Giza'da George Reisner'ın kazısında bulundu.
+- **Kaynak tipi:** müze + kazı yayını (Harvard–Boston Güzel Sanatlar Müzesi Giza kazısı; Reisner, *Bulletin of the Museum of Fine Arts* 1936; taş bugün Kahire Mısır Müzesi'nde). *Doğrulanmalı:* hangi firavun olduğu (adı geçmiyor, 4.–6. hanedan tahmini), taşın müzesi, köpeğin adının okunuşu ve anlamı. Mezarın kendisi bulunmadı; bunu "mezarı hâlâ kayıp" diye kullan, uydurma ayrıntı ekleme.
+- **İlk kare:** tek kişi, büyük: firavun, kucağında ya da yanında ince uzun, kulakları dik bir av köpeği. Firavun eliyle köpeğin başını okşuyor, arkasında taş ustası taşa bir isim kazıyor. Büyük yazı: "KÖPEĞİNE DEVLET CENAZESİ".
+- **İlk cümle:** "Bu firavun köpeği ölünce ona kendi hazinesinden tabut yaptırdı."
+- **5. sn sürprizi:** "Bir de ince keten, tütsü ve kokulu yağ gönderdi. Bunlar o zaman soylulara yapılan cenazenin malzemesiydi."
+- **Merak sorusu (7–10 sn):** "Köpeğin adını 4.500 yıl sonra nasıl öğrendik?"
+- **Arada ipucu:** 1935'te Giza'da kazı yapan Amerikalılar bir duvarın içinde, başka bir işe kullanılmış bir taş buldu.
+- **Dönüm noktası:** taşın üstünde kralın emri yazıyordu: köpeğin onurlandırılmasını istiyordu.
+- **Son cümle (döngü):** "Taşta köpeğin adı da vardı: Abuwtiyuw. Firavunun kendi adı yazmıyor, ama köpeğinki 4.500 yıldır duruyor." → başa döner: "Bu firavun köpeği ölünce…". Sonra: "Sence senin köpeğin adı 4.500 yıl kalır mı?"
+- **Tahmini süre:** 40 sn.
+- **Başlık:** `Firavun Köpeğine Devlet Cenazesi Yaptı! 🐕 #shorts`
+- **Neden %100 tutabilir:** insan–hayvan bağı (abone getiren tip) ve komik bir orantısızlık (köpeğe devlet töreni). Son cümledeki ters dönüş (kralın adı yok, köpeğinki var) güçlü bir kapanış. Uyarı: 18 Ara'daki hasta köpek videosu %27 izlendi. Fark yaratmak için sahneler duygusal ve yavaş değil, hızlı ve komik olmalı.
+
+### 4. İlk trafik lambası bir ay dayandı, sonra patladı — Londra 1868
+- **Konu:** demiryolu sinyal mühendisi John Peake Knight'ın tasarladığı gazlı trafik lambası, 10 Aralık 1868'de Londra'da Parlamento binasının önüne kuruldu. Gündüz semafor kollarıyla, gece kırmızı–yeşil gaz ışığıyla çalışıyordu ve bir polis onu elle çeviriyordu. Birkaç hafta sonra, Ocak 1869'da gaz kaçağı yüzünden patladı ve lambayı çalıştıran polis yaralandı. Lamba kaldırıldı.
+- **Kaynak tipi:** müze/kurum (Londra Ulaşım Müzesi, İngiltere Parlamentosu ya da Westminster tarih sayfaları), dönemin gazeteleri. *Doğrulanmalı:* polisin yaralandığı mı öldüğü mü (kaynaklar ayrışıyor; emin olunmazsa "ağır yaralandı, anlatılana göre" de), patlama tarihi, Londra'da bir sonraki trafik lambasının yılı (1920'ler ya da 1931 iddiaları var).
+- **İlk kare:** tek polis, büyük, kaskı ve bıyığıyla direğin dibinde bir kolu çeviriyor. Tepede kırmızı gaz ışığı yanıyor, sonra "PUF": ışık alev topuna dönüyor, polisin kaskı uçuyor. Büyük yazı: "İLK TRAFİK LAMBASI PATLADI".
+- **İlk cümle:** "Dünyanın ilk trafik lambası bir ay bile dayanmadı, patladı."
+- **5. sn sürprizi:** "Elektrik yoktu, lamba gazla yanıyordu. Kırmızıyla yeşil arasında geçişi de bir polis elle yapıyordu."
+- **Merak sorusu (7–10 sn):** "Londra bir sonraki trafik lambasına kaç yıl sonra cesaret edebildi?"
+- **Arada ipucu:** fikir trenlerden gelmişti. Knight demiryolu sinyalini atlı arabalara uyarlamıştı.
+- **Dönüm noktası:** patlamadan sonra lamba söküldü ve Londra'da kavşaklar yine polislerin eline kaldı.
+- **Son cümle (döngü):** "[doğrulanmış yıl sayısı] yıl hiç trafik lambası olmadı. Bugün her kavşakta yanan o ışığın ilki, bir ay bile dayanmayıp patlayan bu lambaydı." → başa döner. Sonra: "Sence o polis bir daha kolu çevirir miydi?"
+- **Tahmini süre:** 36 sn.
+- **Başlık:** `Dünyanın İLK Trafik Lambası Bir Ayda Patladı! 🚦 #shorts`
+- **Neden %100 tutabilir:** ilk karede hem sonuç hem eylem var (patlama). Bertha Benz (1.000'de 23 beğeni) ve hız cezası gibi "trafiğin ilkleri" hattına uyuyor. Herkesin her gün gördüğü bir nesne.
+
+### 5. Öpüşmenin bilinen ilk kaydı — Mezopotamya, ~4.500 yıl
+- **Konu:** Kopenhag Üniversitesi'nden Troels Pank Arbøll ve Oxford'dan Sophie Lund Rasmussen, Mezopotamya'daki kil tabletlere dayanarak romantik öpüşmenin MÖ ~2500'de yazıya geçtiğini, yani sanılandan (Hindistan, MÖ ~1500) yaklaşık 1.000 yıl önce kayda girdiğini yazdı. Makalede öpüşmenin bazı hastalıkların (uçuk virüsü HSV-1) yayılmasında rol oynamış olabileceği de tartışılıyor.
+- **Kaynak tipi:** hakemli yayın (Arbøll & Rasmussen, *Science*, Mayıs 2023; Kopenhag Üniversitesi). *Doğrulanmalı:* hangi tablet ya da metin örneği (örnek cümle makaleden alınmalı, uydurulmamalı), "MÖ 2500" tarihi, hastalık bağlantısının makalede ne kadar kesin söylendiği ("olabilir" düzeyinde).
+- **İlk kare:** tek kâtip, büyük, kil tableti eline almış, yazı çubuğuyla yazıyor. Yazdıkça tabletin üstünde iki küçük çizgi figür öpüşüyor (animasyon), kâtip utanıp kızarıyor. Büyük yazı: "ÖPÜCÜK 4.500 YIL ÖNCE YAZILDI".
+- **İlk cümle:** "Öpüşmeyi biz bulmadık. Bu kâtip onu 4.500 yıl önce kile yazdı."
+- **5. sn sürprizi:** "Üstelik bu, uzun süre 'ilk' sanılan Hint kaydından 1.000 yıl daha eski."
+- **Merak sorusu (7–10 sn):** "Peki eski doktorlar tabletlere öpüşme hakkında ne not düşmüş olabilir?" (Makalede tıp metni bağlantısı doğrulanmazsa bu soru değiştirilir.)
+- **Arada ipucu:** tabletlerde öpüşme hem evli çiftler hem gizli aşklar için geçiyor (doğrulanmalı).
+- **Dönüm noktası:** bilim insanlarına göre öpüşmenin yayılmasıyla bir hastalık da yayılmış olabilir.
+- **Son cümle (döngü):** "Araştırmacılara göre o öpücüklerle birlikte uçuk da yayıldı. Yani dudağındaki uçuğun tarihi de bu kâtibin yazdığı öpücüğe kadar gidiyor." → başa döner. Sonra: "Sence buna değer miydi?"
+- **Tahmini süre:** 38 sn.
+- **Başlık:** `Öpüşmenin İLK Kaydı 4.500 Yıl Önce Kilde! 💋 #shorts`
+- **Neden %100 tutabilir:** herkesin hayatından bir konu ve beklenmedik, komik bir son (uçuk). Uyarı: 24 Ara'daki "duvarda aşk kavgası" %30 izlendi. Fark burada sonun ters dönmesi ve 60 değil 38 sn olması; yine de aşk teması tek başına garanti değil. Aile izleyicisi için dil sade, cinsel ayrıntı yok.
+
+**Önerilen sıra:** 1 (ses) → 4 (trafik lambası) → 2 (paten) → 3 (köpek) → 5 (öpücük). İlk ikisinde "tek nesne + iki kez ters dönen sürpriz" var ve bu haftanın en güçlü kalıbı (Çorap ve Benz) buna en yakın olanlar.
+
 ## 25 Aralık 2026 — sosyal medya konu analizi (YouTube + Instagram + TikTok, vidIQ)
 
 **Durum: ÖNERİ. Kullanıcı üretimi durdurdu ("devam" deyince başlanacak); konu yönünü henüz onaylamadı.**
