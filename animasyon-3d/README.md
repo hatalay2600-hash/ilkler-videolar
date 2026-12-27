@@ -2,6 +2,8 @@
 Karakter bir kere kurulur; hareketleri arka plansız çizilip `arsiv/<kişi>/<hareket>/NNN.webp` (600x914, alfa, 24 fps) olarak saklanır. Videoda yeniden ÇİZİLMEZ, sahneye konur. Görünüm: `ornek/uc-kisi.jpg`.
 **Kullanıcı onaylamadan günlük videolarda kullanma, mevcut animasyon stilini değiştirme.**
 
+**27 Ara: kafa yapısı düzeltildi (kullanıcı "tuhaf" dedi). `arsiv/usta` ESKİ kafayla çizilmiş, kullanma; onaydan sonra yeniden çizilecek.**
+
 ## Arşivdekiler
 `usta`: yuru (24 kare, döngü, sağa), selam (40), konus (44), sasir (34), gul (36). Hareketler dinlenme pozunda başlayıp bittiği için art arda bağlanır. `dusun` kodda hazır, arşivde yok.
 

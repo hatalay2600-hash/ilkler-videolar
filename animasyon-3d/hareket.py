@@ -35,7 +35,7 @@ def sasir(k,f,n=48):
     P,_=temel(k,f); t=S2((f-5)/5)*(1-S2((f-n+9)/9)); on=S2(f/5)*(1-S2((f-5)/4)); z=1+.25*math.exp(-max(0,f-10)/4)*sin(max(0,f-10)*.9)
     Q=ek(P,**{'upperarm01_R':[('z',14),('x',-30)],'lowerarm01_R':[('z',-58),('x',-66)],'upperarm01_L':[('z',-14),('x',-30)],'lowerarm01_L':[('z',58),('x',-66)],'clavicle_R':[('z',-9)],'clavicle_L':[('z',9)]}); Q.update(parmak(k,'R',-.05)); Q.update(parmak(k,'L',-.05)); Q['head']=[('x',-7)]; Q['spine03']=[('x',-6)]
     P=kar(P,Q,t*z); P['spine02']=P.get('spine02',[])+[('x',5*on)]
-    return dict(P=P,yuz=dict(gul=.3*(1-t),kkalk=.1+1.25*t,acik=.9*t,ac=.95*t,o=.25*t,kir=max(kirp(f,[4,n-4]),.7*on)),bak=(0,1),kay=.03*max(0,sin(pi*min(1,max(0,(f-5)/9)))))
+    return dict(P=P,yuz=dict(gul=.3*(1-t),kkalk=.1+1.25*t,acik=.9*t,ac=.80*t,o=.0,kir=max(kirp(f,[4,n-4]),.7*on)),bak=(0,1),kay=.03*max(0,sin(pi*min(1,max(0,(f-5)/9)))))
 def gulme(k,f,n=60):
     P,_=temel(k,f); t=S2(f/8)*(1-S2((f-n+9)/9)); h=sin(f/24*2*pi*4.2)
     by=k.J[B['spine03']['head']][1]; Q=dict(P); Q.update(kol(k,'R',[-.95,by-.15+.05*h,1.95],[-1,-.3,-.2],[1,-.1,.1])); Q.update(kol(k,'L',[2.3,by-.6,1.3],[1,-.4,-.6],[.1,-.6,.8])); Q['clavicle.R']=[('z',4-3*h)]; Q['clavicle.L']=[('z',-4+3*h)]; Q.update(parmak(k,'R',.12)); Q.update(parmak(k,'L',.25)); Q['head']=[('x',-13+2.4*h),('z',4)]; Q['spine03']=[('x',-5+1.8*h)]

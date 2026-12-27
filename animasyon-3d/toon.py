@@ -8,17 +8,17 @@ from mathutils.kdtree import KDTree
 sin,cos,pi=math.sin,math.cos,math.pi
 E_='expression/units/caucasian/'; M='macrodetails/'
 hd=I.kol('head'); wh=sum(W[b] for b in hd); wn=sum(W[b] for b in('neck01','neck02','neck03'))
-GR=.90; GO=np.array([-.02,0,-.03])
+GR=.855; GO=np.array([-.055,.02,-.03])
 sm=lambda x:np.clip(x,0,1)**2*(3-2*np.clip(x,0,1))
 def yukle(p,w=1):
     try: return w*tg(p)
     except FileNotFoundError: print('yok',p); return np.zeros_like(V)
 ERKEK=dict(hedef=[(M+'caucasian-male-young',.78),(M+'caucasian-male-child',.22),(M+'universal-male-young-averagemuscle-averageweight',.72),(M+'universal-male-child-averagemuscle-averageweight',.28),
-  ('nose/nose-scale-vert-decr',.3),('nose/nose-scale-horiz-incr',.55),('nose/nose-point-width-incr',.6),('nose/nose-volume-incr',.45),('chin/chin-width-incr',.35),('chin/chin-prominent-incr',.3),('head/head-oval',.3),('mouth/mouth-scale-horiz-incr',.3),('neck/neck-scale-horiz-decr',.45)],
-  goz=1.72,kafa=1.55,bacak=.84,el=1.22,acik=1.15)
+  ('nose/nose-scale-horiz-incr',.45),('nose/nose-scale-depth-incr',.55),('nose/nose-point-width-incr',.5),('nose/nose-volume-incr',.5),('chin/chin-width-incr',.6),('chin/chin-prominent-incr',.3),('head/head-square',.35),('head/head-round',.25),('mouth/mouth-scale-horiz-incr',.3)],
+  goz=1.72,kafa=1.60,bacak=.84,el=1.22,acik=1.15)
 class Kisi:
     SEC={}
-    def __init__(s,T=ERKEK,ten=(.84,.455,.275),goz=(.10,.036,.010),sac=(.030,.011,.005),tunik=(.56,.20,.022),pant=(.045,.07,.13),bot=(.10,.035,.013),kus=(.36,.022,.016),sakal=True,tohum=1,x=0):
+    def __init__(s,T=ERKEK,ten=(.84,.455,.275),goz=(.075,.026,.008),sac=(.030,.011,.005),tunik=(.56,.20,.022),pant=(.045,.07,.13),bot=(.10,.035,.013),kus=(.36,.022,.016),sakal=True,tohum=1,x=0):
         s.r=np.random.default_rng(tohum); R=V.copy()
         for p,w in T['hedef']: R+=yukle(p,w)
         # gozleri buyut: goz merkezinden yumusak genisletme
@@ -28,11 +28,13 @@ class Kisi:
             q=R[np.unique(np.array(F[f'helper-{e}-eye']))]; c[e]=(q.max(0)+q.min(0))/2
         kaf=wh>.3
         D0=np.zeros_like(R)
-        for e in'lr':
-            d=np.linalg.norm((R-c[e])*[1,1,.8],axis=1); f=(T['goz']-1)*(1-sm((d-.17)/.58)); D0+=(R-c[e])*f[:,None]*kaf[:,None]
-        R=R+D0; ay=.085  # gozler biraz ayrilsin
+        for e in'lr':  # yalniz goz cevresi; yana ve yukari, one dogru degil
+            q=R-c[e]; d=np.linalg.norm(q*[1,1,.9],axis=1); f=(T['goz']-1)*(1-sm((d-.18)/.62))*kaf; D0+=q*f[:,None]*np.where(d<.27,1,1-sm((d-.27)/.16))[:,None]**np.array([0,0,1])
+        R=R+D0; ay=T.get('ay',-.03)
         for e,sg in(('l',1),('r',-1)):
-            d=np.linalg.norm(R-c[e],axis=1); R[:,0]+=sg*ay*(1-sm((d-.36)/.55))*kaf
+            d=np.linalg.norm(R-c[e],axis=1); R[:,0]+=sg*ay*(1-sm((d-.30)/.5))*kaf
+        R=s._kafatasi(R,c,T)
+        yy=R[:,1]; bo=R[I.J['neck01____head'] if 'neck01____head' in I.J else np.unique(np.array(F['body']))[:1]].mean(0); gv=1-np.clip(wh+wn,0,1); ax_=np.abs(R[:,0]); R[:,0]=np.sign(R[:,0])*(ax_-gv*T.get('dar',.13)*np.minimum(ax_,1.75)*sm((yy+1.2)/2.2))
         # kafa ve eller buyusun, bacak kisalsin
         J0={k:R[v].mean(0) for k,v in I.J.items()}; h=J0[B['head']['head']]; h=h+np.array([0,-.12,0])
         R=h+(R-h)*(1+(T['kafa']-1)*np.clip(wh+.35*wn,0,1))[:,None]
@@ -44,13 +46,35 @@ class Kisi:
         # yuz birimleri (buyuyen kafaya olcekli)
         g=lambda *a:sum(yukle(E_+p,w) for p,w in a)*k
         s.U=dict(kir=[g(('eye-left-closure',1)),g(('eye-right-closure',1))],acik=g(('eye-left-opened-up',1),('eye-right-opened-up',1)),kis=g(('eye-left-slit',1),('eye-right-slit',1)),
-            gul=g(('mouth-corner-puller',1)),ac=g(('mouth-open',1)),o=g(('mouth-pursing',.8),('mouth-protusion',.5)),uz=g(('mouth-depression',1)),kkalk=g(('eyebrows-left-up',1),('eyebrows-right-up',1)),kic=g(('eyebrows-left-inner-up',1),('eyebrows-right-inner-up',1)),kin=g(('eyebrows-left-down',1),('eyebrows-right-down',1)),kisol=g(('eyebrows-left-up',1)),genis=g(('mouth-retraction',.8),('mouth-part-later',.4)))
+            gul=g(('mouth-corner-puller',.62),('mouth-elevation',.22)),ac=g(('mouth-open',1)),o=g(('mouth-pursing',.8),('mouth-protusion',.5)),uz=g(('mouth-depression',1)),kkalk=g(('eyebrows-left-up',1),('eyebrows-right-up',1)),kic=g(('eyebrows-left-inner-up',1),('eyebrows-right-inner-up',1)),kin=g(('eyebrows-left-down',1),('eyebrows-right-down',1)),kisol=g(('eyebrows-left-up',1)),genis=g(('mouth-retraction',.8),('mouth-part-later',.4)))
         s.U={a:([np.nonzero(np.abs(q).sum(1)>1e-5)[0] for q in b],b) if isinstance(b,list) else (np.nonzero(np.abs(b).sum(1)>1e-5)[0],b) for a,b in s.U.items()}
         s.gozr={}; s.gozc={}
         for e in'lr':
             q=R[np.unique(np.array(F[f'helper-{e}-eye']))]; s.gozc[e]=(q.max(0)+q.min(0))/2+GO*[1 if e=='l' else -1,1,1]; s.gozr[e]=float(np.ptp(q,axis=0)[:2].max()/2)
         s.wm=np.stack([W[b] for b in B],1); s.wm/=np.maximum(s.wm.sum(1),1e-6)[:,None]; s.bn=list(B)
         s.parc=[]; s._kur(ten,goz,sac,tunik,pant,bot,kus,sakal)
+    def _kafatasi(s,R,c,T):
+        """alnin ustunu, yanlari ve arkayi yuvarlak bir kafatasina oturt; kulak ayri tasinir"""
+        gy=c['l'][1]; kaf=wh>.55; bas=np.unique(np.array(F['body'])); m=np.zeros(len(R),bool); m[bas]=True; m&=kaf
+        kul=sum(np.abs(yukle(f'ears/{a}-ear-wing-incr')).sum(1) for a in'lr'); kul=kul>kul.max()*.02
+        P=R[m]; cene=P[(np.abs(P[:,0])<.15)&(P[:,2]>c['l'][2]-.35)][:,1].min(); h1=gy-cene
+        on=P[(np.abs(P[:,0])<.08)&(np.abs(P[:,1]-(gy+.33))<.08)][:,2].max(); arka=P[:,2].min()
+        yan=P[(~kul[m])&(np.abs(P[:,1]-gy)<.12)][:,0].max()
+        C=np.array([0,gy+.24,(on*.52+arka*.48)]); rx=yan*T.get('en',1.08); ry=gy+h1*T.get('tepe',1.10)-C[1]; rf=on+.015-C[2]; rb=C[2]-arka+.03
+        d=R-C; u=d/np.maximum(np.linalg.norm(d,axis=1),1e-6)[:,None]; rz=np.where(u[:,2]>0,rf,rb); ryy=np.where(u[:,1]>0,ry,ry*1.0)
+        n=2.55; ro=(np.abs(u[:,0]/rx)**n+np.abs(u[:,1]/ryy)**n+np.abs(u[:,2]/rz)**n)**(-1/n); hed=C+u*ro[:,None]
+        az=np.degrees(np.arctan2(np.abs(d[:,0]),d[:,2])); bas_y=np.interp(az,[0,30,55,80,110,180],[.40,.36,.16,-.16,-.42,-.50]); w=sm((R[:,1]-gy-bas_y)/np.interp(az,[0,60,100,180],[.30,.34,.40,.45]))*kaf
+        kk=kul&kaf; w2=np.where(kk,0,w); R2=R+(hed-R)*w2[:,None]
+        # kulak: yanindaki yuzeyle birlikte, biraz buyuk
+        for sg in(1,-1):
+            q=kk&(R[:,0]*sg>0); o=R[q]; kb=o[np.argsort(np.abs(o[:,0]))[:12]].mean(0); yk=m&~kk&(R[:,0]*sg>0); dd=np.linalg.norm(R[yk]-kb,axis=1); ix=np.nonzero(yk)[0][np.argsort(dd)[:10]]; kay=(R2[ix]-R[ix]).mean(0); R2[q]=kb+kay+(o-kb)*T.get('kulak',1.25)
+        # gecisi yumusat
+        Fb=[f for f in F['body'] if m[f].all()]; E=np.array([(f[a],f[a-1]) for f in Fb for a in range(len(f))]); g=(w2>.01)&~kk; ww=np.where(g,np.clip(4*w2*(1-w2),0,1),0)
+        dis=np.maximum(np.linalg.norm(R-c['l'],axis=1),0); dis=np.minimum(dis,np.linalg.norm(R-c['r'],axis=1)); dy=sm((az-38)/22)*sm((R[:,1]-(gy-1.15))/.4)*sm((dis-.42)/.3)*m*~kk; ww=np.maximum(ww,dy*.95*(1-w2))
+        bk=sm((.42-np.abs(R[:,0]))/.2)*sm((R[:,1]-gy+.62)/.2)*sm((gy+.75-R[:,1])/.3)*sm((dis-.27)/.14)*(R[:,2]>c['l'][2]-.2)*m; ww=np.maximum(ww,bk*.34)
+        for _ in range(34):
+            a=np.zeros_like(R2); k=np.zeros(len(R2)); np.add.at(a,E[:,0],R2[E[:,1]]); np.add.at(a,E[:,1],R2[E[:,0]]); np.add.at(k,E[:,0],1); np.add.at(k,E[:,1],1); R2=np.where(k[:,None]>0,R2+(a/np.maximum(k,1)[:,None]-R2)*ww[:,None]*.6,R2)
+        return R2
     # --- iskelet
     def mat(s,P):
         m={}
@@ -142,7 +166,7 @@ class Kisi:
         n,mm=72,48; th=np.linspace(0,pi,mm); ph=np.linspace(0,2*pi,n,endpoint=False)
         S=np.array([[sin(t)*cos(p),sin(t)*sin(p),cos(t)] for t in th for p in ph]); G=[[j*n+i,j*n+(i+1)%n,(j+1)*n+(i+1)%n,(j+1)*n+i] for j in range(mm-1) for i in range(n)]
         rr=np.arctan2(np.hypot(S[:,0],S[:,1]),S[:,2]); an=np.arctan2(S[:,1],S[:,0]); g=np.array(goz)
-        ir=.62; pu=.27; cl=np.tile([.93,.91,.88],(len(S),1)).astype(float); cl-=np.array([.0,.07,.08])*sm((rr-.8)/.8)[:,None]
+        ir=.64; pu=.33; cl=np.tile([.93,.91,.88],(len(S),1)).astype(float); cl-=np.array([.0,.07,.08])*sm((rr-.8)/.8)[:,None]
         t=(rr-pu)/(ir-pu); lif=.5+.5*np.sin(an*23+3*np.sin(an*7)); ic=g*(1.0+2.4*np.clip(1-np.abs(t-.35)*1.6,0,1)[:,None]*(.55+.45*lif)[:,None])*(1+.9*np.clip(-np.sin(an),0,1)*np.clip(t*2,0,1))[:,None]
         w=(1-sm((rr-ir+.03)/.05))[:,None]; hal=np.exp(-((rr-ir)/.05)**2)[:,None]; cl=cl*(1-w)+ic*w; cl=cl*(1-.8*hal)+g*.12*.8*hal; w=(1-sm((rr-pu+.02)/.035))[:,None]; cl=cl*(1-w)+np.array([.004]*3)*w
         S2=S*(1-.10*np.exp(-(rr/.55)**4))[:,None]
@@ -191,7 +215,7 @@ class Kisi:
         PP=np.array(PP); o=s.ob('kas',PP*.1,QQ,SAC,2); s.parc.append((o,PP,None,np.array(SR)))
         # ---- sac
         A,E2=aci(Xh)
-        cizgi=lambda a:np.interp(a,[0,18,38,55,66,80,92,105,125,180],[33,34,31,23,10,4,-4,-14,-34,-40]); 
+        cizgi=lambda a:np.interp(a,[0,18,38,55,66,80,92,105,125,180],[37,37,34,25,11,4,-4,-14,-34,-40]); 
         mk=(E2>cizgi(A)); tk=np.array([f for f in Gh2 if mk[f].all()]); ar=np.linalg.norm(np.cross(Xh[tk[:,2]]-Xh[tk[:,0]],Xh[tk[:,3]]-Xh[tk[:,1]]),axis=1); 
         def orn(n,tk,ar):
             i=s.r.choice(len(tk),n,p=ar/ar.sum()); a,b=s.r.random((2,n)); q=Xh[tk[i]]; return q[:,0]*((1-a)*(1-b))[:,None]+q[:,1]*(a*(1-b))[:,None]+q[:,2]*(a*b)[:,None]+q[:,3]*((1-a)*b)[:,None]
@@ -199,14 +223,15 @@ class Kisi:
         X=Xh+Nh*.035; uu=np.unique(tk); mp2=-np.ones(len(Xh),int); mp2[uu]=np.arange(len(uu)); o=s.ob('kapak',X[uu]*.1,mp2[tk],SAC,1); s.parc.append((o,X[uu],'bas',None))
         n=620; K=orn(n,tk,ar); a,e=aci(K); sgx=np.sign(K[:,0]+.28); dy=(K-hc)
         ust=sm((e-20)/35); yan=1-ust
+        on_=(a<62)&(e<cizgi(a)+6); K=K[~on_]; a,e,ust,yan=a[~on_],e[~on_],ust[~on_],yan[~on_]; n=len(K); sgx=np.sign(K[:,0]+.28)
         yon=fr(sgx*(.55*ust*.9),np.where(e>50,.15,.0)-.95*yan*1.0,-(.95*ust+.55*yan)); yon[:,2]+=ust*(a<60)*.15
         L=(.30+.72*ust)*s.r.uniform(.85,1.2,n); ka=(.055+.062*ust)*s.r.uniform(.8,1.25,n)
-        lift=.20; o_=np.argsort(e)
+        lift=.24; o_=np.argsort(e)
         P,Q=tut(K,yon+s.r.normal(0,.10,(n,3)),L,ka,7,6,h0=.03,lift=lift); o=s.ob('sac',P*.1,Q,SAC,1); s.parc.append((o,P,'bas',None))
         # on tutamlar: alindan yukari-yana hacim
         th=np.linspace(-52,50,30); kk=[]
         for q in th:
-            a_=math.radians(q); el_=math.radians(float(cizgi(np.array([abs(q)]))[0])+2.5); d=np.array([sin(a_)*cos(el_),sin(el_),cos(a_)*cos(el_)]); _,ix,_=kd.find(Vector(hc+d*1.75)); kk.append(Xh[ix])
+            a_=math.radians(q); el_=math.radians(float(cizgi(np.array([abs(q)]))[0])+4); d=np.array([sin(a_)*cos(el_),sin(el_),cos(a_)*cos(el_)]); _,ix,_=kd.find(Vector(hc+d*1.75)); kk.append(Xh[ix])
         kk=np.array(kk); n=len(kk); u_=np.linspace(0,1,n); yon=fr(np.where(kk[:,0]>-.42,.75,-.65),np.full(n,1.0),np.full(n,-.35)); P,Q=tut(kk,yon,.95*s.r.uniform(.9,1.15,n),.115*s.r.uniform(.85,1.2,n),8,8,h0=.03,lift=.34); o=s.ob('perc',P*.1,Q,SAC,1); s.parc.append((o,P,'bas',None))
         # ---- sakal
         if sakal:
