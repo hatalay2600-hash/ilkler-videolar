@@ -181,3 +181,11 @@ K['paris']=[  # 30 Ara 2026 ilk parasut (Paris 1797): herkes ayri tip
 ('Paris Muhafızı',e(yas=.7,kas=.6,kilo=.3,sac='#c8c4c0',goz='#6a7a8a',sactip='geri',ten=T2,yuz=D(uzun=(1.36,1.02,.96),burun=.13,burunw=.05,gw=.062,gh=.036,cene=.8),sakal=D(tip='keci',boy=.16),kiyafet=[('gomlek','#f4ecdc'),('ceket','#2f4a9a',D(yaka='dik',kapali=0,dugme='#e8c050')),('kemer','#f4ecdc',D(toka='#e8c050')),pn('#f4ecdc','#1a1618')],poz=D(),ifade=D(gul=.1),don=14)),
 ('Paris Kızı',kd(yas=-.5,sac='#e88a3a',goz='#4a8a4a',sactip='ikiz',ten=T1,cil=1,yuz=D(gw=.112,gh=.094),kiyafet=[('kazak','#ffd25a'),pn('#ffffff','#6a3a2a')],etek=.45,etekrenk='#ffd25a',poz=D(),ifade=D(gul=.7),don=-10)),
 ]
+# ---------------------------------------------------------------- 6 ATES TASIYANLAR (yaklasik 400 bin yil once; "Don't Let the Fire Go Out")
+K['ates']=[
+('Ateş Taşıyan',hm(.22,'#d2a27a','#4a3428',tuy=0,sactip='vahsi',sakal=D(tip='tam',boy=.10),ek_kiyafet=[('post','#7d5a3c')],etek=.35,esya=[('mesale','L')],poz=D(L=('tutyan',D(dt=-.5))),ifade=D(kin=.3),don=10)),
+('Yağmur Kadını',kd(ten='#dcb08a',sac='#6e4128',goz='#6a4020',kas=.5,sactip='dalgali',uz=.85,kiyafet=['ciplak',('post','#94714c'),('dis_kolye',)],etek=.45,poz=D(),ifade=D(kic=.4),don=-10)),
+('Ateş Dedesi',hm(.24,'#d0a37e','#b4aca2',tuy=0,yas=.95,kas=.6,sactip='vahsi',sakal=D(tip='tam',boy=.20),ek_kiyafet=[('post','#6f6250')],aksesuar=[('kurk','#a8987e','#6a5844')],etek=.4,poz=D(),ifade=D(kic=.5,gul=-.2),don=12)),
+('Ateş Çırağı',e(ten='#dcae88',sac='#8a5c38',goz='#6a5030',yas=-.25,kas=.5,sactip='dagin',kiyafet=['ciplak',('post','#a3835a')],etek=.35,poz=D(),ifade=D(kkalk=.4,kic=.3),don=-14)),
+('Kızıl Örgülü',kd(ten='#e0b592',sac='#a0542c',goz='#5a6a3a',kas=.6,sactip='orgulu',kiyafet=['ciplak',('post','#6a4c36')],aksesuar=[('kurk','#c0a888','#7a5a40')],etek=.45,poz=D(),ifade=D(kin=.3),don=0)),
+]
