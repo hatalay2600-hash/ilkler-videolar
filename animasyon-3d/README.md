@@ -16,3 +16,6 @@ Karakter bir kere kurulur; hareketleri arka plansız çizilip `arsiv/<kişi>/<ha
 
 ## Eksikler
 Kadın ve çocuk kişi yok, uzun saç yok, ağız sese göre oynamıyor (genel konuşma hareketi), kıyafet tek kalıp (tunik).
+
+## Çizgi film görünümü (27 Ara 2026, DENEME — onay bekliyor)
+Aynı 3D karakter, elle çizilmiş gibi: düz boya + iki ton gölge + mürekkep çizgi, 12 fps. `cizgi.py` (`kur`, `goz_isik`, `ham`, `boya`), `cz_arsiv.py` hareketleri çizer (~8 sn/kare, 3D'nin yarısı kadar kare), `sahneler_cz.py` arka planlar, `cz_birlestir.py` video. Görünüm: `ornek/cizgi-uc-kisi.jpg`. `pip install OpenEXR` gerekir.

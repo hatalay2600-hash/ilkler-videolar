@@ -145,7 +145,7 @@ class Kisi:
             a,e=aci(P); ust=np.interp(a,[0,14,24,36,52,70,86],[-24,-25,-30,-35,-27,-10,6]); alt=np.interp(a,[0,60,90],[-66,-60,-30]); d=np.linalg.norm((P-agz)/[.36,.13,.5],axis=1)
             m=np.clip((ust-e)/5,0,1)*np.clip((e-alt)/6,0,1)*np.clip((d-1)/.25,0,1)*(a<88); 
             by=np.exp(-((P[:,1]-(agz[1]+.21))/.075)**2)*(np.abs(P[:,0])<.42)*(a<40); return np.maximum(m,np.clip(by*1.4,0,1)*(np.abs(P[:,0])>.035))
-        if sakal: f=(.55*sakalm(R)*(wh>.5))[:,None]; C=C*(1-f)+(np.array(sac)*2.4)*f
+        if sakal: f=(.55*sakalm(R)*(wh>.5))[:,None]; C=C*(1-f)+np.minimum(np.array(sac)*2.4,np.array(ten)*.62)*f
         TEN=s.mz('ten',ten,.42,sss=.28,vc=True,bump=.05,bsc=300)
         # ---- govde: yalniz bas+boyun+eller
         el=sum(W[b] for q in'LR' for b in I.kol('wrist.'+q)); kolw=sum(W['lowerarm02.'+q] for q in'LR')
@@ -213,6 +213,19 @@ class Kisi:
                 for c in range(yc): QQ.append([of+q*yc+c,of+q*yc+(c+1)%yc,of+(q+1)*yc+(c+1)%yc,of+(q+1)*yc+c])
             QQ.append([of+c for c in range(yc)][::-1]); QQ.append([of+(nk-1)*yc+c for c in range(yc)]); of+=nk*yc
         PP=np.array(PP); o=s.ob('kas',PP*.1,QQ,SAC,2); s.parc.append((o,PP,None,np.array(SR)))
+        # ---- burun cizgisi (yalniz cizgi film gorunumunde gorunur)
+        nk=15; t=np.linspace(-1,1,nk); pt=[]; nr=[]
+        for q in t:
+            a_,b=bur[0]+.185*q,bur[1]-.105+.12*abs(q)**2.4; w=np.nonzero((np.hypot(Xh[:,0]-a_,Xh[:,1]-b)<.09)&(Xh[:,2]>bur[2]-.8))[0]; ix=w[np.argmin(np.hypot(Xh[w,0]-a_,Xh[w,1]-b)-.25*Xh[w,2])]; pt.append(Xh[ix]); nr.append(Nh[ix])
+        pt=np.array(pt);nr=np.array(nr)
+        for _ in range(5): pt[1:-1]=.5*pt[1:-1]+.25*(pt[:-2]+pt[2:])
+        PP=[];QQ=[];SR=[]
+        for i in range(nk):
+            tt=pt[min(i+1,nk-1)]-pt[max(i-1,0)]; tt/=np.linalg.norm(tt); a=np.cross(nr[i],tt); a/=np.linalg.norm(a); w=.004+.020*(1-t[i]**2)**.6; si=int(kd0.find(Vector(pt[i]))[1])
+            for c in range(6): an=2*pi*c/6; PP.append(pt[i]+nr[i]*(.02+w*sin(an))+a*cos(an)*w); SR.append(si)
+        for i in range(nk-1):
+            for c in range(6): QQ.append([i*6+c,i*6+(c+1)%6,(i+1)*6+(c+1)%6,(i+1)*6+c])
+        PP=np.array(PP); o=s.ob('burun',PP*.1,QQ,s.mz('burun',(.16,.035,.02),.9),1); o.hide_render=True; s.parc.append((o,PP,None,np.array(SR)))
         # ---- sac
         A,E2=aci(Xh)
         cizgi=lambda a:np.interp(a,[0,18,38,55,66,80,92,105,125,180],[37,37,34,25,11,4,-4,-14,-34,-40]); 

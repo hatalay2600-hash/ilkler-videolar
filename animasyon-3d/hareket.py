@@ -43,7 +43,7 @@ def gulme(k,f,n=60):
 def dusun(k,f,n=60):
     P,_=temel(k,f); t=S2(f/12)*(1-S2((f-n+12)/11)); w=sin(f/24*2*pi*.9)
     by=k.J[B['spine03']['head']][1]; Q=dict(P); Q.update(kol(k,'L',k.agz+np.array([.62,-1.25,.42]),[.55,-1,.25],[-.35,1,.0])); Q.update(kol(k,'R',[.35,by+.05,2.05],[-1,-.4,-.1],[1,.05,.15])); Q.update(parmak(k,'L',[.0,.10+.10*w,.8,.95,1])); Q.update(parmak(k,'R',.3)); Q['head']=[('z',7),('x',-3),('y',9)]
-    return dict(P=kar(P,Q,t),yuz=dict(gul=.35*(1-t)+.12*t,kin=.35*t,kisol=1.1*t,kis=.35*t,o=.22*t,kir=kirp(f,[10,41])),bak=(14*t,13*t))
+    return dict(P=kar(P,Q,t),yuz=dict(gul=.35*(1-t)+.12*t,kin=.35*t,kisol=1.1*t,kis=.35*t,o=.22*t,kir=kirp(f,[10,41])),bak=(12*t,4*t))
 def yuru(k,f,n=24):
     p=2*pi*f/n; P,_=temel(k,0); 
     for q,sg in(('L',1),('R',-1)):
