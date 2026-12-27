@@ -24,3 +24,11 @@ Aynı 3D karakter, elle çizilmiş gibi: düz boya + iki ton gölge + mürekkep 
 `anime.py`: `Anime(T=ANIME|ANIME_K, ...)`; gövde/iskelet aynı, kafa özel, göz-kaş-burun-ağız yüzeye oturan 2B çizim (`ciz_yuz`; ağız `ac,o,gul,genis` ile sürülür, sese bağlamaya uygun). Kişiler `an_dene.py` KIS: usta (erkek), kiz (kadın). Arşiv `arsiv_an/` (12 fps, 620x900): usta yuru/selam/konus, kiz yuru/sasir/gul/selam. Yürüme 24 px/kare. `an_gok.py` anime gökyüzü, `an_birlestir.py` video. Görünüm: `ornek/anime.jpg`.
 
 **Yüz uzatıldı (27 Ara, kullanıcı: "yüzleri olmamış, biraz daha uzat"):** `Anime.uz()`; ayar `uzun=(alt yüz, üst yüz, en)` = (1.36, 1.05, .90). Bıyık/ağız üzgün durmasın diye yukarı kıvrık. Arşiv yeni yüzle yenilendi.
+
+## KARAKTER ARŞİVİ — 125 karakter (27 Ara 2026; kullanıcı örnek sayfalar attı, "hepsini yapacan ve kaydedecen")
+- **Bak:** `sayfalar/*.jpg` (7 sayfa, numaralı). **Hazır resimler:** `arsiv_tip/<grup>/<ad>.webp` (yakın plan) ve `<ad>-boy.webp` (boydan), zemin şeffaf.
+- **Tarifler:** `karakterler.py` → `K[grup]` = (ad, tarif). Gruplar: modern 14, antik 15, tunc 15, ilk insanlar 15, anime 1/2/3 (20+21+23), `yaratik.py` 2 yaratık. Yeni karakter = yeni satır.
+- **Kod:** `tip.py` kıyafet boyama, `tip2.py` kafa/saç/sakal/aksesuar/yüz, `tip3.py` eşya/poz/çizim, `toplu.py <grup> [ad] [--boy]`, `kartlar.py` sayfalar.
+- **Oynatma:** `tip_hareket.py` → `oynat(tarif,'selam|konus|sasir|gul|yuru',kare)`; bir karakterin 2 sn'lik hareketi ~1,5 dk. `dusun` bu sistemde denenmedi. Aynı anda iki iş çalışırken geçici EXR adı işleme göre ayrı.
+- Kurulum: `../gercekci-3d` içindeki `insan.py` (/home/claude/canli) + MakeHuman verisi.
+- Bilinen kahramanların aynısı yapılmadı, tipler özgün. **Günlük videolarda kullanmak için kullanıcı onayı bekleniyor.** Ağız henüz sese bağlı değil.
