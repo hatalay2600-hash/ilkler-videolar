@@ -1,0 +1,15 @@
+import cv2,numpy as np,subprocess,math
+a=cv2.imread('kp_ayak.png',-1); H,W=a.shape[:2]; m=np.zeros((H,W),np.uint8)
+s=1300/700; cv2.fillPoly(m,[np.int32(np.array([[255,349],[325,318],[420,440],[700,440],[700,700],[200,700],[200,560],[330,500]])*s)],255); a[...,3]=np.minimum(a[...,3],m)
+ys,xs=(a[...,3]>40).nonzero(); a=a[ys.min():ys.max()+1,xs.min():xs.max()+1]; al=cv2.copyMakeBorder(a,40,40,40,40,cv2.BORDER_CONSTANT,value=(0,0,0,0)); d=cv2.GaussianBlur(cv2.dilate(al[...,3],cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(29,29))),(0,0),1.2)
+f=al[...,3:]/255.; o=np.dstack([al[...,:3]*f+255*(1-f),d]).astype(np.uint8); cv2.imwrite('kp_pat.png',o)
+R=''.join(f'<path d="M540 900L{540+2200*math.cos(math.radians(t)):.0f} {900+2200*math.sin(math.radians(t)):.0f} {540+2200*math.cos(math.radians(t+9)):.0f} {900+2200*math.sin(math.radians(t+9)):.0f}Z" fill="#fff" opacity=".38"/>' for t in range(0,360,18))
+r=np.random.default_rng(3); K=''.join(f'<circle cx="{r.integers(0,1080)}" cy="{int(r.choice([r.integers(0,470),r.integers(1250,1920)]))}" r="{r.integers(4,13)}" fill="#fff" opacity=".9"/>' for _ in range(60))
+F='/home/claude/kapakis/node_modules/@fontsource/lilita-one/files/lilita-one-latin-400-normal.woff2'
+T=lambda s,y,b,ek='':f'<text x="540" y="{y}" font-family="L" font-size="{b}" text-anchor="middle" fill="#fff" stroke="#c4122f" stroke-width="34" paint-order="stroke" stroke-linejoin="round" {ek}>{s}</text>'
+h=o.shape[0]/o.shape[1]*780
+open('kapak.html','w').write(f'''<meta charset=utf8><style>*{{margin:0}}@font-face{{font-family:L;src:url(file://{F})}}</style><svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"><defs><radialGradient id="g" cx=".5" cy=".45" r=".75"><stop offset="0" stop-color="#d8fbff"/><stop offset=".5" stop-color="#4fd3e6"/><stop offset="1" stop-color="#0c93b8"/></radialGradient><filter id="s"><feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#063a4c" flood-opacity=".5"/></filter></defs><rect width="1080" height="1920" fill="url(#g)"/>{R}
+<image href="kp_adam.png" x="-116" y="170" width="1350" height="1350"/><path d="M0 1500Q540 1410 1080 1490V1920H0Z" fill="#eafcff"/><path d="M0 1560Q540 1480 1080 1550V1920H0Z" fill="#b9ecf6"/><path d="M60 1700l330-40 120 60 420-70M200 1840l260-60 380 40" stroke="#fff" stroke-width="9" fill="none"/><ellipse cx="560" cy="1640" rx="400" ry="34" fill="#3aa3bd" opacity=".55"/>
+<image href="kp_pat.png" x="165" y="{1668-h:.0f}" width="780" height="{h:.0f}" filter="url(#s)"/>{K}{T('BONE SKATES?!',400,146,'transform="rotate(-4 540 360)"')}</svg>''')
+subprocess.run(['google-chrome','--headless','--no-sandbox','--allow-file-access-from-files','--hide-scrollbars','--window-size=1080,1920','--virtual-time-budget=3000','--screenshot=Kemik_Paten_kapak.png','kapak.html'],capture_output=True)
+q=cv2.imread('Kemik_Paten_kapak.png'); cv2.imwrite('Kemik_Paten_kapak.jpg',q,[1,93]); cv2.imwrite('/tmp/kp3.jpg',np.hstack([cv2.resize(q,(540,960)),cv2.copyMakeBorder(cv2.resize(q[240:1680],(405,540)),210,210,20,0,cv2.BORDER_CONSTANT)]))

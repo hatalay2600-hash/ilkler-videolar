@@ -287,6 +287,14 @@ Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
 - Soruyla ve "Vay be" ile başlanmaz; soru en sonda.
 - Kontrolde bakılacaklar: hareket eden araç/kişinin gölgesi onunla gidiyor mu, pantolon altından ten görünüyor mu, sahnede kişi eksik mi, direk kenarında tarak izi var mı.
 
+## SÖZSÜZ GLOBAL VİDEO — HER GÜN 21:00 (27 Ara 2026, kullanıcı onayladı: "bu güzel, böyle atayım")
+- **27–31 Ara:** günde 1 sözsüz video, "anime karakter" düzen sohbetinde üretilir; **kullanıcı kendisi 21:00'de yükler**, Claude yayınlamaz. 27 Ara: Kemik Paten (`sozsuz/kemik-paten`). Plan: 28 kütükten kayık, 29 ilk trafik lambası, 30 sıradaki konu, 31 bambu patlaması → yılbaşı havai fişeği. Durum: konular.md.
+- **1 Oca'dan itibaren İlkler YouTube sohbetinde "devam" = GÜNDE 3 VİDEO:** 2 sözlü İlkler Shorts (13:15 ve 17:45, Claude zamanlar/paylaşır) + 1 sözsüz video (Claude üretip gönderir, **kullanıcı 21:00'de kendisi paylaşır**). Bu, önceki "haftada 3 sözsüz" önerisinin yerine geçer.
+- **Sözsüzde açıklama GLOBAL ve ayrıntılı:** başlık ve açıklama İngilizce, altında kısa Türkçe özet, kaynak ve ses teşekkürü. Kapak yazısı en fazla 2–3 İngilizce kelime.
+- **Daha ayrıntılı anlat ("birazdaha anlaşılır olması için detaya in"):** her adım ayrı yakın çekimle görünür: sorun, fikrin geldiği an, malzeme, yapım adımları, deneme, sonuç, bugünkü hâli.
+- **Kapak dersi (kullanıcı ilk kapağı beğenmedi: "olmamış"):** yalnız bacak/nesne ya da videodan düz kare kapak olmaz. Büyük ve güçlü ifadeli yüz + konuyu anlatan nesne önde büyük + 2–3 kelime. Renk, yazı tipi ve düzen her seferinde değişir; örnek `sozsuz/kemik-paten/Kemik_Paten_kapak.jpg` kopyalanmaz.
+- Sözsüzde altyazı ve "abone ol" yazısı yok; yalnız silik "Halit ATALAY" filigranı.
+
 ## GLOBALE AÇILMA ANALİZİ (27 Ara 2026) — ÖNERİ, KULLANICI HENÜZ ONAYLAMADI, uygulama
 - **Ülke verisi (1 Eyl–26 Ara, vidIQ):** 207.822 izlenmenin %90'ı Türkiye, %6 Azerbaycan, %2 Almanya, %0,55 ABD. Uzun videolarda yurt dışı %1'in altında.
 - **Sözsüz video sınırı aşıyor:** toybox Short'u 3VRp4GgRP8A'da (sözsüz) ülkesi listelenen 10.262 izlenmenin %51'i yurt dışı (ABD 863, Endonezya 726, Brezilya 646); tutma ABD %62, Türkiye %60. İlkler'de tek istisna Dünya Haritası (swq4eMxnKWQ): 925 izlenmenin 500'ü ABD, ama tutma %38.

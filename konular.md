@@ -60,4 +60,4 @@ Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış ku
 - Müziğin İlkleri
 - Paranın İlkleri (şekel, Lidya sikkesi, jiaozi kâğıt para)
 - Çatalhöyük'te 1 Gün (B1, B2) — seri 13 Ara'da durduruldu, devam etmeyecek
-- Kemikten paten, SÖZSÜZ deneme (Finlandiya, en az 4.000 yıl) — 27 Ara'da yapıldı, onay bekliyor, yayınlanmadı
+- Kemikten paten, SÖZSÜZ deneme (Finlandiya, en az 4.000 yıl) — 27 Ara 21:00, kullanıcı yükler
