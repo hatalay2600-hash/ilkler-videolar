@@ -38,6 +38,21 @@ Tespit: 31 eski kapağın hepsi lacivert zemin + sarı yazı + kırmızı etiket
 8. **Zorunlu kontrol:** `python3 kontrol/kapak_kontrol.py kapak.json kapak.png` → "UYGUN" çıkmadan gönderme; yayına giden `--kaydet` ile kaydedilip push edilir. Örnekler: `kapak/ornek/` (yalnız çeşit örneği; hiçbiri tekrar kullanılacak şablon değil, bilgileri doğrulanmadı).
 Yayınlanmış ve 28–31 Ara için zamanlanmış videolara dokunulmaz.
 
+## OYUNCULUK VE EL STANDARDI — BÜTÜN KANALLAR, DİKEY VE YATAY (28 Ara 2026, kullanıcı onayladı: "sen tüm videoları bu tarzda yap, karakter böyle olsun, yatay dikey tüm sohbetlerdeki karakterler böyle olsun"; parmak ve bilek için: "bu videodakiler güzel, doğallık var")
+Ölçü: `animasyon-3d/ornek/pantomim/ONAYLI-ORNEK.mp4` (kütük üstündeki polis). Yeni video yapmadan önce bir kez aç, bak. Çizim, parmak, bilek ve bel hareketi bunun altında kalmaz.
+- **Görünüm:** `animasyon-3d` karakterleri, aynı çizgi ve gölge. Tip her videoda farklı (aşağıdaki "Tip ve kurgu tekrarı yasak"), örnekteki polis kopyalanmaz.
+- **Parmak ve bilek:** parmaklar sırayla oynar, bilek kolu gecikmeli izler, sabit el yok. Bunu `canli.py` verir. Konuşan/duran kişi `cekim.py` ile çizilir; o da artık `canli.py` + `oyun.py` kullanır. Eski `hareket.py` sabit elleriyle kullanılmaz ("yuru" hariç).
+- **Kol:** el omuz etrafında yay çizer, dirsek sarkar, bilek ön kolun devamıdır (`kolakis.py`, `akis`). Bir jestten ötekine düz çizgiyle geçilmez, el yolda yüzün ve çenenin önünden kesmez. Bele konan el kalçanın yanında, sırtı dışarıda. Çizimden sonra `canli.yuz_kontrol(klasör, klip)` boş dönmeli.
+- **Bel:** omurga beş parçadan dalga gibi bükülür, omuz ve baş sonra gelir. Kazık gibi gövde yok.
+- **Oyunculuk (Chaplin'den yalnız oyunculuk, görünüm değil):** her an tek şey oynar, öteki uzuvlar sakin kalır. Hareketten önce küçük hazırlık, sonra duruş. Şaşırınca önce olaya, sonra seyirciye bakar. Kişi durumunu saklamaya çalışır, espri oradan çıkar. Sonuç bedeni etkiler: düşer, oturur, ıslanır.
+- **Yüz:** şaşkınlık, gurur ve korku büyük oynanır, o anda kamera yüze yaklaşır.
+- **Kıyafet:** kol gövdenin önünde seçilsin diye açık/orta renk. Ağzı kapatan bıyık yok (gerçek kişinin bıyığı varsa kalır, ağız görünür çizilir).
+- **Yatay (16:9):** aynı araç, aynı kalite. Kişi küçük kalmaz: konuşan `plan":"yarim"` (belden yukarı, eller görünür) ve kare yüksekliğinin en az %70'i; boydan plan yalnız hareket gerekiyorsa. Dikeyde de konuşan için varsayılan `yarim`.
+- **Kare hızı:** 24 (`cekim.py` varsayılanı). 12'ye düşürülmez, parmak ve bilek kopuk görünür.
+- **Süre:** 1080 boyda kare ~3 sn, iki işlem yan yana (`TERS=1` ikinciyi sondan başlatır), arka planda. İkiden fazla işlem açılmaz.
+- **Kapsam:** İlkler (yatay ve dikey), sözsüz global videolar, Facebook, 7 Gün Sonra/drama, kitap ve fıkra videoları. Leo'nun kadrosu ile Dracula, Gazali, Barış Manço kendi yüzleriyle sürer (27 Ara kararı); onlarda da el, bilek ve oyunculuk kuralı geçerli. Halit'in gerçek yüzlü köşe anlatıcısı aynen kalır.
+- Yayınlanmış videolar yeniden yapılmaz, bundan sonrakiler böyle çıkar.
+
 ## YENİ KARAKTERLER — BÜTÜN VİDEOLAR (27 Ara 2026, kullanıcı: "tüm videolar o karakterlerle çıksın")
 - `animasyon-3d/` içindeki 125 karakter (adlar `karakterler.py`, görünüm `sayfalar/*.jpg`) artık videoların **varsayılan insanlarıdır**; Remotion'daki `Insan`/`karakterSeti` figürlerinin yerine geçer. Halit köşe anlatıcısı aynen kalır.
 - **Kurulum:** `bash animasyon-3d/kur.sh`. **Hareket + ağız:** `cd /home/claude/toon && python3 cekim.py plan.json <video>/public/karakter` (kelime zamanı verilince ağız sese uyar; kare ~3-4 sn, bu yüzden çekimleri kısa tut, işi arka planda yürüt). **Remotion:** `animasyon-3d/KareKarakter.tsx`.

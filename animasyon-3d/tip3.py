@@ -212,7 +212,7 @@ def kol2(k,q,h,dirsek,el,ust,yum):
     v=getattr(k,'hiz',{}).get(q); k.__dict__.setdefault('sonh',{})[q]=h.copy()
     if v is not None and not tut: d_=-v*.55; n=np.linalg.norm(d_); d_=d_*min(1,.5/max(n,1e-6)); em=em+d_-em*(d_@em); em/=np.linalg.norm(em)
     S_=k.J[B['upperarm01.'+q]['head']]
-    for _ in range(0 if tut else 6):
+    for _ in range(0 if tut or getattr(k,'serbest',0) else 6):
         um=np.array([ust[0]*sg,ust[1],ust[2]],float); um=um-em*(um@em); um/=max(1e-6,np.linalg.norm(um))
         for u_,b_ in(((.35,0),(.85,0),(.38,.42)) if not tut else ((.3,0),)): # avuc ici, parmak uclari, bas parmak
             p=h+em*Lh*u_+um*Lh*b_; ro=r+np.array([.42,.26,.34])*(Lh/1.9); o=(p-c)/ro; n=np.linalg.norm(o)
