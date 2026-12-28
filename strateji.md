@@ -53,6 +53,17 @@ Yayınlanmış ve 28–31 Ara için zamanlanmış videolara dokunulmaz.
 - **Kapsam:** İlkler (yatay ve dikey), sözsüz global videolar, Facebook, 7 Gün Sonra/drama, kitap ve fıkra videoları. Leo'nun kadrosu ile Dracula, Gazali, Barış Manço kendi yüzleriyle sürer (27 Ara kararı); onlarda da el, bilek ve oyunculuk kuralı geçerli. Halit'in kendisi için HALİT HEP GÖRÜNÜR bölümü geçerlidir.
 - Yayınlanmış videolar yeniden yapılmaz, bundan sonrakiler böyle çıkar.
 
+## SES: SAKİN HALİT — BÜTÜN KANALLAR, BÜTÜN OTURUMLAR (29 Ara 2026, kullanıcı onayladı: "2. ses bana en yakını, 2. sesle devam edelim, karakterim de sakin normalde")
+Neden: heyecanlanma, iç çekme, bağırma komutları yapay zekâyla yapılan bütün videolarda aynı duyuluyor. Ölçü `ses/ONAYLI-SES.mp3`. 1 Ocak 2027'de çıkacak videolardan başlar, eskiler yeniden seslendirilmez.
+- **Model:** "halit" sesi (faD1KKcHnW1P7WYurhjM), eleven_v4, tek çekim.
+- **Köşeli parantezli duygu komutu YOK:** `[excited] [gasps] [sighs] [laughs] [curious] [shouting] [whispers]` ve benzerleri metne girmez. Ünlem yok denecek kadar az. Altyazıda "HIH!", "OFF...", "HAHAHA", "HMM..." yazılmaz.
+- **Duyguyu cümle taşır.** Kısa, düz, arkadaşına anlatır gibi. Onaylı metin: "Bilinen en eski deri ayakkabı... beş bin beş yüz yaşında. İçi ot dolu. Hâlâ da sapasağlam. Sahibi bunu mağarada bırakmış, gitmiş. Beş bin yıl... kimse dönüp almamış. Büyük ihtimal ayağını sıkıyordu." (Yapısı örnektir, cümleleri başka videoda tekrarlanmaz.)
+- **Espri düz sesle söylenir**, köşedeki yüz ve el tepki verir. Yüz ifadeleri kuralı aynen sürer; sakin olan yalnız sestir.
+- **Duraklar eşit olmaz.** ElevenLabs hepsini ~0,3 sn yapar, bu makine gibi duyulur. `ses/durak.py` ile ayarla: sürprizden ya da espriden önce +0,4-0,6 sn, birbirine bağlı cümlelerde -0,1/-0,2 sn. Açılıştaki ilk 3 saniyede uzun susma yok. Ağız, altyazı ve jest yeni zamanlarla kurulur (betik yazar).
+- **Sakin, uykulu değil:** cümleler kısa kalır, bilgi peş peşe gelir. İlk günlerde izlenme yüzdesi eski sesle karşılaştırılır; düşerse kullanıcıya söylenir, kendiliğinden değiştirilmez.
+- **Halit'in gerçek tepkileri (gülme, "hadi ya", "yok artık"):** kullanıcı kaydı sonra atacak. Gelince `ses/tepki/` altına kesilir, videoda en fazla 1-2 tane, yeri her seferinde farklı. Gelene kadar yerine yapay ses konmaz.
+- **Kapsam:** Halit'in anlattığı her şey, Türkçe ve İngilizce. Drama ve kitap videolarında başka karakterlerin repliği role göre oynanabilir, anlatıcı sakin kalır. Leo'da çocuk karakterlerin neşesi sürer, Halit'in cümleleri sakin ve sıcak.
+
 ## HALİT HEP GÖRÜNÜR — BÜTÜN VİDEOLAR, BÜTÜN OTURUMLAR (28 Ara 2026, kullanıcı ONAYLADI: "tamam olmuş, bunu tüm videolara empoze et, tüm oturumlarda uyarla, tüm videolarda olsun")
 **Başlangıç: 1 Ocak 2027'de yayınlanacak videolar** (kullanıcı 28 Ara: "1 Ocak'ta başlarız, eski yapılanları tekrar yapmaya gerek yok"). Daha önce yapılmış ya da zamanlanmış videolar yeniden yapılmaz, 29-31 Aralık sözsüz videoları olduğu gibi yayınlanır. 1 Ocak ve sonrası için bugünden hazırlanan video da bu kurala uyar.
 **Teslim şartı:** video gönderilmeden ya da zamanlanmadan önce ilk, orta ve son kareye bakılır. Üçünde de Halit sol alt halkada yoksa video bitmemiştir.

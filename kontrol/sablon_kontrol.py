@@ -36,6 +36,8 @@ def kontrol(y,kayit,video=None):
     m=kucuk(y.get('metin',''))
     for q in YASAK:
         if q in m: H.append(f'kalıp cümle: "{q}"')
+    et=re.findall(r'\[[a-zçğıöşü ]{3,30}\]',m)
+    if et: H.append(f'duygu komutu var, sakin ses kuralı (29 Ara): {et[:4]}')
     a=uclu(m)
     for k in onc:
         o=a&uclu(k.get('metin',''))
