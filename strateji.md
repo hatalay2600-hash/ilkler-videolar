@@ -58,8 +58,10 @@ Yayınlanmış ve 28–31 Ara için zamanlanmış videolara dokunulmaz.
 - Çizim: `animasyon-3d/halit3d.py` (gerçek yüz portresi, 5 ifade, ağız sese uyar, göz kırpar + yeni gövde, canlı parmak ve bilek). Eski çubuk kollu `HalitKucuk.tsx` yerine geçer. Plan: kelimeler, ifade, jest (jest adları README'de). Hızlı çizim: ikinci işlem `TERS=1`.
 - **İfade cümlenin duygusu:** normal anlatım duz, şaşırtıcı bilgi saskin, üzücü uzgun, şaka gulen, merak merakli. İfade göz kapalıyken değişir (araç yapar).
 - **Jest cümlenin anlamı:** sayı söylenince say, itirazda dur, "bilinmiyor"da omuzsilk, kendi yorumunda gogus, anlatırken anlat/ikna. 1,2–2 sn'de bir değişir, her videoda sıra farklı. Üzgün cümlede eller sakin kalır.
-- **Dikey yer:** sol altta, sarı çizgili lacivert halkanın içinden çıkar (merkez x 250, y 1205, yarıçap 226), altyazının üstünde kalır. Sahnenin asıl kişisi ve olayı sağa ve yukarı kurulur, elleri halkayla çakışmaz.
-- **Yatay yer:** sol altta, halkasız, belden yukarı, kare yüksekliğinin %85'i kadar; büyük olay anında küçülüp köşeye çekilebilir ama kaybolmaz.
+- **Yer (28 Ara akşamı, kullanıcı: "biraz daha aşağı al, yatayda da dikey gibi yap, sol köşe, 4'te 1 kadar yeter, daha küçük de olabilir"):** iki yönde de sol alt köşede, sarı çizgili lacivert halkanın içinden çıkar.
+  - Dikey: merkez x 250, y 1287, yarıçap 226. Altyazı hemen altında (orta y ~1594).
+  - Yatay: merkez x 222, y 888, yarıçap 168 (baş dahil yüksekliğin ~%40'ı). Daha büyük yapılmaz, sahnenin ortası olaya kalır; altyazı x ~1010, y ~936.
+  - Sahnenin asıl kişisi ve olayı halkanın sağına ve üstüne kurulur, elleri halkayla çakışmaz.
 - Elini yüzünün önüne getiren jest yok (portre öne çizilir).
 - **İstisna:** hassas konularda (ölüm, katliam, afet) gülmez, şaka yapmaz; ŞABLON YASAĞI'ndaki "hassas konuda avatar yok" kuralı sürer. Leo kanalında yalnız ses, yüz yok. Sözsüz global videolarda anlatıcı olmadığı için yok (Halit isterse eklenir).
 
