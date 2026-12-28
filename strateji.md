@@ -54,6 +54,7 @@ Yayınlanmış ve 28–31 Ara için zamanlanmış videolara dokunulmaz.
 - Yayınlanmış videolar yeniden yapılmaz, bundan sonrakiler böyle çıkar.
 
 ## HALİT HEP GÖRÜNÜR — BÜTÜN VİDEOLAR, BÜTÜN OTURUMLAR (28 Ara 2026, kullanıcı ONAYLADI: "tamam olmuş, bunu tüm videolara empoze et, tüm oturumlarda uyarla, tüm videolarda olsun")
+**Başlangıç: 1 Ocak 2027'de yayınlanacak videolar** (kullanıcı 28 Ara: "1 Ocak'ta başlarız, eski yapılanları tekrar yapmaya gerek yok"). Daha önce yapılmış ya da zamanlanmış videolar yeniden yapılmaz, 29-31 Aralık sözsüz videoları olduğu gibi yayınlanır. 1 Ocak ve sonrası için bugünden hazırlanan video da bu kurala uyar.
 **Teslim şartı:** video gönderilmeden ya da zamanlanmadan önce ilk, orta ve son kareye bakılır. Üçünde de Halit sol alt halkada yoksa video bitmemiştir.
 - Halit'in anlattığı her videoda gerçek yüzü **ilk kareden son kareye** ekrandadır; sahne değişince kaybolmaz.
 - Çizim: `animasyon-3d/halit3d.py` (gerçek yüz portresi, 5 ifade, ağız sese uyar, göz kırpar + yeni gövde, canlı parmak ve bilek). Eski çubuk kollu `HalitKucuk.tsx` yerine geçer. Plan: kelimeler, ifade, jest (jest adları README'de). Hızlı çizim: ikinci işlem `TERS=1`.
