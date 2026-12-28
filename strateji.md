@@ -53,6 +53,16 @@ Yayınlanmış ve 28–31 Ara için zamanlanmış videolara dokunulmaz.
 - **Kapsam:** İlkler (yatay ve dikey), sözsüz global videolar, Facebook, 7 Gün Sonra/drama, kitap ve fıkra videoları. Leo'nun kadrosu ile Dracula, Gazali, Barış Manço kendi yüzleriyle sürer (27 Ara kararı); onlarda da el, bilek ve oyunculuk kuralı geçerli. Halit'in gerçek yüzlü köşe anlatıcısı aynen kalır.
 - Yayınlanmış videolar yeniden yapılmaz, bundan sonrakiler böyle çıkar.
 
+## HALİT HEP GÖRÜNÜR (28 Ara 2026, kullanıcı: "benim yüzüm hep görünsün, el kol hareketlerim olsun")
+- Halit'in anlattığı her videoda gerçek yüzü **ilk kareden son kareye** ekrandadır; sahne değişince kaybolmaz.
+- Çizim: `animasyon-3d/halit3d.py` (gerçek yüz portresi, 5 ifade, ağız sese uyar, göz kırpar + yeni gövde, canlı parmak ve bilek). Eski çubuk kollu `HalitKucuk.tsx` yerine geçer. Plan: kelimeler, ifade, jest (jest adları README'de). Hızlı çizim: ikinci işlem `TERS=1`.
+- **İfade cümlenin duygusu:** normal anlatım duz, şaşırtıcı bilgi saskin, üzücü uzgun, şaka gulen, merak merakli. İfade göz kapalıyken değişir (araç yapar).
+- **Jest cümlenin anlamı:** sayı söylenince say, itirazda dur, "bilinmiyor"da omuzsilk, kendi yorumunda gogus, anlatırken anlat/ikna. 1,2–2 sn'de bir değişir, her videoda sıra farklı. Üzgün cümlede eller sakin kalır.
+- **Dikey yer:** sol altta, sarı çizgili lacivert halkanın içinden çıkar (merkez x 250, y 1205, yarıçap 226), altyazının üstünde kalır. Sahnenin asıl kişisi ve olayı sağa ve yukarı kurulur, elleri halkayla çakışmaz.
+- **Yatay yer:** sol altta, halkasız, belden yukarı, kare yüksekliğinin %85'i kadar; büyük olay anında küçülüp köşeye çekilebilir ama kaybolmaz.
+- Elini yüzünün önüne getiren jest yok (portre öne çizilir).
+- **İstisna:** hassas konularda (ölüm, katliam, afet) gülmez, şaka yapmaz; ŞABLON YASAĞI'ndaki "hassas konuda avatar yok" kuralı sürer. Leo kanalında yalnız ses, yüz yok. Sözsüz global videolarda anlatıcı olmadığı için yok (Halit isterse eklenir).
+
 ## YENİ KARAKTERLER — BÜTÜN VİDEOLAR (27 Ara 2026, kullanıcı: "tüm videolar o karakterlerle çıksın")
 - `animasyon-3d/` içindeki 125 karakter (adlar `karakterler.py`, görünüm `sayfalar/*.jpg`) artık videoların **varsayılan insanlarıdır**; Remotion'daki `Insan`/`karakterSeti` figürlerinin yerine geçer. Halit köşe anlatıcısı aynen kalır.
 - **Kurulum:** `bash animasyon-3d/kur.sh`. **Hareket + ağız:** `cd /home/claude/toon && python3 cekim.py plan.json <video>/public/karakter` (kelime zamanı verilince ağız sese uyar; kare ~3-4 sn, bu yüzden çekimleri kısa tut, işi arka planda yürüt). **Remotion:** `animasyon-3d/KareKarakter.tsx`.

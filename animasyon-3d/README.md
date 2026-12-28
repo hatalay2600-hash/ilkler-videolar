@@ -4,6 +4,7 @@
 - **Jest adları:** sarkik, bel, belyum, anlat, ikna, dur, isaret, say, gogus, omuzsilk, selam, saskin, kanat, zarif, one, kask (`kolakis.py`).
 - **Olay oynayan kişi (düşer, koşar, alet tutar):** `ornek/pantomim/poz.py` gibi kendi klibi yazılır, `canli.ciz` ile çizilir; film `film.py`, ses `ses.py` örneği.
 - **Kare ölçüsü değişti:** yakin 1400x1080, yarim 1500x1240, boydan 1100x1440. `KareKarakter` içinde `en` buna göre verilir, `fps` bilgi.json'dan (24) alınır.
+- **Halit anlatıcı:** `halit3d.py plan.json cikti` (aynı kelime ve jest düzeni, ayrıca `"ifade":[[0,"duz"],[4.4,"saskin"]]`). Yerleşim örneği `ornek/anlatici.py`.
 - Hız: `python3 cekim.py plan.json cikti & TERS=1 python3 cekim.py plan.json cikti & wait`
 
 # Animasyon tarzı 3D karakterler (kod, kredi harcamaz) — DENEME, kullanıcı onayı bekliyor (27 Ara 2026)

@@ -23,7 +23,7 @@ def poz_(k,q,p,t):
     if p=='kanat': return dict(v=(.86,.02,.16),y=.05)
     if p=='selam': return dict(v=(.52,.46,.22),d=(.8,-1,.1),el=(.15,1,.12),us=(-1,.1,.1),y=.03)
     if p=='one': return dict(v=(.15,-.12,.86),y=.12)
-    if p=='saskin': return dict(v=(.55,.10,.42),d=(.7,-1,0),el=(.35,1,.2),us=(-.8,.1,.5),y=.03)
+    if p=='saskin': return dict(v=(.40,.10,.50),d=(.7,-1,0),el=(.35,1,.2),us=(-.8,.1,.5),y=.03)
     if p=='anlat': return dict(v=(.24,-.40,.60),el=(.25,.30,1),us=(1,.25,-.1),y=[.10,.10,.16,.24,.32])       # avuc yukari, "bak soyle"
     if p=='ikna': return dict(v=(.10,-.30,.62),el=(-.15,.45,1),us=(-.2,1,-.1),y=.14)
     if p=='dur': return dict(v=(.30,-.04,.60),d=(.6,-1,0),el=(.05,1,.12),us=(-1,.05,.1),y=.02)
