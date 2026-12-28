@@ -50,10 +50,11 @@ Yayınlanmış ve 28–31 Ara için zamanlanmış videolara dokunulmaz.
 - **Yatay (16:9):** aynı araç, aynı kalite. Kişi küçük kalmaz: konuşan `plan":"yarim"` (belden yukarı, eller görünür) ve kare yüksekliğinin en az %70'i; boydan plan yalnız hareket gerekiyorsa. Dikeyde de konuşan için varsayılan `yarim`.
 - **Kare hızı:** 24 (`cekim.py` varsayılanı). 12'ye düşürülmez, parmak ve bilek kopuk görünür.
 - **Süre:** 1080 boyda kare ~3 sn, iki işlem yan yana (`TERS=1` ikinciyi sondan başlatır), arka planda. İkiden fazla işlem açılmaz.
-- **Kapsam:** İlkler (yatay ve dikey), sözsüz global videolar, Facebook, 7 Gün Sonra/drama, kitap ve fıkra videoları. Leo'nun kadrosu ile Dracula, Gazali, Barış Manço kendi yüzleriyle sürer (27 Ara kararı); onlarda da el, bilek ve oyunculuk kuralı geçerli. Halit'in gerçek yüzlü köşe anlatıcısı aynen kalır.
+- **Kapsam:** İlkler (yatay ve dikey), sözsüz global videolar, Facebook, 7 Gün Sonra/drama, kitap ve fıkra videoları. Leo'nun kadrosu ile Dracula, Gazali, Barış Manço kendi yüzleriyle sürer (27 Ara kararı); onlarda da el, bilek ve oyunculuk kuralı geçerli. Halit'in kendisi için HALİT HEP GÖRÜNÜR bölümü geçerlidir.
 - Yayınlanmış videolar yeniden yapılmaz, bundan sonrakiler böyle çıkar.
 
-## HALİT HEP GÖRÜNÜR (28 Ara 2026, kullanıcı: "benim yüzüm hep görünsün, el kol hareketlerim olsun")
+## HALİT HEP GÖRÜNÜR — BÜTÜN VİDEOLAR, BÜTÜN OTURUMLAR (28 Ara 2026, kullanıcı ONAYLADI: "tamam olmuş, bunu tüm videolara empoze et, tüm oturumlarda uyarla, tüm videolarda olsun")
+**Teslim şartı:** video gönderilmeden ya da zamanlanmadan önce ilk, orta ve son kareye bakılır. Üçünde de Halit sol alt halkada yoksa video bitmemiştir.
 - Halit'in anlattığı her videoda gerçek yüzü **ilk kareden son kareye** ekrandadır; sahne değişince kaybolmaz.
 - Çizim: `animasyon-3d/halit3d.py` (gerçek yüz portresi, 5 ifade, ağız sese uyar, göz kırpar + yeni gövde, canlı parmak ve bilek). Eski çubuk kollu `HalitKucuk.tsx` yerine geçer. Plan: kelimeler, ifade, jest (jest adları README'de). Hızlı çizim: ikinci işlem `TERS=1`.
 - **İfade cümlenin duygusu:** normal anlatım duz, şaşırtıcı bilgi saskin, üzücü uzgun, şaka gulen, merak merakli. İfade göz kapalıyken değişir (araç yapar).
@@ -63,10 +64,14 @@ Yayınlanmış ve 28–31 Ara için zamanlanmış videolara dokunulmaz.
   - Yatay: merkez x 222, y 888, yarıçap 168 (baş dahil yüksekliğin ~%40'ı). Daha büyük yapılmaz, sahnenin ortası olaya kalır; altyazı x ~1010, y ~936.
   - Sahnenin asıl kişisi ve olayı halkanın sağına ve üstüne kurulur, elleri halkayla çakışmaz.
 - Elini yüzünün önüne getiren jest yok (portre öne çizilir).
-- **İstisna:** hassas konularda (ölüm, katliam, afet) gülmez, şaka yapmaz; ŞABLON YASAĞI'ndaki "hassas konuda avatar yok" kuralı sürer. Leo kanalında yalnız ses, yüz yok. Sözsüz global videolarda anlatıcı olmadığı için yok (Halit isterse eklenir).
+- **Remotion'da:** `animasyon-3d/HalitHalka.tsx` en üst katmana bir kez konur (`<HalitHalka klasor="halit/h" kare={N} />`), yer ve boy içinde sabit. Python filmlerinde örnek `animasyon-3d/ornek/anlatici.py`. Yer ve boy videodan videoya değişmez; değişen ifade, jest ve tişört rengidir.
+- **Kapsam:** İlkler (dikey, yatay, uzun video), Facebook (Türkçe ve İngilizce), global İngilizce kanal, 7 Gün Sonra/drama, kitap ve fıkra videoları, X'e konan videolar. Kullanıcının kendi çektiği (Lego, el yapımı) ve Gemini'de kendi ürettiği videolar kapsam dışı.
+- **Sözsüz global videolar da dahil:** Halit konuşmaz (`kelimeler` verilmez, ağız kapalı), olayı izleyip yüzü ve eliyle tepki verir: şaşırır, güler, omuz silker. Tepki olaydan 0,2-0,4 sn sonra gelir. Yalnız önemli anda oynar, arada sakin durur ki göz olaydan kaçmasın.
+- **Leo:** Halit'in kendi açılış ve kapanış cümlelerinde görünür, çocukların konuştuğu sahnelerde çekilir. Filigran ve abone yazısı Leo'da yine yok.
+- **Hassas konu (ölüm, katliam, afet):** ŞABLON YASAĞI sürer, o videoda görünmez.
 
 ## YENİ KARAKTERLER — BÜTÜN VİDEOLAR (27 Ara 2026, kullanıcı: "tüm videolar o karakterlerle çıksın")
-- `animasyon-3d/` içindeki 125 karakter (adlar `karakterler.py`, görünüm `sayfalar/*.jpg`) artık videoların **varsayılan insanlarıdır**; Remotion'daki `Insan`/`karakterSeti` figürlerinin yerine geçer. Halit köşe anlatıcısı aynen kalır.
+- `animasyon-3d/` içindeki 125 karakter (adlar `karakterler.py`, görünüm `sayfalar/*.jpg`) artık videoların **varsayılan insanlarıdır**; Remotion'daki `Insan`/`karakterSeti` figürlerinin yerine geçer. Halit için yukarıdaki HALİT HEP GÖRÜNÜR bölümü geçerlidir.
 - **Kurulum:** `bash animasyon-3d/kur.sh`. **Hareket + ağız:** `cd /home/claude/toon && python3 cekim.py plan.json <video>/public/karakter` (kelime zamanı verilince ağız sese uyar; kare ~3-4 sn, bu yüzden çekimleri kısa tut, işi arka planda yürüt). **Remotion:** `animasyon-3d/KareKarakter.tsx`.
 - Çağa uyan karakter seçilir. Arşivde o çağ yoksa (Osmanlı, Selçuklu, Orta Çağ…) `karakterler.py`'ye yeni tarif yazılır, depoya eklenir; bir daha çizilmez. Aynı kişi üst üste iki videoda başrol olmaz, koyu kahve ten yok.
 - Arka plan gerçekçi ve hareketli kalır; karakterin ışığı soldan gelir, sahne ona göre kurulur.
