@@ -5,7 +5,7 @@ One stick is burning, it's the only fire for miles, and it's starting to rain. Y
 
 I followed that fire from hand to hand, through the first stone tools, glue, string, a needle, a puppy somebody refused to give up on, burnt bread, and one very brave dental patient. Some of the dates are still argued about, so I say "at least" and "about" a lot.
 
-I draw everything myself, with code. If I got something wrong, tell me in the comments and I'll fix it.
+Every picture here is drawn with code. If I got something wrong, tell me in the comments and I'll fix it.
 
 Which one of these would you have given up on first?
 
