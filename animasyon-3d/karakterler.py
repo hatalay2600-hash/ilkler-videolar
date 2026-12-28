@@ -190,3 +190,18 @@ K['fisek']=[  # 31 Ara 2026 bambudan havai fisege (Han, Tang, Song) : herkes ayr
 ('Song Kızı',kd(yas=-.35,sac='#221a1c',goz='#4a2a1a',sactip='ikiz',ten=T1,yuz=D(gw=.106,gh=.070,egim=.10),kiyafet=[('kaftan','#e83a5a','#ffe6a0'),('kemer','#ffe6a0'),pn('#ffe6a0','#8a2a3a')],etek=.7,etekrenk='#e83a5a',poz=D(),ifade=D(gul=1.),don=14)),
 ('Song Fenercisi',kd(yas=.1,kilo=.3,sac='#17151a',goz='#3a2418',sactip='hotoz',ten='#f6d2b4',yuz=D(uzun=(1.28,1.0,.94),gw=.092,gh=.046,egim=.14,burun=.05),kiyafet=[('kaftan','#2aa08a','#ffffff'),('kemer','#f0a03a'),pn('#ffffff','#5a3a2a')],etek=1.,etekrenk='#2aa08a',poz=D(),ifade=D(gul=.8),don=14)),
 ]
+# ---------------------------------------------------------------- 6 ATES TASIYANLAR (yaklasik 400 bin yil once; "Don't Let the Fire Go Out")
+K['ates']=[
+('Ateş Taşıyan',hm(.22,'#d2a27a','#4a3428',tuy=0,sactip='vahsi',sakal=D(tip='tam',boy=.10),ek_kiyafet=[('post','#7d5a3c')],etek=.35,esya=[('mesale','L')],poz=D(L=('tutyan',D(dt=-.5))),ifade=D(kin=.3),don=10)),
+('Yağmur Kadını',kd(ten='#dcb08a',sac='#6e4128',goz='#6a4020',kas=.5,sactip='dalgali',uz=.85,kiyafet=['ciplak',('post','#94714c'),('dis_kolye',)],etek=.45,poz=D(),ifade=D(kic=.4),don=-10)),
+('Ateş Dedesi',hm(.24,'#d0a37e','#b4aca2',tuy=0,yas=.95,kas=.6,sactip='vahsi',sakal=D(tip='tam',boy=.20),ek_kiyafet=[('post','#6f6250')],aksesuar=[('kurk','#a8987e','#6a5844')],etek=.4,poz=D(),ifade=D(kic=.5,gul=-.2),don=12)),
+('Ateş Çırağı',e(ten='#dcae88',sac='#8a5c38',goz='#6a5030',yas=-.25,kas=.5,sactip='dagin',kiyafet=['ciplak',('post','#a3835a')],etek=.35,poz=D(),ifade=D(kkalk=.4,kic=.3),don=-14)),
+('Kızıl Örgülü',kd(ten='#e0b592',sac='#a0542c',goz='#5a6a3a',kas=.6,sactip='orgulu',kiyafet=['ciplak',('post','#6a4c36')],aksesuar=[('kurk','#c0a888','#7a5a40')],etek=.45,poz=D(),ifade=D(kin=.3),don=0)),
+]
+K['ates'] += [
+('Turkana Kaşifi',hm(.62,'#c49268','#5a4030',tuy=.85,sactip='vahsi',ifade=D(kin=.2),don=16)),
+('Turkana Yoldaşı',hm(.70,'#bd8c64','#4a3830',tuy=.9,ifade=D(kic=.3),don=10)),
+('İnatçı Usta',hm(.36,'#cf9e76','#4a3428',tuy=.10,sactip='uzun',uz=.5,sakal=D(tip='kirli',k=.35),ifade=D(kic=.3),don=14)),
+('Usta Kadın',kd(ten='#dcae86',sac='#3e2c26',goz='#5a4028',kas=.55,sactip='kivircik',kiyafet=['ciplak',('post','#7f6a4a')],etek=.4,poz=D(),ifade=D(gul=.2),don=-8)),
+('Sarı Sakal',hm(.20,'#dcb08a','#b08a50',tuy=0,sactip='uzun',uz=.6,sakal=D(tip='tam',boy=.16),ek_kiyafet=[('post','#5d4a3a')],aksesuar=[('kurk','#8f8272','#5a4a3c')],etek=.35,ifade=D(gul=.2),don=10)),
+]
