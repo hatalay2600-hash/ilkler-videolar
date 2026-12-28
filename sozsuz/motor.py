@@ -77,17 +77,26 @@ def zemin(ak,cx,kx=1.,bl=0):
     o[KY:]=np.clip(y,0,255).astype(np.uint8); o[KY-3:KY+5]=cv2.GaussianBlur(o[KY-10:KY+12],(1,9),0)[7:15]; 
     if bl: o[:KY]=cv2.blur(o[:KY],(max(1,int(bl*.35))|1,1))
     return o
-@functools.lru_cache(400)
-def kr(ad,i): a=cv2.imread(f'{K}k/{ad}/{i:03d}.png',-1); assert a is not None,(ad,i); return a
-@functools.lru_cache(400)
-def alt(ad,i):
-    a=kr(ad,i)[...,3]>90
+class Spr(np.ndarray):
+    "buyuk cizilmis kisi karesi; b: buyutme katsayisi (bin_ olcegi buna boler)"
+    def __array_finalize__(s,o): s.b=getattr(o,'b',1.)
+PORTRE=dict(yuz=1.6,koku=1.6,isli=1.6,muhfikir=1.6,yut=1.6,syuz=1.6)
+@functools.lru_cache(90)
+def _kr(ad,j):
+    a=cv2.imread(f'{K}k2/{ad}/{j:03d}.png',-1); assert a is not None,(ad,j); a=a.view(Spr); a.b=PORTRE.get(ad,1.25); return a
+@functools.lru_cache(None)
+def _say(ad): return len(os.listdir(f'{K}k2/{ad}'))
+def kr(ad,i): return _kr(ad,int(i*2+1e-4)%_say(ad))   # i: 12 kare/sn cinsinden, ondalikli olabilir (24 kare cizili)
+def alt(ad,i): return _alt(ad,int(i*2+1e-4)%_say(ad))
+@functools.lru_cache(800)
+def _alt(ad,j):
+    i=j/2; a=np.asarray(_kr(ad,j))[...,3]>90
     if (ad=='dusbos' and i>=5) or (ad=='dus2' and i>=15): a=a[:,:int(a.shape[1]*.52)]   # otururken kalca yere degsin
     if (ad=='dusbos' and i in(3,4)) or (ad=='dus2' and i in(13,14)): return int((a.sum(1)>3).nonzero()[0].max())-int(22*(i-(2 if ad=='dusbos' else 12)))
     return int(a.sum(1).__gt__(3).nonzero()[0].max())
 def bin_(o,sp,x,y,s,ac=0,al=1.,ton=None):
     """sp: BGRA, (x,y): sprite icindeki (cx,cy) noktasinin ekrandaki yeri"""
-    im,cx,cy=sp; c,s_=math.cos(math.radians(ac))*s,math.sin(math.radians(ac))*s; M=np.float32([[c,-s_,x-c*cx+s_*cy],[s_,c,y-s_*cx-c*cy]]); q=im
+    im,cx,cy=sp; s=s/getattr(im,'b',1.); im=np.asarray(im); c,s_=math.cos(math.radians(ac))*s,math.sin(math.radians(ac))*s; M=np.float32([[c,-s_,x-c*cx+s_*cy],[s_,c,y-s_*cx-c*cy]]); q=im
     h,w=im.shape[:2]; ko=np.array([[0,0,1],[w,0,1],[0,h,1],[w,h,1]])@M.T; x0,y0=np.maximum(np.floor(ko.min(0)).astype(int)-1,0); x1,y1=np.minimum(np.ceil(ko.max(0)).astype(int)+1,[W,H])
     if x1<=x0 or y1<=y0: return
     M[0,2]-=x0; M[1,2]-=y0; pm=q.astype(np.float32); pm[...,:3]*=pm[...,3:]/255; t=cv2.warpAffine(pm,M,(int(x1-x0),int(y1-y0)),flags=cv2.INTER_CUBIC if s>1 else cv2.INTER_AREA); t=np.clip(t,0,255); 

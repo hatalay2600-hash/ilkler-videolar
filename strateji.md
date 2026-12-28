@@ -289,6 +289,15 @@ Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
 
 ## SÖZSÜZ GLOBAL VİDEO — HER GÜN 21:00 (27 Ara 2026, kullanıcı onayladı: "bu güzel, böyle atayım")
 
+**El, kol ve parmak kuralı (Halit, 28 Ara 2026: "parmaklar sabit kalmış, el kol karışıyor, bulanıklaşıyor, iç içe geçiyor"):** 3D karakterli bütün videolarda geçerli.
+- Kareler `canli.py` ile çizilir (`canli.ciz`): saniyede 24 kare, parmaklar sırayla oynar, bilek hareketi gecikmeli izler, el bilekten %22 büyüktür.
+- `tip3.kol2` eli başın, gövdenin ve öteki elin dışına iter, bileği 58 dereceden fazla kırmaz; `el_ayir` her eli ayrı çizgiyle çizer. Bunlar kapatılmaz.
+- İki elle tutulan alet: `kayik.cift(...)`. Tek elle çekilen kol, düğme gibi eşya: elin ekran yeri `k2/el_<poz>.json` dosyasından alınır, eşyanın ucu o noktaya bağlanır.
+- Fırlatılan nesne bırakma anına kadar elde (`esya`) durur, sonra elin bulunduğu noktadan uçar.
+- Yüzü kapatan el pozu yok (alına siper, ağıza el). Yakın plan büyük çizilir (1,6 kat), küçük kare büyütülmez.
+- Teslimden önce hareketli yerler ardışık karelerle (2-3 karede bir) büyütülerek kontrol edilir.
+- En fazla 2 çizim aynı anda (`sira.py`), yoksa bellek dolar.
+
 **Tip ve kurgu tekrarı yasak (Halit, 27 Ara 2026: "tip aynı olmasın bunu konuştuk"):**
 - Her videoda her karakter ayrı bir tip olur: yüz şekli, kilo, boy, yaş, saç, sakal, burun ve kıyafet rengi farklı. Önceki videonun başrolüne benzeyen başrol yok (karakterler.py: `yuz=D(uzun=…,burun=…,cene=…,kulak=…)`, `kilo`, `yas`).
 - Kurgu sırası da değişir. "Sorun, fikir, yapım, kullanım, bugün" sırası Kemik Paten ve Kayık'ta kullanıldı. Trafik lambası: patlamayla açılış, geri sarma, başa dönen son.

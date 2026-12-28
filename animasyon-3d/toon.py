@@ -86,7 +86,14 @@ class Kisi:
                 for ax,a in P[b]: r=rot(ax,a)@r
                 h=s.J[B[b]['head']]; L[:3,:3]=r; L[:3,3]=h-r@h
             m[b]=A@L; return m[b]
-        return np.stack([f(b) for b in s.bn]),m
+        L_=[f(b) for b in s.bn]; eb=getattr(s,'elb',1.22)
+        if eb!=1: # eller bilekten itibaren biraz buyur: parmaklar secilir
+            for q in 'LR':
+                s.__dict__.setdefault('elno',{})[q]=(m['wrist.'+q],s.J[B['finger3-1.'+q]['head']],s.J[B['wrist.'+q]['head']],eb)
+                c=m['wrist.'+q]@np.r_[s.J[B['wrist.'+q]['head']],1.]; T=np.eye(4); T[:3,:3]*=eb; T[:3,3]=c[:3]*(1-eb)
+                for no,b in enumerate(s.bn):
+                    if b=='wrist.'+q or ('.'+q in b and ('finger' in b or 'metacarpal' in b)): L_[no]=T@L_[no]
+        return np.stack(L_),m
     def ob(s,ad,v,fc,m,sub=1,sol=0,renk=None):
         me=bpy.data.meshes.new(ad); me.from_pydata(v.tolist(),[],[list(map(int,q)) for q in fc]); me.materials.append(m); me.shade_smooth()
         o=bpy.data.objects.new(ad,me); bpy.context.scene.collection.objects.link(o)
@@ -301,13 +308,17 @@ class Kisi:
             o,o2,a,b=s.goz[e]; c=s.gozc[e]
             for oo,q in((o,a),(o2,b)): yaz(oo,(q@Rg.T+c)@H[:3,:3].T+H[:3,3])
 def parmak(s,taraf,k):
-    """k: 0 acik, 1 yumruk; ya da 5'li liste (bas parmak..serce)"""
-    P={}; sg=1 if taraf=='L' else -1; k=k if hasattr(k,'__len__') else [k*.6]+[k]*4
-    hj=lambda n:s.J[B[n+'.'+taraf]['head']]; tj=lambda n:s.J[B[n+'.'+taraf]['tail']]; yan=hj('finger5-1')-hj('finger2-1')
+    """k: 0 acik, 1 yumruk; ya da 5'li liste (bas parmak..serce). s.faz: hareket evresi, parmaklar sirayla oynar"""
+    P={}; sg=1 if taraf=='L' else -1; tek=not hasattr(k,'__len__'); fz=getattr(s,'faz',None)
+    if tek: y=k; k=[k*.6]+[k+(1-min(1,k))*u for u in(-.02,.02,.07,.13)]
+    else: k=list(k); y=float(np.mean(k[1:]))
+    if fz is not None: ge=.095*max(0,1-y)+.015; k=[u+(ge*(.55 if d==0 else 1)*(1+sin(2*fz-d*.62+(0 if sg>0 else 1.3))) if (tek or u<.8) and u>=0 else 0) for d,u in enumerate(k)]
+    hj=lambda n:s.J[B[n+'.'+taraf]['head']]; tj=lambda n:s.J[B[n+'.'+taraf]['tail']]; yan=hj('finger5-1')-hj('finger2-1'); f3=tj('finger3-3')-hj('finger3-1'); n_=np.cross(yan,f3); n_/=np.linalg.norm(n_)
     for d in range(1,6):
-        f=tj(f'finger{d}-3')-hj(f'finger{d}-1'); ax=yan-f*(yan@f)/(f@f); 
+        f=tj(f'finger{d}-3')-hj(f'finger{d}-1'); ax=yan-f*(yan@f)/(f@f)
         if np.cross(ax,f)@np.array([-sg*1.,-.35,0])<0: ax=-ax
         for q in(1,2,3): P[f'finger{d}-{q}.{taraf}']=[(ax,(6+k[d-1]*{1:66,2:80,3:50}[q]) *(.6 if d==1 else 1))]
+        if d>1: ya=(0,0,7,1.5,-4,-10)[d]*max(0,1-1.6*y)*(1+(.35*sin(2*fz+.8) if fz is not None else 0)); P[f'finger{d}-1.{taraf}'].append((n_,-ya))
     return P
 def rahat(s): 
     P={'upperarm01.L':[('z',-38),('x',-4)],'upperarm01.R':[('z',38),('x',-4)],'lowerarm01.L':[('x',-18)],'lowerarm01.R':[('x',-18)],'clavicle.L':[('z',-4)],'clavicle.R':[('z',4)]}

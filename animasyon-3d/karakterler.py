@@ -181,18 +181,12 @@ K['paris']=[  # 30 Ara 2026 ilk parasut (Paris 1797): herkes ayri tip
 ('Paris Muhafızı',e(yas=.7,kas=.6,kilo=.3,sac='#c8c4c0',goz='#6a7a8a',sactip='geri',ten=T2,yuz=D(uzun=(1.36,1.02,.96),burun=.13,burunw=.05,gw=.062,gh=.036,cene=.8),sakal=D(tip='keci',boy=.16),kiyafet=[('gomlek','#f4ecdc'),('ceket','#2f4a9a',D(yaka='dik',kapali=0,dugme='#e8c050')),('kemer','#f4ecdc',D(toka='#e8c050')),pn('#f4ecdc','#1a1618')],poz=D(),ifade=D(gul=.1),don=14)),
 ('Paris Kızı',kd(yas=-.5,sac='#e88a3a',goz='#4a8a4a',sactip='ikiz',ten=T1,cil=1,yuz=D(gw=.112,gh=.094),kiyafet=[('kazak','#ffd25a'),pn('#ffffff','#6a3a2a')],etek=.45,etekrenk='#ffd25a',poz=D(),ifade=D(gul=.7),don=-10)),
 ]
-# ---------------------------------------------------------------- 6 ATES TASIYANLAR (yaklasik 400 bin yil once; "Don't Let the Fire Go Out")
-K['ates']=[
-('Ateş Taşıyan',hm(.22,'#d2a27a','#4a3428',tuy=0,sactip='vahsi',sakal=D(tip='tam',boy=.10),ek_kiyafet=[('post','#7d5a3c')],etek=.35,esya=[('mesale','L')],poz=D(L=('tutyan',D(dt=-.5))),ifade=D(kin=.3),don=10)),
-('Yağmur Kadını',kd(ten='#dcb08a',sac='#6e4128',goz='#6a4020',kas=.5,sactip='dalgali',uz=.85,kiyafet=['ciplak',('post','#94714c'),('dis_kolye',)],etek=.45,poz=D(),ifade=D(kic=.4),don=-10)),
-('Ateş Dedesi',hm(.24,'#d0a37e','#b4aca2',tuy=0,yas=.95,kas=.6,sactip='vahsi',sakal=D(tip='tam',boy=.20),ek_kiyafet=[('post','#6f6250')],aksesuar=[('kurk','#a8987e','#6a5844')],etek=.4,poz=D(),ifade=D(kic=.5,gul=-.2),don=12)),
-('Ateş Çırağı',e(ten='#dcae88',sac='#8a5c38',goz='#6a5030',yas=-.25,kas=.5,sactip='dagin',kiyafet=['ciplak',('post','#a3835a')],etek=.35,poz=D(),ifade=D(kkalk=.4,kic=.3),don=-14)),
-('Kızıl Örgülü',kd(ten='#e0b592',sac='#a0542c',goz='#5a6a3a',kas=.6,sactip='orgulu',kiyafet=['ciplak',('post','#6a4c36')],aksesuar=[('kurk','#c0a888','#7a5a40')],etek=.45,poz=D(),ifade=D(kin=.3),don=0)),
-]
-K['ates'] += [
-('Turkana Kaşifi',hm(.62,'#c49268','#5a4030',tuy=.85,sactip='vahsi',ifade=D(kin=.2),don=16)),
-('Turkana Yoldaşı',hm(.70,'#bd8c64','#4a3830',tuy=.9,ifade=D(kic=.3),don=10)),
-('İnatçı Usta',hm(.36,'#cf9e76','#4a3428',tuy=.10,sactip='uzun',uz=.5,sakal=D(tip='kirli',k=.35),ifade=D(kic=.3),don=14)),
-('Usta Kadın',kd(ten='#dcae86',sac='#3e2c26',goz='#5a4028',kas=.55,sactip='kivircik',kiyafet=['ciplak',('post','#7f6a4a')],etek=.4,poz=D(),ifade=D(gul=.2),don=-8)),
-('Sarı Sakal',hm(.20,'#dcb08a','#b08a50',tuy=0,sactip='uzun',uz=.6,sakal=D(tip='tam',boy=.16),ek_kiyafet=[('post','#5d4a3a')],aksesuar=[('kurk','#8f8272','#5a4a3c')],etek=.35,ifade=D(gul=.2),don=10)),
+CK=D(gh=.036,gw=.078,egim=.12)
+K['fisek']=[  # 31 Ara 2026 bambudan havai fisege (Han, Tang, Song) : herkes ayri tip
+('Han Köylüsü',e(yas=.35,kas=.8,kilo=.85,sac='#1f1d22',goz='#3a2a20',sactip='tepeacik',ten=T2,yuz=D(uzun=(1.08,1.22,1.0),burun=.07,burunw=.056,gw=.070,gh=.034,egim=.10,cene=.9),sakal=D(tip='kirli',k=.3),kiyafet=[('kaftan','#7a5a3a','#d8b878'),('kemer','#a8382c'),pn('#4a4238','#2a2220')],etek=.55,etekrenk='#7a5a3a',poz=D(),ifade=D(gul=.6),don=14)),
+('Han Ninesi',kd(yas=1.,kilo=.4,sac='#d8d6d4',goz='#3a2a20',sactip='topuz',ten=T1,yuz=D(uzun=(1.10,1.14,.98),burun=.055,burunw=.044,gw=.066,gh=.032,egim=.06),kiyafet=[('kaftan','#5a6a9a','#e8dcc0'),('kemer','#d8a93a'),pn('#5a6a9a','#2a2220')],etek=1.,etekrenk='#5a6a9a',poz=D(),ifade=D(gul=.6),don=14)),
+('Han Çocuğu',e(yas=-.65,kilo=.7,sac='#1f1d22',goz='#4a3020',sactip='topuz',ten=T1,yuz=D(uzun=(1.02,1.18,1.0),gw=.104,gh=.066,egim=.08),kiyafet=[('kaftan','#d8642c','#f8d070'),('kemer','#3a6a5a'),pn('#6a4a3a','#2a2220')],poz=D(),ifade=D(gul=1.),don=-10)),
+('Simyacı',e(yas=1.,kas=.3,kilo=.0,sac='#f0eeea',goz='#2a2a2a',sactip='hotoz',ten=T1,yuz=D(uzun=(1.52,.88,.90),burun=.12,burunw=.034,gw=.080,gh=.040,egim=.14,kas=.030,cene=.0,kulak=1.4),sakal=D(tip='keci',boy=.75,biyik=True),kiyafet=[('kaftan','#3a2a6a','#e8c050'),('kemer','#e8c050'),pn('#2a2048','#1a1618')],etek=1.,etekrenk='#3a2a6a',poz=D(),ifade=D(gul=.6),don=14)),
+('Song Kızı',kd(yas=-.35,sac='#221a1c',goz='#4a2a1a',sactip='ikiz',ten=T1,yuz=D(gw=.106,gh=.070,egim=.10),kiyafet=[('kaftan','#e83a5a','#ffe6a0'),('kemer','#ffe6a0'),pn('#ffe6a0','#8a2a3a')],etek=.7,etekrenk='#e83a5a',poz=D(),ifade=D(gul=1.),don=14)),
+('Song Fenercisi',kd(yas=.1,kilo=.3,sac='#17151a',goz='#3a2418',sactip='hotoz',ten='#f6d2b4',yuz=D(uzun=(1.28,1.0,.94),gw=.092,gh=.046,egim=.14,burun=.05),kiyafet=[('kaftan','#2aa08a','#ffffff'),('kemer','#f0a03a'),pn('#ffffff','#5a3a2a')],etek=1.,etekrenk='#2aa08a',poz=D(),ifade=D(gul=.8),don=14)),
 ]

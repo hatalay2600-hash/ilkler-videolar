@@ -51,7 +51,7 @@ def adam(o,ad,i,x,y,s,ac=0,mod='acik',nef=1.,ayna=0,kub=1.):
         im=ACK[0]; im2=im if nef>=.99 else cv2.resize(im,(max(4,int(1300*nef)),int(980*(1.12-.12*nef)))); bin_(o,(im2,im2.shape[1]/2,im2.shape[0]-20),*P(0,-500),s*1.0,ac)
         for a in(-104,104): cv2.line(o,tuple(map(int,P(a*.98,-150))),tuple(map(int,P(a*nef,-520))),(18,13,23),max(3,int(7*s)),cv2.LINE_AA)
     else: [cv2.line(o,tuple(map(int,P(a,-150))),tuple(map(int,P(a*.8,-590))),(18,13,23),max(3,int(7*s)),cv2.LINE_AA) for a in(-104,104)]
-    bin_(o,SEPA,x,y,s,ac); im=kr(ad,i); im=im[:,::-1] if ayna else im; im=im[:640].copy(); bin_(o,(im,im.shape[1]/2,640),*P(0,-40),s*.86,ac); bin_(o,SEP,x,y,s,ac)
+    bin_(o,SEPA,x,y,s,ac); im=kr(ad,i); im=im[:,::-1] if ayna else im; im=im[:800].copy(); bin_(o,(im,im.shape[1]/2,800),*P(0,-40),s*.86,ac); bin_(o,SEP,x,y,s,ac)
 def f_(o,ad,i,x,y,s,ay=0,g=1):
     im=kr(ad,i); im=im[:,::-1] if ay else im
     if g: golge(o,x,y+4,120*s,18*s)
@@ -67,9 +67,9 @@ def toz_(o,x,y,q,b=1.,n=26,yas=1.1):
 C=[('yuz',2.0),('ip',1.4),('dus',2.2),('alt',1.7),('ac',1.5),('sal',3.3),('kos',2.0),('kon',1.5),('son',2.4)]
 T0=np.r_[0,np.cumsum([c[1] for c in C])]; SURE=float(T0[-1])
 def kare(n):
-    t=n/FPS; j=min(int(np.searchsorted(T0,t+1e-6,'right')-1),len(C)-1); ad,D=C[j]; q=t-T0[j]; f=int(q*12+1e-6)
+    t=n/FPS; j=min(int(np.searchsorted(T0,t+1e-6,'right')-1),len(C)-1); ad,D=C[j]; q=t-T0[j]; f=q*12
     if ad=='yuz':
-        o=sehir(1.25+.05*q,.5,.60,1.5*math.sin(q)); bulutlar(o,-200+30*q,0,20*q); im=kr('yut',min(19,f)); [(cv2.line(o,(x,-10),(x+k*40,1500),(18,13,23),22,cv2.LINE_AA),cv2.line(o,(x,-10),(x+k*40,1500),(110,176,214),10,cv2.LINE_AA)) for x,k in((120,-1),(960,1))]; bin_(o,(im,430,856),540,1760,1.42,1.5*math.sin(q*2.2)); bin_(o,SEP,540,2030+6*math.sin(q*2.2),3.3,1.5*math.sin(q*2.2)); a=S(.1,.3,q)*(1-S(1.6,1.85,q)); a and yazi(o,'PARIS, 1797',540,330,112,a); o=yakinla(o,1+.05*q/D,540,1000)
+        o=sehir(1.25+.05*q,.5,.60,1.5*math.sin(q)); bulutlar(o,-200+30*q,0,20*q); im=kr('yut',min(19,f)); [(cv2.line(o,(x,-10),(x+k*40,1500),(18,13,23),22,cv2.LINE_AA),cv2.line(o,(x,-10),(x+k*40,1500),(110,176,214),10,cv2.LINE_AA)) for x,k in((120,-1),(960,1))]; bin_(o,(im,688,1370),540,1760,1.42,1.5*math.sin(q*2.2)); bin_(o,SEP,540,2030+6*math.sin(q*2.2),3.3,1.5*math.sin(q*2.2)); a=S(.1,.3,q)*(1-S(1.6,1.85,q)); a and yazi(o,'PARIS, 1797',540,330,112,a); o=yakinla(o,1+.05*q/D,540,1000)
     elif ad=='ip':
         o=cv2.GaussianBlur(gok_()[600:600+H].copy(),(0,0),2); bulutlar(o,300+40*q); p=min(1,q/.92); kop=q>.92; e=q-.92; bin_(o,(BAL[0],450,1130),540,470-(1700*e*e if kop else 0),1.05); xx=540+(70*math.sin(q*21))*(1-p*.4); 
         y1=900; r=int(26)
@@ -87,10 +87,10 @@ def kare(n):
     elif ad=='ac':
         o=sehir(1.35+.12*q,.5,.57,3*math.sin(q*3)); fr=1-S(.35,.6,q); v=2500*min(q,.45)+350*max(0,q-.45); bulutlar(o,v); u=S(.30,.55,q); nf=.18+.82*u*(1+.10*math.sin((q-.45)*16)*math.exp(-max(0,q-.45)*4)); dy=-190*math.sin(min(1,max(0,q-.4)/.5)*math.pi)*(q>.4); adam(o,'bagir' if q<.8 else 'bulan',f%6,540,1500+dy,.80,4*math.sin(q*10)*fr,'kapali' if u<.02 else 'acik',nf); bulutlar(o,v*1.4,1)
     elif ad=='sal':
-        o=sehir(1.6+.18*q,.5+.012*math.sin(q*3.1),.58,4*math.sin(q*3.1)); bulutlar(o,500+130*q); G=46*S(0,.7,q); a=-G*math.sin(q*3.1); px,py=540,330; L_=1130; x=px-L_*math.sin(math.radians(a))*.72; y=py+L_*math.cos(math.radians(a)); adam(o,'bulan',int(q*10)%12,x,y,.78,a,'acik'); kx=-200+620*q; bin_(o,KAZ[(f//2)%2],kx,560+30*math.sin(q*4),.62)
+        o=sehir(1.6+.18*q,.5+.012*math.sin(q*3.1),.58,4*math.sin(q*3.1)); bulutlar(o,500+130*q); G=46*S(0,.7,q); a=-G*math.sin(q*3.1); px,py=540,330; L_=1130; x=px-L_*math.sin(math.radians(a))*.72; y=py+L_*math.cos(math.radians(a)); adam(o,'bulan',(q*10)%12,x,y,.78,a,'acik'); kx=-200+620*q; bin_(o,KAZ[int(f//2)%2],kx,560+30*math.sin(q*4),.62)
     elif ad=='kos':
-        o=park(.0); w_=math.sin(q*4.2+.4); a=-30*w_; x=540+300*w_; adam(o,'bulan',int(q*10)%12,x,700+190*q,.42,a,'acik'); yn=math.cos(q*4.2+.4)>0; fx=250*math.sin(q*4.2+.1)
-        for k,(ad_,x0,y,s) in enumerate((('ffk',300,1450,.98),('mmk',800,1440,.98),('hhk',560,1570,1.06),('cck',330,1680,.92))): f_(o,ad_,(int(q*14)+k*2)%10,x0+fx*(.9+.1*k),y,s,0 if yn else 1)
+        o=park(.0); w_=math.sin(q*4.2+.4); a=-30*w_; x=540+300*w_; adam(o,'bulan',(q*10)%12,x,700+190*q,.42,a,'acik'); yn=math.cos(q*4.2+.4)>0; fx=250*math.sin(q*4.2+.1)
+        for k,(ad_,x0,y,s) in enumerate((('ffk',300,1450,.98),('mmk',800,1440,.98),('hhk',560,1570,1.06),('cck',330,1680,.92))): f_(o,ad_,((q*14)+k*2)%10,x0+fx*(.9+.1*k),y,s,0 if yn else 1)
         golge(o,x,1330,150,22,.25); o=yakinla(o,1.04,540,1100)
     elif ad=='kon':
         o=park(-1.5+1.5*S(.3,1.5,q)); yb=1560; h=1-S(0,.35,q); b2=90*abs(math.sin((q-.35)*9))*math.exp(-(q-.35)*3.2) if q>.35 else 0; x=170+430*S(.0,1.4,q); y=yb-900*h-b2; a=-24*h+(18*math.sin((q-.35)*9)*math.exp(-(q-.35)*2.2) if q>.35 else 0); golge(o,x,yb+4,200*(1-.6*h),26); toz_(o,x-40,yb,q-.35,1.1); f_(o,'ffk',(f*1)%10,1020+500*S(.1,.9,q),1420,.9,0); f_(o,'cck',f%10,900+600*S(0,.8,q),1700,.9,0)

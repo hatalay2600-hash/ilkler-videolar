@@ -52,11 +52,17 @@ def isik(o,x,y,r,c,g=1.):
     if y1<=y0 or x1<=x0: return
     yy,xx=np.mgrid[y0:y1:4,x0:x1:4].astype(np.float32); d2=((xx-x)**2+(yy-y)**2)/(r*r); a=np.exp(-d2*1.6)*g; L=cv2.resize((a[...,None]*np.float32(c[::-1])).astype(np.float32),(x1-x0,y1-y0)); o[y0:y1,x0:x1]=cv2.add(o[y0:y1,x0:x1],np.clip(L,0,255).astype(np.uint8))
 RC=dict(k=(255,70,40),y=(60,235,120),s=(0,0,0))
-def isaret(o,x,y,s,kol=0,isk='s',lev=0,parca=3,ac=0,sis=1.,g=1.):
+def levye(o,x,y,s,lev=0,elde=None):
+    "direge bagli cekme kolu; elde: ucunu tutan elin ekran noktasi"
+    px,py=x+30*s,y-540*s; a=math.radians(-36+72*lev); hx,hy=elde if elde else (px+175*s*math.cos(a),py+175*s*math.sin(a)); P=lambda u,v:(int(u),int(v))
+    cv2.circle(o,P(px,py),int(30*s),(18,13,23),-1,cv2.LINE_AA); cv2.circle(o,P(px,py),int(21*s),(80,176,216),-1,cv2.LINE_AA)
+    for w,c in((34,(18,13,23)),(17,(170,158,150))): cv2.line(o,P(px,py),P(hx,hy),c,max(1,int(w*s)),cv2.LINE_AA)
+    cv2.circle(o,P(hx,hy),int(31*s),(18,13,23),-1,cv2.LINE_AA); cv2.circle(o,P(hx,hy),int(22*s),(44,53,200),-1,cv2.LINE_AA)
+def isaret(o,x,y,s,kol=0,isk='s',lev=0,parca=3,ac=0,sis=1.,g=1.,elde=None):
     """kol: 0 asagida, 1 yatay (DUR)"""
     golge(o,x,y,150*s,24*s); 
     bin_(o,DIR,x,y,s,ac)
-    if parca>=3: bas(o,LEV,x+80*s,y-150*s,s*1.15,-10+62*lev,0)
+    if parca>=3: levye(o,x,y,s,lev,elde)
     r=math.radians(ac); ux,uy=x+1150*s*math.sin(r),y-1150*s*math.cos(r)
     if parca>=2:
         for f in(0,1): bas(o,KOL,ux,uy+75*s,s*.9,78-78*kol+ac,f)

@@ -130,8 +130,9 @@ FA=yumus(YOLA); DIZI=yumus([(300,560),(330,760),(300,960),(360,1150),(330,1330)]
 C=[('han',6.0),('sim',3.1),('yuz',1.9),('song',4.6),('uc',1.5),('sehir',6.9)]
 T0=np.r_[0,np.cumsum([c[1] for c in C])]; SURE=float(T0[-1])
 def sahne(ad,q,t):
-    f=int(q*12+1e-6); D=dict(C)[ad]
+    f=q*12; D=dict(C)[ad]
     if ad=='han':
+        ucan=None
         o=yer('orman',.5*S(4.2,6,q)); B1,B2=1.9,4.0; fx,fy=600,1430; vur=[q-B1,q-B2]
         # canavar calidan bakar
         cx=905; 
@@ -139,18 +140,19 @@ def sahne(ad,q,t):
         else: canavar(o,'kork',cx+1500*(q-4.25)**1.3,1290,.84,q,1,0)
         for x,r_ in((800,64),(870,84),(960,92),(1050,80)): cv2.circle(o,(x,1290),r_+6,(18,13,23),-1,cv2.LINE_AA)
         for x,r_ in((800,64),(870,84),(960,92),(1050,80)): cv2.circle(o,(x,1290),r_,(74,70,38),-1,cv2.LINE_AA); cv2.circle(o,(x-12,1270),int(r_*.7),(206,190,176),-1,cv2.LINE_AA)
-        ho=lambda z:max([max(0,math.sin(math.pi*min(1,max(0,v/.42)))) if 0<v<.42 else 0 for v in(z,)]+[0]); hop=max(ho(vur[0]),ho(vur[1])); zi=0<vur[0]<.8 or 0<vur[1]<.8; zf=min(9,int((vur[0] if vur[0]<.8 else vur[1])*12)) if zi else 0
+        ho=lambda z:max([max(0,math.sin(math.pi*min(1,max(0,v/.42)))) if 0<v<.42 else 0 for v in(z,)]+[0]); hop=max(ho(vur[0]),ho(vur[1])); zi=0<vur[0]<.8 or 0<vur[1]<.8; zf=min(9,((vur[0] if vur[0]<.8 else vur[1])*12)) if zi else 0
         ates(o,fx,fy,1.0,t,1+.25*sum(math.exp(-v*3) for v in vur if v>0))
-        for z0,b in((.62,B1),(2.9,B2)):
+        for z0,b in((.583,B1),(2.883,B2)):
             v=q-z0
-            if 0<v<.45: u=v/.45; bin_(o,BM[0],330+270*u,1250-330*math.sin(math.pi*u)*.8+110*u,.62,500*u,1,TON['orman'])
+            if 0<v<.45: u=v/.45; ucan=(367+233*u,1028+350*u-150*math.sin(math.pi*u),.62,-52+398*u)
             elif v>=.45 and q<b: u=(q-z0-.45)/(b-z0-.45); sk=1+.10*math.sin(q*42)*u; bin_(o,BM[0],fx,1378,.66*sk,-14+3*math.sin(q*50)*u); bin_(o,BM[1],fx,1378,.66*sk,-14+3*math.sin(q*50)*u,.9*u)
         if zi: f_(o,'orman','nzip',zf,130,1500,.92,0,hop); f_(o,'orman','czip',zf,860,1680,1.0,0,hop*1.2)
         else: f_(o,'orman','nsev' ,f%12 if q>2.6 else 0,130,1500,.92); f_(o,'orman','csev',f%12 if q>2.6 or q<.6 else 1,860,1680,1.0)
         if zi: f_(o,'orman','kzip',zf,290,1640,1.12,0,hop*.8)
-        elif q<1.2: f_(o,'orman','kat',min(11,int(q*12)),290,1640,1.12)
-        elif 2.3<q<3.5: f_(o,'orman','kat',min(11,max(0,int((q-2.3)*12))),290,1640,1.12)
+        elif q<1.2: f_(o,'orman','katb' if q<.583 else 'kat',min(11,(q*12)),290,1640,1.12)
+        elif 2.3<q<3.5: f_(o,'orman','katb' if q<2.883 else 'kat',min(11,max(0,((q-2.3)*12))),290,1640,1.12)
         else: f_(o,'orman','kat',11,290,1640,1.12) if q<2.3 or q<4 else f_(o,'orman','ksev',f%12,290,1640,1.12)
+        if ucan: bin_(o,BM[0],*ucan,1,TON['orman'])
         bang(o,fx,1330,vur[0],.75,3); bang(o,fx,1310,vur[1],1.15,5)
         if q>4.1: u=(q-4.1); kiv(o,fx+90+430*u,1240-520*u+330*u*u,t,.9)
         a=S(.05,.2,q)*(1-S(1.5,1.75,q)); a and yazi(o,'CHINA, 200 BC',540,330,96,a); kar(o,t,0,.7); return yakinla(o,1+.05*q/D,600,1300)
@@ -167,7 +169,7 @@ def sahne(ad,q,t):
         o=cv2.GaussianBlur(yer('atolye',2),(0,0),8); im=kr('syuz',min(23,f)).copy(); h_,w_=im.shape[:2]; m=np.zeros((h_//2,w_//2),np.float32); r=np.random.default_rng(5)
         for x,y,b in((.42,.50,.026),(.57,.42,.022),(.50,.40,.018),(.56,.56,.016),(.46,.22,.05),(.58,.18,.04),(.40,.75,.06),(.62,.82,.07)):
             for _ in range(7): cv2.circle(m,(int((x+r.normal(0,b*.5))*w_/2),int((y+r.normal(0,b*.4))*h_/2)),int(r.uniform(.35,.75)*b*w_/2),1.,-1,cv2.LINE_AA)
-        m=cv2.resize(cv2.GaussianBlur(m,(0,0),1.5),(w_,h_))[...,None]*.68; im[...,:3]=(im[...,:3]*(1-m)+m*np.float32([92,84,82])).astype(np.uint8); b=.05*math.exp(-4*q)*math.sin(q*18); bin_(o,(im,430,856),540,1925,1.80*(1+b),2*math.sin(q*5),1,TON['atolye'])
+        m=cv2.resize(cv2.GaussianBlur(m,(0,0),1.5),(w_,h_))[...,None]*.68; im[...,:3]=(im[...,:3]*(1-m)+m*np.float32([92,84,82])).astype(np.uint8); b=.05*math.exp(-4*q)*math.sin(q*18); bin_(o,(im,688,1370),540,1925,1.80*(1+b),2*math.sin(q*5),1,TON['atolye'])
         L=o.copy(); r=np.random.default_rng(6); [cv2.circle(L,(int(r.uniform(150,930)+40*math.sin(q*3+k)),int(1750-900*((q*.35+k/16)%1))),int(r.uniform(40,110)),(150,146,150),-1,cv2.LINE_AA) for k in range(16)]; L=cv2.blur(L,(41,41)); cv2.addWeighted(L,.34*(1-q/D*.7),o,1-.34*(1-q/D*.7),0,o); return yakinla(o,1+.06*q/D,540,1000)
     if ad=='song':
         o=yer('cadde',.4*q); 
@@ -184,7 +186,7 @@ def sahne(ad,q,t):
             if v>0: yy=1330-800*(z0-.55)/2.6; a=r.uniform(-2.8,-.3); w_=r.uniform(120,460); px=440+w_*math.cos(a)*(1-math.exp(-v*3))*1.1+12*math.sin(v*6+k); py=min(1500+90*((k*37)%10)/10,yy+w_*math.sin(a)*(1-math.exp(-v*4))+420*v*v*.5+120*v); cv2.fillConvexPoly(o,np.int32(cv2.boxPoints(((px,py),(17,10),k*40+(200*v if py<1500 else 0)))),(52,42,(224,190)[k%2]),cv2.LINE_AA)
             else: r.uniform(0,1),r.uniform(0,1)
         zi=.5<q<1.1; hop=math.sin(math.pi*min(1,(q-.5)/.4)) if .5<q<.9 else 0
-        f_(o,'cadde','fenz' if zi else 'fen',min(9,int((q-.5)*12)) if zi else f%12,905,1560,1.10,0,hop); f_(o,'cadde','kizz' if zi else 'kiz',min(9,int((q-.5)*12)) if zi else (f+4)%12,170,1680,1.10,0,hop)
+        f_(o,'cadde','fenz' if zi else 'fen',min(9,((q-.5)*12)) if zi else f%12,905,1560,1.10,0,hop); f_(o,'cadde','kizz' if zi else 'kiz',min(9,((q-.5)*12)) if zi else (f+4)%12,170,1680,1.10,0,hop)
         # roket
         rq=q-3.95; ry=1610-(2600*rq*rq+260*rq if rq>0 else 0); golge(o,640,1614,60,10); bin_(o,ROK,640+(3*math.sin(q*70) if q>3.6 else 0),ry,.80,0,1,TON['cadde'])
         if q>3.1 and rq<0: u2=(q-3.1)/.85; kiv(o,440+200*u2,560+800*u2-260*math.sin(math.pi*u2),t,.9)

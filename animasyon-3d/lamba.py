@@ -1,6 +1,6 @@
 import sys; AL_=sys.argv[1:]; sys.argv=['x']
 from kayik import *; import os
-OUT='/home/claude/lamba/k'; from hareket import yuru as YR
+OUT='/home/claude/lamba/k2'; from hareket import yuru as YR
 @es
 def dizgin(e): e.yol([[0,0,0],[.1,-.3,2],[.2,-1.4,5],[.2,-2.2,8]],.05,'#3a2418',6)
 def yur(k,i,n,hz=dict(gul=.5)):
@@ -12,7 +12,7 @@ def urk(k,i,n):
     return P,dict(acik=1.*g,kkalk=1.*g,ac=.8*g,o=.5*g,gul=-.2),(0,0),.05*sin(pi*s01(.35,.6,t))
 def kol_cek(k,i,n):
     """polis kolu ceker"""
-    p=i/n; u=.5-.5*cos(2*pi*p) if n>14 else S(.15,.6,p); P=rahat(k); bacak(P,'L',-12,12,5); bacak(P,'R',8,10,5); elle(k,P,'R',1.2,1.1+2.6*u,2.7-.2*u,(1,-.6,-.2),(-.2,.1,1),(0,1,.1),.95); elle(k,P,'L',1.9,4.2,.2,(1,.1,-.7),(-.7,-.6,.35),(.3,.1,-1),.35); P['spine03']=[('x',4+9*u)]; P['head']=[('x',-10+4*u)]
+    p=i/n; u=S(.15,.6,p); P=rahat(k); bacak(P,'L',-12,12,5); bacak(P,'R',8,10,5); elle(k,P,'R',1.1,.9+2.5*u,3.7-.45*u,(1,-.5,-.3),(-.1,.15-.3*u,1),(-.2,1,.1),.95); elle(k,P,'L',1.3,2.6+.9*u,2.0,(1,-.6,-.4),(-.4,-.1,1),(0,1,.1),.35); P['spine03']=[('x',2+13*u)]; P['head']=[('x',-8+3*u)]
     return P,dict(kin=.3,gul=.3+.5*u),(0,3),0
 def kokla(k,i,n):
     t=i/12; P=rahat(k); w=max(0,sin(2*pi*1.6*t)); g=S(.1,.5,t); elle(k,P,'R',2.0,2.8,1.0,(1,-.6,-.5),(.3,-.2,.8),(0,1,0),.3); P['spine03']=[('x',14*g)]; P['head']=[('x',-8*g-5*w),('y',12*sin(t*2.2))]
@@ -28,7 +28,7 @@ def isle(k,i,n):
     P=rahat(k); a=2*pi*i/n; [bacak(P,q,-6,8,9) for q in'LR']; [elle(k,P,q,2.3,4.3+1.2*sin(a+(q=='R')*pi),1.3,(1,-.5,-.2),(.4*(1 if q=='L' else -1),1,.3),(0,0,-1),.05) for q in'LR']; P['head']=[('z',7*sin(a)),('x',-4)]
     return P,dict(kin=.4,kkalk=.4,ac=.55,acik=.6,gul=-.5),(0,0),0
 def isli(k,i,n):
-    t=i/12; P=rahat(k); kr=1. if (i%11) in(8,9) else 0; P['head']=[('z',5*sin(t*2)),('x',2*sin(t*3))]
+    t=i/12; P=rahat(k); kr=1. if int(i%11) in(8,9) else 0; P['head']=[('z',5*sin(t*2)),('x',2*sin(t*3))]
     return P,dict(acik=1.-.2*kr,kir=kr,kkalk=1.,o=.45,gul=-.2),(0,0),0
 def bakis(k,i,n):
     "kaldirimda bekler, sagina soluna bakar"
@@ -37,7 +37,7 @@ def bakis(k,i,n):
 def sevin(k,i,n): return salla(k,i,n)
 C=dict(
  polel=('Viktorya Polisi',[],(860,960),4,lambda k,i:salla(k,i,12),12), isli=('Viktorya Polisi',[],(860,860,'p'),0,lambda k,i:isli(k,i,24),24), hbekle=('Viktorya Hanımı',[],(700,960),14,lambda k,i:bakis(k,i,16),16), cbekle=('Gazeteci Çocuk',[],(560,760),-10,lambda k,i:bakis(k,i+8,16),16),
- polkol=('Viktorya Polisi',[],(860,960),42,lambda k,i:kol_cek(k,i,14),14), koku=('Viktorya Polisi',[],(860,860,'p'),10,lambda k,i:kokla(k,i,24),24), polkok=('Viktorya Polisi',[],(860,960),30,lambda k,i:kokla(k,i,24),24), kac=('Viktorya Polisi',[],(860,960),62,lambda k,i:kac(k,i,16),16),
+ polkol=('Viktorya Polisi',[],(860,960),64,lambda k,i:kol_cek(k,i,14),14), koku=('Viktorya Polisi',[],(860,860,'p'),10,lambda k,i:kokla(k,i,24),24), polkok=('Viktorya Polisi',[],(860,960),30,lambda k,i:kokla(k,i,24),24), kac=('Viktorya Polisi',[],(860,960),62,lambda k,i:kac(k,i,16),16),
  muhfikir=('Demiryolu Mühendisi',[],(860,860,'p'),4,lambda k,i:fikir(k,i,20),20), urk=('Demiryolu Mühendisi',[],(860,960),50,lambda k,i:urk(k,i,18),18), muhyuru=('Demiryolu Mühendisi',[],(700,960),66,lambda k,i:yur(k,i,14),14), muhsev=('Demiryolu Mühendisi',[],(760,960),20,lambda k,i:salla(k,i,12),12),
  hanim=('Viktorya Hanımı',[],(760,960),66,lambda k,i:yur(k,i,14),14), cocuk=('Gazeteci Çocuk',[],(560,760),66,lambda k,i:yur(k,i,14,dict(gul=1.,dis=1,ac=.2)),14), surucu=('Arabacı',[('dizgin','R')],(1000,960),66,lambda k,i:otur_(k,i,8),8),
  b1=('Şehir Gezgini',None,(760,960),66,lambda k,i:yur(k,i,14),14), b2=('Koşucu',None,(700,960),66,lambda k,i:yur(k,i,14),14), b3=('Kitap Kurdu',[],(700,960),66,lambda k,i:yur(k,i,14),14), b4=('Kanocu Çocuk',[],(560,760),66,lambda k,i:yur(k,i,14,dict(gul=1.,dis=1,ac=.2)),14))
@@ -46,8 +46,5 @@ def bir2(ad,kar=None):
     if ek_ is not None: t['esya']=ek_
     k,_=portre(t,W//5,H//5,boy,1,don); os.makedirs(f'{OUT}/{ad}',exist_ok=True)
     if boy: ust=k.uz([0,1.12,0])[1]*k.HH+k.C0[1]-k.yer; kam((0,-14,ust*.053),(0,0,ust*.053),14*36/(ust*.1*1.10)*H/max(W,H)*.80)
-    for i in (kar if kar is not None else range(n)):
-        y=f'{OUT}/{ad}/{i:03d}.png'
-        if os.path.exists(y) and kar is None: continue
-        P,yz,bak,ky=fn(k,i); k.koy(don=don,P=P,yuz={},bak=(0,0),kay=ky); cv2.imwrite(y,cila(k,yz,bak,W,H))
-if __name__=='__main__': bir2(AL_[0],[int(q) for q in AL_[1:]] or None)
+    import canli; canli.ciz(k,ad,fn,n,W,H,don,cila,OUT,kar,None if boy else 1.6)
+if __name__=='__main__': bir2(AL_[0],[int(q) for q in AL_[1:]] or None); print('tamam')

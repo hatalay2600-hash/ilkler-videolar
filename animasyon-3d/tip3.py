@@ -144,19 +144,6 @@ def kok(e): e.yol([[-.05,-1.0,0],[0,-.3,0],[.05,.5,0],[.2,1.2,0]],[.04,.18,.24,.
 @es
 def dal(e): e.yol([[-.3,-3.0,0],[0,-1,0],[.05,.6,0],[.4,2.4,0]],[.16,.15,.13,.08],'#7a5636'); e.yol([[.1,1.0,0],[-.5,1.9,0],[-.8,2.6,0]],[.10,.07,.03],'#7a5636'); [e.yassi([(x,y),(x+.28,y+.12),(x+.42,y+.36),(x+.10,y+.28)],.03,'#6f9a4a') for x,y in((-.8,2.5),(-.6,2.0),(.4,2.3),(.3,1.8))]
 @es
-def mesale(e): e.yol([[-.12,-2.2,0],[.03,-.8,0],[-.03,.6,0],[.10,1.9,0]],[.13,.14,.15,.13],'#7a5636'); e.yol([[.09,1.7,0],[.12,2.3,.02],[.10,2.75,0]],[.17,.19,.10],'#2a201c'); e.k.alev=(e.kem,e.yer([.11,2.55,0]))
-@es
-def pirit(e): e.kutu(.72,.66,.60,'#c9a446',(.08,.30,.10)); e.kutu(.46,.44,.50,'#dabb62',(.32,.62,.20)); e.kutu(.40,.42,.42,'#a88433',(-.20,.62,-.02)); e.kutu(.30,.28,.34,'#e6cf8a',(.08,.84,.22)); e.kutu(.30,.34,.30,'#b8933c',(.42,.20,-.12))
-@es
-def elbalta(e,renk='#8d8478'):
-    P=[(0,2.35),(.34,1.75),(.62,1.05),(.74,.35),(.62,-.25),(.25,-.60),(-.25,-.60),(-.62,-.25),(-.74,.35),(-.62,1.05),(-.34,1.75)]; n=len(P); Q=[[x,y,0] for x,y in P]+[[.05,.45,.36],[-.05,.45,-.36],[.0,1.2,.22],[0,1.2,-.22]]
-    F=[]
-    for z,(m,u) in((1,(n,n+2)),(-1,(n+1,n+3))):
-        for i in range(n):
-            j=(i+1)%n; c=u if (P[i][1]+P[j][1])/2>1.0 else m; F.append([i,j,c][::z])
-        F.append([2,n and u,m][::z]); F.append([9,m,u][::z])
-    Q=[[z,y*.80-.05,x*1.12] for x,y,z in Q]; F=[f[::-1] for f in F]; e.koy(Q,F,renk)
-@es
 def cubuk(e): e.yol([[-.15,-1.2,0],[0,0,0],[.1,1.9,0]],[.13,.14,.15],'#a87c4a'); [e.kutu(.12,.05,.34,'#6a4526',(.05,.5+.22*i,0)) for i in range(6)]
 @es
 def satranc(e,renk='#2c2a30'): e.rev([(0,-.35),(.26,-.35),(.26,-.22),(.13,-.1),(.10,.45),(.2,.55),(.2,.62),(0,.62)],renk,(0,.3,0)); e.kutu(.30,.10,.10,renk,(0,1.05,0)); e.kutu(.10,.30,.10,renk,(0,1.05,0))
@@ -202,7 +189,41 @@ def _esya(s,ad,el,*a,**k):
     ES[ad](e,*a,**k)
 Tip._esya=_esya
 # ================= poz
+def _olcu(k):
+    "kafa ve govde olculeri (el bunlarin icine giremez)"
+    if hasattr(k,'_olc'): return k._olc
+    Q=np.concatenate([X0 for o,X0,w,u in k.parc if isinstance(w,str) and w=='bas' and o.name.split('.')[0] in('yuz','kapak','kulak')]); lo,hi=np.percentile(Q,1,0),np.percentile(Q,99,0); c=(lo+hi)/2; r=(hi-lo)/2*1.12+np.array([.22,.16,.16]); w3=k.J[B['wrist.L']['head']]; Lh=np.linalg.norm(k.J[B['finger3-3.L']['tail']]-w3)*1.22
+    G=k.R[np.abs(k.R[:,0])<k.Sx*.9]; ys=np.arange(k.y0-1.5,k.yb+.3,.4); zf=np.array([(lambda v:np.percentile(v,98) if len(v)>3 else 0)(G[np.abs(G[:,1]-y)<.4][:,2]) for y in ys]); k._olc=(c,r,Lh,ys,zf); return k._olc
 def kol2(k,q,h,dirsek,el,ust,yum):
+    sg=1 if q=='L' else -1; h=np.array(h,float); em=np.array([el[0]*sg,el[1],el[2]],float); em/=np.linalg.norm(em); c,r,Lh,ys,zf=_olcu(k); tut=not hasattr(yum,'__len__') and yum>=.9
+    v=getattr(k,'hiz',{}).get(q); k.__dict__.setdefault('sonh',{})[q]=h.copy()
+    if v is not None and not tut: d_=-v*.55; n=np.linalg.norm(d_); d_=d_*min(1,.5/max(n,1e-6)); em=em+d_-em*(d_@em); em/=np.linalg.norm(em)
+    S_=k.J[B['upperarm01.'+q]['head']]
+    for _ in range(0 if tut else 6):
+        um=np.array([ust[0]*sg,ust[1],ust[2]],float); um=um-em*(um@em); um/=max(1e-6,np.linalg.norm(um))
+        for u_,b_ in(((.35,0),(.85,0),(.38,.42)) if not tut else ((.3,0),)): # avuc ici, parmak uclari, bas parmak
+            p=h+em*Lh*u_+um*Lh*b_; ro=r+np.array([.42,.26,.34])*(Lh/1.9); o=(p-c)/ro; n=np.linalg.norm(o)
+            if n<1: g=o/ro; g=np.array([g[0]+sg*.12,g[1],g[2]+.05]); g/=np.linalg.norm(g); h=h+g*(1-n)*float(ro.mean())*1.1
+            p=h+em*Lh*u_+um*Lh*b_; zi=np.interp(p[1],ys,zf)+.42
+            if ys[0]<p[1]<ys[-1] and abs(p[0])<k.Sx*1.05 and -.2<p[2]<zi and h[2]>.1: h[2]+=zi-p[2]
+    e_=getattr(k,'_el',None) # iki el birbirine girmesin
+    if e_ and e_[0]!=q and e_[1]==getattr(k,'kareno',None) and not tut and not e_[3]:
+        p=h+em*Lh*.45; d_=p-e_[2]; n=np.linalg.norm(d_); mi=Lh*.62
+        if n<mi: d_=d_/max(n,1e-3) if n>.05 else np.array([sg*1.,0,.2]); h=h+d_*(mi-n)
+    k._el=(q,getattr(k,'kareno',None),h+em*Lh*.45,tut)
+    Bo=np.linalg.norm(k.J[B['lowerarm01.'+q]['head']]-S_)+np.linalg.norm(k.J[B['wrist.'+q]['head']]-k.J[B['lowerarm01.'+q]['head']]); d_=h-S_; n=np.linalg.norm(d_)
+    if n<.40*Bo and not tut: h=S_+d_/max(n,1e-3)*.40*Bo+np.array([0,0,.05])
+    P0=kol(k,q,h,np.array([dirsek[0]*sg,dirsek[1],dirsek[2]],float)); F=(_M(P0['upperarm01.'+q][0])@_M(P0['lowerarm01.'+q][0]))@(k.J[B['wrist.'+q]['head']]-k.J[B['lowerarm01.'+q]['head']]); F/=np.linalg.norm(F); an=math.degrees(math.acos(max(-1,min(1,float(F@em))))); si=180 if tut else 58
+    if an>si: w=em-F*(em@F); w/=max(1e-6,np.linalg.norm(w)); em=F*math.cos(math.radians(si))+w*math.sin(math.radians(si))
+    el=(em[0]*sg,em[1],em[2]); P=kol2_(k,q,h,dirsek,el,ust,yum)
+    ax,a_=P['wrist.'+q][0]; Rw=rot(np.array(ax),a_); fa=k.J[B['wrist.'+q]['head']]-k.J[B['lowerarm01.'+q]['head']]; fa/=np.linalg.norm(fa); t_=np.trace(Rw); w_=math.sqrt(max(0,1+t_))/2; xv=np.array([Rw[2,1]-Rw[1,2],Rw[0,2]-Rw[2,0],Rw[1,0]-Rw[0,1]])/(4*max(w_,1e-4)); tau=2*math.degrees(math.atan2(float(xv@fa),w_)); tau=(tau+180)%360-180
+    T1=rot(fa,tau*.55); T1=T1 if np.abs(T1@T1.T-np.eye(3)).max()<1e-6 else np.eye(3); R2=T1.T@Rw; an2=math.degrees(math.acos(max(-1,min(1,(np.trace(R2)-1)/2)))); x2=np.array([R2[2,1]-R2[1,2],R2[0,2]-R2[2,0],R2[1,0]-R2[0,1]]); n=np.linalg.norm(x2)
+    if n>1e-5 and an2<176:
+        x2=tuple(x2/n)
+        if np.abs(rot(np.array(x2),an2)-R2).max()>1e-3: an2=-an2
+        if np.abs(rot(np.array(x2),an2)-R2).max()<1e-3: P['lowerarm02.'+q]=[(tuple(fa),tau*.55)]; P['wrist.'+q]=[(x2,an2)]
+    return P
+def kol2_(k,q,h,dirsek,el,ust,yum):
     sg=1 if q=='L' else -1; m=lambda v:np.array([v[0]*sg,v[1],v[2]],float); P=kol(k,q,h,m(dirsek)); M1=_M(P['upperarm01.'+q][0])@_M(P['lowerarm01.'+q][0]); j=lambda b:k.J[B[b+'.'+q]['head']]; f=(j('finger3-1')+j('finger4-1'))/2-j('wrist'); u=j('finger2-1')-j('finger5-1')
     def cer(a,b): a=a/np.linalg.norm(a); b=b-a*(a@b); b/=np.linalg.norm(b); return np.stack([a,b,np.cross(a,b)],1)
     R_=M1.T@cer(m(el),m(ust))@cer(f,u).T; an=math.degrees(math.acos(max(-1,min(1,(np.trace(R_)-1)/2)))); ax=np.array([R_[2,1]-R_[1,2],R_[0,2]-R_[2,0],R_[1,0]-R_[0,1]]); n=np.linalg.norm(ax); P['wrist.'+q]=[(tuple(ax/n) if n>1e-6 else (1.,0.,0.),an)]
@@ -233,9 +254,17 @@ def poz(k,p):
     if 'egil' in p: P['spine03']=[('x',p['egil'])]
     return P
 # ================= cizim
+def el_ayir(k,GR,ii,cam,WW,HH_):
+    "her eli ayri parca yapar: yuzun, govdenin, oteki elin onunde cizgisi kaybolmaz"
+    from bpy_extras.object_utils import world_to_camera_view as wc; from mathutils import Vector
+    if not getattr(k,'elno',None) or not hasattr(k,'son'): return GR
+    D=np.full((2,HH_,WW),1e9,np.float32); yy,xx=np.mgrid[0:HH_,0:WW].astype(np.float32); sc=bpy.context.scene
+    for no,q in enumerate('LR'):
+        M,f,wr,eb=k.elno[q]; a=M[:3,:3]@wr+M[:3,3]; b=a+(M[:3,:3]@f+M[:3,3]-a)*eb; m=a+(b-a)*1.02; uc=a+(b-a)*2.0; P_=k.son[0](np.stack([a,m,uc])); p=[wc(sc,cam,Vector(map(float,u))) for u in P_]; p=np.array([[u.x*WW,(1-u.y)*HH_] for u in p]); R_=wc(sc,cam,Vector(map(float,P_[1]))+Vector((float(np.linalg.norm(P_[1]-P_[0])),0,0))); r=abs(R_.x*WW-p[1][0]); D[no]=np.minimum(np.hypot(xx-p[1][0],yy-p[1][1]),np.hypot(xx-p[2][0],yy-p[2][1])*1.1)/max(r,1)
+    m=(ii==1)&(D.min(0)<1.45); GR=GR.copy(); GR[m]=900+D.argmin(0)[m]; return GR
 def cila(k,yuz,bak,W,H,ku=2,yol=f'/tmp/tip{__import__("os").getpid()}.exr',kal=.80):
     from tip import G as GY
-    cam=bpy.context.scene.camera; cizgi.ham(yol,W*ku,H*ku); f=OpenEXR.File(yol); C={q:c for p in f.parts for q,c in p.channels.items()}
+    cam=bpy.context.scene.camera; cizgi.ham(yol,int(W*ku),int(H*ku)); f=OpenEXR.File(yol); C={q:c for p in f.parts for q,c in p.channels.items()}
     def g(n,m=3):
         ks=[q for q in C if n in q]; a=C[ks[0]].pixels
         if a.ndim==2 and len(ks)>1: a=np.stack([C[q].pixels for q in sorted(ks,key=lambda q:'RGBXYZUVA'.index(q[-1]) if q[-1] in 'RGBXYZUVA' else 9)[:m]],-1)
@@ -260,10 +289,11 @@ def cila(k,yuz,bak,W,H,ku=2,yol=f'/tmp/tip{__import__("os").getpid()}.exr',kal=.
     met=((ii>=44)&(ii<=48)|(ii==32))[...,None]; h2=((n1>.80)&(n1<.90))[...,None]*met*ton; r=r*(1-h2*.5)+h2*.5*np.clip(r*1.5+.1,0,1)
     if k.t.get('golge'): r=np.where(bos[...,None],r,np.where(ton>.5,hx(k.t['golge'])*1.0,hx(k.t['golge'])*.7).astype(np.float32)); 
     e=lambda a:np.maximum(np.abs(np.diff(a,axis=0,prepend=a[:1])),np.abs(np.diff(a,axis=1,prepend=a[:,:1])))
+    GR=el_ayir(k,GR,ii,cam,WW,HH_)
     ide=e(GR)>.4; ide_ic=(e(ei)<.4); yk=np.isin(ei,[1]); z=e(Z)/np.maximum(Z,.5); zk=(z>.009*2/ku); dN=np.maximum(1-(N*np.roll(N,1,0)).sum(2),1-(N*np.roll(N,1,1)).sum(2)); nk=(dN>.13)&~bos; dis=e(bos.astype(np.float32))>0
-    gen=lambda m,q:cv2.dilate(m.astype(np.uint8),np.ones((q,q)))>0; s2=gen(sc,3); derili=gen(ii==2,3)&gen(ii==1,3)&(z<.006) # yuz-boyun
-    w=2.0*ku*kal*(H/460)**.6; ker=lambda t:cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(max(1,int(round(t)))|1,)*2); u8=lambda m:m.astype(np.uint8)*255; kab=gen(ii==3,11*ku|1)&gen(ii==1,11*ku|1)&(GR==1) # kol-el dikisi
-    L1=cv2.dilate(u8(dis),ker(w*1.9)); L2=cv2.dilate(u8((ide|zk)&~s2&~(kab&(z<.03))),ker(w*.95)); L3=cv2.dilate(u8(nk&~s2&~np.isin(ii,(2,))&~kab),ker(w*.5)); L4=cv2.dilate(u8((zk|(dN>.35)|(e(ID)>.4))&s2&~bos),ker(w*.55)); L=np.maximum.reduce([L1/255.,L2/255.,L3/255.*.8,L4/255.*.75,EL]).astype(np.float32); L=cv2.GaussianBlur(L,(0,0),.5*ku)[...,None]; r=r.astype(np.float32)*(1-L)+np.float32([.09,.05,.07])*L
+    gen=lambda m,q:cv2.dilate(m.astype(np.uint8),np.ones((q,q)))>0; s2=gen(sc,3); derili=~gen(GR>=900,3)&gen(ii==2,3)&gen(ii==1,3)&(z<.006) # yuz-boyun
+    w=2.0*ku*kal*(H/460)**.6; ker=lambda t:cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(max(1,int(round(t)))|1,)*2); u8=lambda m:m.astype(np.uint8)*255; kab=gen(ii==3,int(11*ku)|1)&gen(ii==1,int(11*ku)|1)&(GR==1) # kol-el dikisi
+    elb=gen((GR>=900),int(w*2.2)|1); ka_=(ide|zk)&~s2&~(kab&(z<.03)); L1=np.where(elb,cv2.dilate(u8(dis),ker(w*1.15)),cv2.dilate(u8(dis),ker(w*1.9))); L2=np.where(elb,cv2.dilate(u8(ka_&((z>.003)|(ide&~kab))),ker(w*.75)),cv2.dilate(u8(ka_),ker(w*.95))); L3=cv2.dilate(u8(nk&~s2&~np.isin(ii,(2,))&~kab&~elb),ker(w*.5)); L4=cv2.dilate(u8((zk|(dN>.35)|(e(ID)>.4))&s2&~bos),ker(w*.55)); L=np.maximum.reduce([L1/255.,L2/255.,L3/255.*.8,L4/255.*.75,EL]).astype(np.float32); L=cv2.GaussianBlur(L,(0,0),.5*ku)[...,None]; r=r.astype(np.float32)*(1-L)+np.float32([.09,.05,.07])*L
     r=r.astype(np.float32); k.ciz_yuz(r,Z,yuz,bak,cam,WW,HH_,ku); A=np.maximum(al,cv2.GaussianBlur(L1/255.,(0,0),.5*ku).astype(np.float32))[...,None]; o=np.concatenate([np.clip(r,0,1)*A,A],2).astype(np.float32); o=cv2.resize(o,(W,H),interpolation=cv2.INTER_AREA); A=np.maximum(o[...,3:],1e-4); o[...,:3]/=A; return (np.clip(o,0,1)*255).astype(np.uint8)[...,[2,1,0,3]]
 def temizle():
     for o in list(bpy.data.objects):
