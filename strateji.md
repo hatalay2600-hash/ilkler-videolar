@@ -81,6 +81,18 @@ Kurallar (her yeni Shorts):
 7. **Yayın ritmi (kullanıcı 21 Ara 2026, "günde 1 / 17:45" kararının yerine; hafızadan aktarıldı):** günde 2 İlkler Shorts, 13:15 ve 17:45 (TR), Instagram, TikTok ve YouTube'da birlikte; ayrıca Pazar günü 1 uzun video.
 8. Ölçülemeyen ama olası etken: kanal adı "Halit ATALAY" ve kanalda Lego/oyuncak/tarih karışık olduğu için Shorts izleyicisi kanal sayfasında "İlkler"i görmüyor. Bu durum abone olmayı düşürebilir. Veriyle kanıtlanmadı, karar kullanıcıda.
 
+## ABONE NEREDEN GELİYOR (28 Ara 2026, vidIQ, 1 Eyl–28 Ara 2026). BULGU, kural değişmedi; süre kararı kullanıcıda
+- **Kaynak:** Shorts 116 abone (1.000 gerçek izlenmede 1,27), uzun video 49 (1.000'de **2,25**), videoya bağlanmayan (kanal sayfası, arama) 29. Kayıp 87, bunun 80'i videoya bağlanmıyor. Net +107. Abone getiren 99 video var, tek bir video öne çıkmıyor.
+- **En çok abone getirenler:** Gokidy kış serisi çam ağacı (12) ve kardan adam (11), ikisi de Ara 2024'ün ~32 dk'lık uzun videoları. Mevsimlik aramayla geri geldiler, toplamın %14'ü. Gokidy yılbaşı kızağı (20 Ara 2026, 55 dk) 3 abone. Shorts'ta en iyiler İLK YAPIŞTIRICI (2:10, %59), peynir (64 sn, %59) ve kayık (64 sn, %61), her biri 4 abone. Bira, sulama kanalı, Mısır yılbaşı, ip/Neandertal ve İLK BEYİN ÇİPİ 3'er abone getirdi. Ortak nokta: Ekim–Kasım dönemi, 45–140 sn, %50–74 izlenme ve "belli bir kişi bir şey buldu/yaptı" hikâyesi.
+- **Shorts'ta abone saniyeye bağlı (158 Shorts):** ortalama izleme 40+ sn olanlar 1.000'de **4,27** abone getirdi, 25–40 sn olanlar 2,95, 15–25 sn olanlar **1,15**. Video uzunluğuna göre: 62–180 sn **4,57**, 30–45 sn 1,63, 30 sn'den kısa **0,99**. İzlenme %75+ olanlar 1,53 (çoğu 14 sn'lik eski oyuncak Shorts'u), %40–60 olanlar 2,66.
+- **Anlamı:** izlenme yüzdesi tek başına abone getirmiyor, izleyicinin kaldığı saniye getiriyor. Çok kısa ve yüksek yüzdeli video az abone getiriyor. Bu, "22–50 sn, kısa tut" yönüne kısmen ters düşüyor. **Çekince:** 62–180 sn'lik Shorts'ların çoğu Kasım'dan (kanalın en iyi ayı, 78 abone); süre ile dönem birbirinden ayrılamıyor.
+- **Aylık abone (+/−):** Eyl 24/24, Eki 49/27, Kas **78**/23, Ara (28'ine kadar) 43/13. Aralık'ta izlenme Kasım'dan fazla (51.367'ye karşı 36.037), abone yarı yarıya.
+- **Ölçülemeyenler:** abonelik kaynağı (video sayfası mı, kanal sayfası mı) Studio'da Kitle > "Abonelik kaynakları" kartında görülür; ülke bazında abone verisi gelmedi.
+- **Öneriler (karar kullanıcıda):**
+  - Kış/yılbaşı Lego uzun videoları her yıl abone getiriyor; yılbaşına bir tane daha.
+  - İlkler'de ek hedef: ortalama izleme 30+ sn. %100'e kısaltarak değil, 10.–16. sn'deki kopuşu kapatarak gidilsin.
+  - 25–31 Ara'nın ~28 sn'lik grubu 3 Oca'da bu bulguyla karşılaştırılacak. 1.000'de abone yine 1'in altındaysa süre aralığını 40–55 sn'ye çekmek kullanıcıya önerilecek.
+
 ## Haftalık kontrol (27 Ara 2026, vidIQ, veri 24 Ara'ya kadar). Kural değişmedi, %100 hedefi ve ayrıntı standardı aynen geçerli
 - **Hafta (18–24 Ara) / önceki (11–17 Ara):**
   - Shorts gerçek izlenme (engagedViews): 7.388 / 6.198.
