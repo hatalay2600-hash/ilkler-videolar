@@ -1,6 +1,6 @@
 # ÖNCE OKU: oyunculuk ve el standardı (28 Ara 2026, kullanıcı onayladı)
 `../strateji.md` → "OYUNCULUK VE EL STANDARDI". Onaylı örnek: `ornek/pantomim/ONAYLI-ORNEK.mp4`.
-- **Konuşan, duran, tepki veren kişi:** `cekim.py` (24 kare, doğal parmak ve bilek, el durunca parmak da durur). Çekime `"plan":"yarim"` ver. İstersen `"jest":[[0,"sarkik","sarkik"],[0.6,"anlat","sarkik"],[1.8,"say","bel"]]` (saniye, sağ el, sol el); vermezsen kelimelere göre kendisi seçer, ama anlama uyan jesti elle seçmek daha iyi.
+- **Konuşan, duran, tepki veren kişi:** `cekim.py` (24 kare, doğal parmak ve bilek, el durunca parmak da durur). Varsayılan `"plan":"boydan"` (ayak yere basar, altına gölge). `"yarim"` yalnız gövde ekranın alt kenarında ya da bir eşyanın arkasında bitiyorsa. İstersen `"jest":[[0,"sarkik","sarkik"],[0.6,"anlat","sarkik"],[1.8,"say","bel"]]` (saniye, sağ el, sol el); vermezsen kelimelere göre kendisi seçer, ama anlama uyan jesti elle seçmek daha iyi.
 - **Jest adları:** sarkik, bel, belyum, anlat, ikna, dur, isaret, say, gogus, omuzsilk, selam, saskin, kanat, zarif, one, kask (`kolakis.py`).
 - **Olay oynayan kişi (düşer, koşar, alet tutar):** `ornek/pantomim/poz.py` gibi kendi klibi yazılır, `canli.ciz` ile çizilir; film `film.py`, ses `ses.py` örneği.
 - **Kare ölçüsü değişti:** yakin 1400x1080, yarim 1500x1240, boydan 1100x1440. `KareKarakter` içinde `en` buna göre verilir, `fps` bilgi.json'dan (24) alınır.

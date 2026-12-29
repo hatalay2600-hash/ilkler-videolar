@@ -3,6 +3,7 @@
   python3 sablon_kontrol.py yeni.json video.mp4       -> UYGUN / DÜZELT
   python3 sablon_kontrol.py yeni.json video.mp4 --kaydet -> yayına giden videoyu kayit.json'a ekler
 yeni.json: {"kanal","tarih","baslik","sure","kalip","bitis","metin","hassas_aciklama"(isteğe bağlı),"halit":"yok"+"halit_neden"(yalnız istisnada) ya da "basrol" (sahnede kendisi oynuyor, halka aranmaz),
+  "sahneler":[{"cumle","olay","arka","kisi"}],
   "usta":{"mekan","esya","kisi","cekim","kadraj","bilgi"}: bitmiş videoyu izledikten sonra her biri için gördüğünü yaz}
 kanal: ilkler|leo|facebook|kitap|drama   kalip: A..H   bitis: soru|cevap|dongu|espri|bilgi|sahne"""
 import json,os,re,subprocess,sys
@@ -44,6 +45,10 @@ def duzluk(v):
         a=np.frombuffer(b,np.uint8).reshape(H,W).astype(int); a=a[:H//20*20,:W//20*20].reshape(H//20,20,W//20,20).transpose(0,2,1,3).reshape(H//20,W//20,400); R.append(100*np.mean((a.max(2)-a.min(2))<=3))
     return R
 USTA={'mekan':'mekân gerçek yer gibi mi: doku, ışık yönü, gölge, uzak plan','esya':'nesneler gerçek biçim ve malzemesinde mi, düz çizim kalan var mı','kisi':'yüz, el, parmak, kıyafet dönemine uygun ve bozuk kare yok mu','cekim':'en az 3 farklı çekim ölçeği (geniş, yakın, detay) var mı','kadraj':'halka ve altyazı ana nesneyi kapatıyor mu','bilgi':'tarih, sayı ve isim kaynaktan bakıldı mı'}
+def ses_olc(v):
+    """ses seviyesi (LUFS) ve tam sessiz kalan anlar"""
+    o=subprocess.run(['ffmpeg','-hide_banner','-i',v,'-af','silencedetect=n=-55dB:d=0.3,loudnorm=print_format=summary','-f','null','-'],capture_output=True,text=True).stderr
+    m=re.search(r'Input Integrated:\s+(-?[\d.]+|-inf)',o); return float(m.group(1)) if m else -99.,[round(float(q),1) for q in re.findall(r'silence_start: (-?[\d.]+)',o)]
 def kontrol(y,kayit,video=None):
     H=[];U=[]; onc=[k for k in kayit if k['kanal']==y['kanal'] and k['baslik']!=y['baslik']][-8:]; uzun=y['sure']>120; fark=20 if uzun else 5
     if video:
@@ -58,6 +63,19 @@ def kontrol(y,kayit,video=None):
             z=duzluk(video); o=sum(z)/len(z)
             if o>25: H.append(f'ARKA PLAN DÜZ: karenin %{o:.0f}\'i dümdüz renk (sınır 25). strateji.md "USTA İŞİ", animasyon-3d/mekan.py')
             elif o>16: U.append(f'arka planın %{o:.0f}\'i düz renk, doku ve ışık ekle')
+        if video:
+            l,b=ses_olc(video)
+            if not -16.5<=l<=-11.5: H.append(f'ses seviyesi {l:.1f} LUFS, -14 olmalı: ffmpeg -af loudnorm=I=-14:TP=-1.5')
+            if len(b)>1: H.append(f'ses tamamen kesiliyor (saniye {b[:8]}): arkaya gerçek ortam sesi koy')
+        L=y.get('sahneler') or []
+        if len(L)<4: H.append('sahne listesi yok: "sahneler":[{"cumle","olay","arka","kisi":"boydan|kenarda|yok"}] her cümle için yaz (KURALLAR.md 1)')
+        else:
+            for i,q in enumerate(L):
+                if len(str(q.get('olay','')))<15 or re.search(r'(durur|duruyor|bakar|bakıyor|el sall\w*|selam ver\w*)\.?$',kucuk(str(q.get('olay','')).strip())): H.append(f'sahne {i+1}: olay yok, kişi bir iş yapmalı')
+                if q.get('kisi') not in('boydan','kenarda','yok'): H.append(f'sahne {i+1}: kişi "boydan" (yere basar), "kenarda" (gövde ekran kenarında biter) ya da "yok" olmalı')
+            for r in {q.get('arka') for q in L}:
+                n=sum(q.get('arka')==r and (i==0 or L[i-1].get('arka')!=r) for i,q in enumerate(L))
+                if n>2: H.append(f'aynı arka plan {n} kez geliyor: {r}')
         for q,ac in USTA.items():
             if len(str(y.get('usta',{}).get(q,'')))<12: H.append(f'usta kontrolü boş: "{q}" ({ac}). Kareleri izle, ne gördüğünü bir cümleyle yaz')
     for k in onc[-3:]:

@@ -1,0 +1,35 @@
+# KURALLAR — TEK SAYFA. Her sohbet, her kanal, her videodan önce bunu oku.
+Bu sayfa ile `strateji.md` çelişirse **BU SAYFA geçerli**. `strateji.md` yalnız veri, araç ayrıntısı ve kanal bilgisi içindir. Yeni karar buraya yazılır, eskisi silinir; ek bölüm açılmaz. Sayfa 60 satırı geçmez.
+
+## 1. Önce sahne listesi (çizimden önce, zorunlu)
+Her cümle için yaz: **ne görünüyor, kim ne yapıyor**. "Kişi durur, el sallar" olay değildir. Cümlede kesiyor, taşıyor, geçiyor, yazıyor varsa ekranda o iş yapılır. Cümlede geçen ana nesne (çorap, mektup, tekne) mutlaka görünür.
+- İlk 2 saniyede insan ya da hareket var. Boş manzarayla açılmaz.
+- Aynı arka plan videoda en çok 2 kez, her seferinde başka açıdan.
+- Cümle sis diyorsa sis olur, yağmur olmaz. Kırk kişi diyorsa kalabalık görünür.
+
+## 2. Kişi sahnede durur
+- **Boydan** çizilir, ayağı yere basar, altında gölge olur, ışığı mekânla aynı yönden gelir. Yarım gövde havada durmaz.
+- Belden yukarı plan yalnız gövde ekranın alt kenarında bitiyorsa ya da önünde masa, duvar, tezgâh varsa olur.
+- Her videoda başka tip, dönemin kıyafeti, açık–buğday ten. Kadın kadın gibi. El iş yapar, durunca parmak durur.
+
+## 3. Mekân ve nesne
+- Gerçekçi: `animasyon-3d/mekan.py`. Bulanık kaya gibi yeri belli olmayan yakın plan yok. Nesne gerçeğine bakılarak modellenir (piramit düz beyaz yüzlü ve sivri).
+- Harita ekranın tamamını kaplar, boş şerit yok, yer adları telefonda okunur.
+
+## 4. Halit ve ses
+- Sarı halkada baştan sona, sol altta. Sözsüzde sessiz tepki verir. Başrol Halit denemesi rafta. Ölüm, felaket ve Leo hariç.
+- Sakin 2. ses, duygu komutu yok. Arkada her an gerçek ortam sesi vardır, konuşmayı bastırmaz. Ses seviyesi -14 LUFS (±2).
+
+## 5. Ekran
+- Altyazı 1–2 kelime, kalın konturlu, **arkasında şerit yok**. Hiçbir yazı ekrandan taşmaz.
+- Filigran ve hatırlatma yüze, ele, ana nesneye binmez.
+- Titreme, flaş, çimen şeridi yok.
+
+## 6. Metin
+- Soruyla açılmaz. 7–10. saniyede bir merak sorusu, cevabı sonda, ipucu verilmez. Halit'in ağzından, sade.
+- Kapak, başlık, süre ve bitiş önceki videolara benzemez.
+
+## 7. Teslim
+1. Saniyede bir kare çıkar, telefonda bakar gibi izle, 1–5'i tek tek karşılaştır. Kusur varsa gönderme, düzelt.
+2. `kontrol/sablon_kontrol.py` ve `kontrol/kapak_kontrol.py` "UYGUN" demeli.
+3. Halit'in istediğinin tersini yapma; emin değilsen çizimden önce tek kare göster.

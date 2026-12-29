@@ -1,14 +1,7 @@
 # İlkler — büyüme kuralları (veriye dayalı)
 
-## ÖNCE BU 7 MADDE — HER SOHBET, HER KANAL, HER VİDEO (İlkler, Facebook TR+EN, global, drama, kitap, fıkra, Leo)
-"devam" denince önce `git pull`, sonra bu liste. Eski bir projeyi kopyalıyorsan içindeki eski anlatıcı, eski karakter ve duygu komutlarını çıkar.
-1. **Halit halkada, baştan sona:** `halit3d.py` + `HalitHalka.tsx`. Eski `HalitKucuk` yasak. (HALİT HEP GÖRÜNÜR)
-2. **Ses sakin:** `[excited] [gasps] [laughs]` gibi komut yok, duraklar `ses/durak.py` ile. (SES: SAKİN HALİT)
-3. **İnsanlar yeni karakterlerden, mekân ve eşya gerçekçi:** kişiler `animasyon-3d` + `cekim.py`, 24 kare, her videoda başka tip. Arka plan ve nesneler `mekan.py` ile gerçek ışık, doku ve gölgeyle; düz renkli çizim eşya yok. (USTA İŞİ)
-4. **Eller doğal ve sakin:** el bir hareket yapar, durur. Dururken parmak oynamaz. (OYUNCULUK VE EL STANDARDI)
-5. **Şablon ve kapak tekrarı yok:** iki kontrol de "UYGUN" demeden teslim yok.
-6. **Yazı Halit'in ağzından:** `yapay-zeka-yazi-isaretleri` becerisi.
-7. **Bitmiş videoyu izle, sonra teslim et:** "Kurallar: halka ✓ ses ✓ karakter ✓ mekân ✓ kontrol UYGUN" satırını yazamıyorsan video bitmemiştir. Hatayı kullanıcı bulmaz, sen bulursun.
+## DUR: ÖNCE `KURALLAR.md` OKU
+Geçerli kurallar tek sayfada, `KURALLAR.md`. Aşağıdakiler onunla çelişirse geçersizdir. Eski projeyi kopyalıyorsan eski anlatıcıyı, eski karakteri ve duygu komutlarını çıkar.
 
 ## RAFTA: SÖZSÜZ VİDEODA BAŞROL HALİT (29 Ara 2026, denendi; kullanıcı: "bu şimdilik kalsın, bir önceki tarzda devam edelim")
 **KULLANILMAZ.** Sözsüz videolar önceki tarzda sürer: yeni karakterler (OYUNCULUK VE EL STANDARDI), Halit köşedeki halkada sessiz tepki verir, konu ve düzen "SÖZSÜZ GLOBAL VİDEO" bölümündeki gibi. Kullanıcı kendisi istemeden önerme ve yapma. Araç duruyor: `animasyon-3d/halit_rol.py`, `rol_kutuk.py`, `ornek_rol_film.py`.
@@ -73,7 +66,7 @@ Yayınlanmış ve 28–31 Ara için zamanlanmış videolara dokunulmaz.
 - **Oyunculuk (Chaplin'den yalnız oyunculuk, görünüm değil):** her an tek şey oynar, öteki uzuvlar sakin kalır. Hareketten önce küçük hazırlık, sonra duruş. Şaşırınca önce olaya, sonra seyirciye bakar. Kişi durumunu saklamaya çalışır, espri oradan çıkar. Sonuç bedeni etkiler: düşer, oturur, ıslanır.
 - **Yüz:** şaşkınlık, gurur ve korku büyük oynanır, o anda kamera yüze yaklaşır.
 - **Kıyafet:** kol gövdenin önünde seçilsin diye açık/orta renk. Ağzı kapatan bıyık yok (gerçek kişinin bıyığı varsa kalır, ağız görünür çizilir).
-- **Yatay (16:9):** aynı araç, aynı kalite. Kişi küçük kalmaz: konuşan `plan":"yarim"` (belden yukarı, eller görünür) ve kare yüksekliğinin en az %70'i; boydan plan yalnız hareket gerekiyorsa. Dikeyde de konuşan için varsayılan `yarim`.
+- **Yatay (16:9):** aynı araç, aynı kalite. Kişi boydan, yere basar; belden yukarı plan yalnız gövde ekranın alt kenarında bitiyorsa (KURALLAR.md 2).
 - **Kare hızı:** 24 (`cekim.py` varsayılanı). 12'ye düşürülmez, parmak ve bilek kopuk görünür.
 - **Süre:** 1080 boyda kare ~3 sn, iki işlem yan yana (`TERS=1` ikinciyi sondan başlatır), arka planda. İkiden fazla işlem açılmaz.
 - **Kapsam:** İlkler (yatay ve dikey), sözsüz global videolar, Facebook, 7 Gün Sonra/drama, kitap ve fıkra videoları. Leo'nun kadrosu ile Dracula, Gazali, Barış Manço kendi yüzleriyle sürer (27 Ara kararı); onlarda da el, bilek ve oyunculuk kuralı geçerli. Halit'in kendisi için HALİT HEP GÖRÜNÜR bölümü geçerlidir.
@@ -337,7 +330,7 @@ Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
 
 ## Facebook görsel tarzı (18 Ara 2026, kullanıcı kararı)
 - Facebook profilinde boyalı/gerçekçi çizim tarzındaki Reels'ler çok daha fazla izlendi (İlk Köy 60K, İlk Tapınak 58K, Güvercin 54K, İlk Sürü 30K); YouTube'da bu fark yok.
-- **29 Ara: "ÖNCE BU 7 MADDE" Facebook için de aynen geçerli (Türkçe ve İngilizce).**
+- **29 Ara: `KURALLAR.md` Facebook için de aynen geçerli (Türkçe ve İngilizce).**
 - Facebook videoları (Türkçe + İngilizce, günde 2, savaş tarihi + "Who Did It First?") bu boyalı, gerçekçi tarzda yapılacak: tablo gibi sahneler + yavaş kamera hareketi, üstüne Halit'in sakin sesi, sarı halkadaki Halit (`HalitHalka`), altyazı, gerçek harita/oklar kodla.
 - YouTube/Instagram/TikTok İlkler kod animasyonuyla devam eder.
 - Kapak: sabit kalıp yok (27 Ara, KAPAK VE BAŞLIK TEKRARI YASAK).
