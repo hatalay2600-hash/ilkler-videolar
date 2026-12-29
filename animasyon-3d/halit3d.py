@@ -36,6 +36,12 @@ def kafa(sn,I,K,to):
     g=max(0,1-abs((sn+to)%3.1-2.7)/.085); g=max([g]+[1.15*max(0,1-abs(sn-u[0]-.02)/.12) for u in I[1:] if u[1]!=I[max(0,I.index(u)-1)][1]])   # yuz, goz kapaliyken degisir
     if g>.25: kapak(o,min(1,g*1.25),ad)
     return o
+_yy,_xx=np.mgrid[:H,:W]; HALKA=(_yy<1179)|(np.hypot(_xx-741,_yy-816.5)<472.5)   # HalitHalka.tsx kesimi, kare olcusunde
+def temizle(o):
+    "halka kesince govdeden kopan parca (parmak ucu) havada kalmasin"
+    n,lb,st,_c=cv2.connectedComponentsWithStats(((o[...,3]>30)&HALKA).astype(np.uint8),connectivity=8)
+    if n>2: b=1+int(st[1:,4].argmax()); kop=cv2.dilate(((lb>0)&(lb!=b)).astype(np.uint8),np.ones((7,7)))>0; o=o.copy(); o[kop&(lb!=b),3]=0
+    return o
 def uret(c,cik,fps):
     t=KR.e(sac='#1d1a1c',ten='#f0bd97',kiyafet=[('tisort',c.get('tisort','#4a4550')),('pantolon','#34506e') if 0 else KR.pn('#34506e','#2b2b2b')],yas=.36,kas=.66,kilo=1.04,don=0); t['kadraj']=1.5; k,_=portre(t,W//5,H//5,False,1); k.ciz_yuz=lambda *a,**z:None
     sc=bpy.context.scene; cam=sc.camera; from bpy_extras.object_utils import world_to_camera_view as wc; from mathutils import Vector
@@ -52,7 +58,7 @@ def uret(c,cik,fps):
             if st[z,4]<150: mk=cv2.dilate((lb==z).astype(np.uint8),np.ones((9,9))); b_[...,:3]=cv2.inpaint(b_[...,:3].clip(0,255).astype(np.uint8),mk,5,cv2.INPAINT_TELEA)
         q=kafa(sn,I,K,to%7*.4); q[...,:3]*=q[...,3:]/255; ca,sa=math.cos(an)*s,math.sin(an)*s; cx,cy=350,672; M2=np.float32([[ca,-sa,ce[0]-ca*cx+sa*cy],[sa,ca,ce[1]+c.get('cene',-6)-sa*cx-ca*cy]]); q=np.clip(cv2.warpAffine(q,M2,(W,H),flags=cv2.INTER_AREA if s<1 else cv2.INTER_CUBIC),0,255)
         go=cv2.GaussianBlur(np.roll(q[...,3],26,0),(0,0),2)/255; go[:max(0,by-60)]=0; go=go[...,None]; a[...,:3]*=1-go*np.float32([.34,.32,.17])
-        al=q[...,3:]/255; A_=a[...,3:]/255; oa=al+A_*(1-al); rgb=(q[...,:3]+a[...,:3]*A_*(1-al))/np.maximum(oa,1e-4); o=np.concatenate([rgb,oa*255],2).clip(0,255).astype(np.uint8); Image.fromarray(o[...,[2,1,0,3]]).save(y,quality=92,method=3)
+        al=q[...,3:]/255; A_=a[...,3:]/255; oa=al+A_*(1-al); rgb=(q[...,:3]+a[...,:3]*A_*(1-al))/np.maximum(oa,1e-4); o=np.concatenate([rgb,oa*255],2).clip(0,255).astype(np.uint8); o=temizle(o); Image.fromarray(o[...,[2,1,0,3]]).save(y,quality=92,method=3)
     return dict(id=c['id'],kare=n,fps=fps,w=W,h=H)
 if __name__=='__main__':
     P=json.load(open(A[0])); B=[uret(c,A[1],P.get('fps',24)) for c in P['cekim']]; json.dump(B,open(f'{A[1]}/bilgi.json','w')); print('tamam')
