@@ -7,6 +7,9 @@ Her cümle için yaz: **ne görünüyor, kim ne yapıyor**. "Kişi durur, el sal
 - Aynı arka plan videoda en çok 2 kez, her seferinde başka açıdan.
 - Cümle sis diyorsa sis olur, yağmur olmaz. Kırk kişi diyorsa kalabalık görünür.
 
+- **İnsan sahnenin İÇİNDE çizilir** (`animasyon-3d/kalabalik.py`: gölgesi yere düşer, yürür, çeker, taşır, kontrol eder). Mekânın önüne yapıştırılmış, el sallayan kişi yasak.
+- Geniş işlerde dron açısı ve kalabalık: duvar deniyorsa üstünde nöbetçi, taş taşındı deniyorsa taşıyan ekip görünür.
+
 ## 2. Kişi sahnede durur
 - **Boydan** çizilir, ayağı yere basar, altında gölge olur, ışığı mekânla aynı yönden gelir. Yarım gövde havada durmaz.
 - Belden yukarı plan yalnız gövde ekranın alt kenarında bitiyorsa ya da önünde masa, duvar, tezgâh varsa olur.

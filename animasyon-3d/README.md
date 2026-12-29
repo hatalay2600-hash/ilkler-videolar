@@ -46,3 +46,10 @@ Aynı 3D karakter, elle çizilmiş gibi: düz boya + iki ton gölge + mürekkep 
 `python3 ornek_magara.py cikti.png 1.1 44 genis` (ölçek, ışın, çekim adı) → `cikti.png` + `cikti.npy` (uzaklık). Yeni sahne için bu dosyayı örnek al, `mekan.py` araçlarını kullan: `gok`, `malzeme`, `izgara`, `taslar`, `saplar`, `boru`, `isik`, `kamera`.
 Videoda: `from hareketli import Plaka; P=Plaka('cikti.png',mm); o=P.toz(P.kare(dx,dy,dz),t)` (kameradaki mm ile aynı). Kaymayı küçük tut: yana ±0.04, ileri 0.35 m'ye kadar.
 Ateş/duman: `pip install numba --break-system-packages`, `python3 akiskan.py /tmp/aks 215`, sahneye oturtma `ornek_film.py` (ates). Yalnız uzaklık haritası: `YALNIZ_DERINLIK=1` ile aynı komut. Öndeki taş/odun maskesi: `ornek_ates.py ates_on.png 1.0 4 maske`.
+
+## Sahnenin içinde kalabalık (29 Ara 2026) — `kalabalik.py`
+- `K=Kadro(); K.ekle({'ad':dict(no=1,giysi='misir|roma|koylu',poz_='cek',f=.2,esya=['migfer','mizrak'])}); K.koy('ad',(x,y,z),yon)`. `no` başka tip demek, `f` hareketin anı (0–1). Kalıplar `/home/claude/kalip/` içinde saklanır, aynı kişi yüz kere konabilir.
+- Pozlar: cek (ip çeker), it, yuru, devriye, mizrak, bak (siperden bakar), isaret, buyur, dok (su döker), sepet, karistir. Yeni iş gerekiyorsa `poz()` içine ekle (el hedefi + dirsek yönü), önce yakından bak.
+- **Hareketli çekim iki katman:** `ornek_kalabalik.py tas kal/tas.png 1.0 24 arka` (insansız, bir kere) + `ornek_kalabalik.py tas kal/tas 0.6 10 on 0,45,1` (yalnız insanlar ve gölgeleri, 15 kare/sn). Birleştirme: `kalabalik_birlestir.py`.
+- Bellek: aynı anda tek çizim. Yakın planda konuşan kişi yine `cekim.py`, ama iş yapan herkes buradan.
+- Beklenen görünüm: `ornek/kalabalik.jpg`. Süre: insan katmanı kare başına ~17–50 sn, arka plan ~4 dk. 45 sn'lik video birkaç saat sürer: çekimleri 3–4 sn tut, duran/nöbet tutan kişilerde 1,5 sn'lik döngüyü tekrar kullan, işi arka planda parça parça yürüt.
