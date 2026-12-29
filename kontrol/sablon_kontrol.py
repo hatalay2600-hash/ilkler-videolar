@@ -2,7 +2,8 @@
 """Seri üretim (şablon) kontrolü. Teslimden ÖNCE her videoda çalıştır.
   python3 sablon_kontrol.py yeni.json video.mp4       -> UYGUN / DÜZELT
   python3 sablon_kontrol.py yeni.json video.mp4 --kaydet -> yayına giden videoyu kayit.json'a ekler
-yeni.json: {"kanal","tarih","baslik","sure","kalip","bitis","metin","hassas_aciklama"(isteğe bağlı),"halit":"yok"+"halit_neden"(yalnız istisnada)}
+yeni.json: {"kanal","tarih","baslik","sure","kalip","bitis","metin","hassas_aciklama"(isteğe bağlı),"halit":"yok"+"halit_neden"(yalnız istisnada),
+  "usta":{"mekan","esya","kisi","cekim","kadraj","bilgi"}: bitmiş videoyu izledikten sonra her biri için gördüğünü yaz}
 kanal: ilkler|leo|facebook|kitap|drama   kalip: A..H   bitis: soru|cevap|dongu|espri|bilgi|sahne"""
 import json,os,re,subprocess,sys
 D=os.path.dirname(os.path.abspath(__file__)); KY=os.path.join(D,'kayit.json')
@@ -32,6 +33,17 @@ def halka(v):
             i=(int(Y+rc*math.sin(math.radians(a)))*W+int(X+rc*math.cos(math.radians(a))))*3; r,g,m=b[i:i+3]; n+=r>195 and 145<g<235 and m<135 and r-m>90
         if n<72*.4: yok.append(round(p*top,1))
     return yok
+def duzluk(v):
+    "görüntünün yüzde kaçı dümdüz renk (doku, ışık, gölge yok); eski çizimler 28-42, gerçekçi sahneler 1-5"
+    import numpy as np
+    top=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',v])); R=[]
+    o=subprocess.check_output(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=width,height','-of','csv=p=0',v],text=True).strip().split(','); d=int(o[1])>int(o[0]); W,H=(540,960) if d else (960,540)
+    for p in np.linspace(.04,.96,12):
+        b=subprocess.run(['ffmpeg','-v','error','-ss',f'{p*top:.2f}','-i',v,'-frames:v','1','-vf',f'gblur=sigma=5,scale={W}:{H}','-f','rawvideo','-pix_fmt','gray','-'],capture_output=True).stdout
+        if len(b)<W*H: continue
+        a=np.frombuffer(b,np.uint8).reshape(H,W).astype(int); a=a[:H//20*20,:W//20*20].reshape(H//20,20,W//20,20).transpose(0,2,1,3).reshape(H//20,W//20,400); R.append(100*np.mean((a.max(2)-a.min(2))<=3))
+    return R
+USTA={'mekan':'mekân gerçek yer gibi mi: doku, ışık yönü, gölge, uzak plan','esya':'nesneler gerçek biçim ve malzemesinde mi, düz çizim kalan var mı','kisi':'yüz, el, parmak, kıyafet dönemine uygun ve bozuk kare yok mu','cekim':'en az 3 farklı çekim ölçeği (geniş, yakın, detay) var mı','kadraj':'halka ve altyazı ana nesneyi kapatıyor mu','bilgi':'tarih, sayı ve isim kaynaktan bakıldı mı'}
 def kontrol(y,kayit,video=None):
     H=[];U=[]; onc=[k for k in kayit if k['kanal']==y['kanal'] and k['baslik']!=y['baslik']][-8:]; uzun=y['sure']>120; fark=20 if uzun else 5
     if video:
@@ -41,6 +53,13 @@ def kontrol(y,kayit,video=None):
     elif y['kanal']!='leo' and y.get('halit','')!='yok':
         if video: z=halka(video); z and H.append(f'HALİT HALKASI YOK (saniye {z}): strateji.md "HALİT HEP GÖRÜNÜR", animasyon-3d/HalitHalka.tsx + halit3d.py. Eski HalitKucuk kabul edilmez')
         else: H.append('video dosyası verilmedi, Halit halkası bakılamadı: komuta bitmiş .mp4 yolunu ekle')
+    if y['kanal']!='leo':
+        if video:
+            z=duzluk(video); o=sum(z)/len(z)
+            if o>25: H.append(f'ARKA PLAN DÜZ: karenin %{o:.0f}\'i dümdüz renk (sınır 25). strateji.md "USTA İŞİ", animasyon-3d/mekan.py')
+            elif o>16: U.append(f'arka planın %{o:.0f}\'i düz renk, doku ve ışık ekle')
+        for q,ac in USTA.items():
+            if len(str(y.get('usta',{}).get(q,'')))<12: H.append(f'usta kontrolü boş: "{q}" ({ac}). Kareleri izle, ne gördüğünü bir cümleyle yaz')
     for k in onc[-3:]:
         if abs(k['sure']-y['sure'])<fark: H.append(f"süre çok yakın: {y['sure']:.0f} sn, \"{k['baslik'][:34]}\" {k['sure']:.0f} sn (en az {fark} sn fark)")
     t=bas_tipi(y['baslik'])

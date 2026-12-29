@@ -41,3 +41,8 @@ Aynı 3D karakter, elle çizilmiş gibi: düz boya + iki ton gölge + mürekkep 
 - **Oynatma:** `tip_hareket.py` → `oynat(tarif,'selam|konus|sasir|gul|yuru',kare)`; bir karakterin 2 sn'lik hareketi ~1,5 dk. `dusun` bu sistemde denenmedi. Aynı anda iki iş çalışırken geçici EXR adı işleme göre ayrı.
 - Kurulum: `../gercekci-3d` içindeki `insan.py` (/home/claude/canli) + MakeHuman verisi.
 - Bilinen kahramanların aynısı yapılmadı, tipler özgün. **27 Ara: kullanıcı onayladı, bütün videolarda kullanılır.** Kurulum `kur.sh`, çekim ve sese uyan ağız `cekim.py`, Remotion `KareKarakter.tsx`.
+
+## Gerçekçi mekân ve nesne (29 Ara 2026)
+`python3 ornek_magara.py cikti.png 1.1 44 genis` (ölçek, ışın, çekim adı) → `cikti.png` + `cikti.npy` (uzaklık). Yeni sahne için bu dosyayı örnek al, `mekan.py` araçlarını kullan: `gok`, `malzeme`, `izgara`, `taslar`, `saplar`, `boru`, `isik`, `kamera`.
+Videoda: `from hareketli import Plaka; P=Plaka('cikti.png',mm); o=P.toz(P.kare(dx,dy,dz),t)` (kameradaki mm ile aynı). Kaymayı küçük tut: yana ±0.04, ileri 0.35 m'ye kadar.
+Ateş/duman: `pip install numba --break-system-packages`, `python3 akiskan.py /tmp/aks 215`, sahneye oturtma `ornek_film.py` (ates). Yalnız uzaklık haritası: `YALNIZ_DERINLIK=1` ile aynı komut. Öndeki taş/odun maskesi: `ornek_ates.py ates_on.png 1.0 4 maske`.

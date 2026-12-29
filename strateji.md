@@ -4,11 +4,23 @@
 "devam" denince önce `git pull`, sonra bu liste. Eski bir projeyi kopyalıyorsan içindeki eski anlatıcı, eski karakter ve duygu komutlarını çıkar.
 1. **Halit halkada, baştan sona:** `halit3d.py` + `HalitHalka.tsx`. Eski `HalitKucuk` yasak. (HALİT HEP GÖRÜNÜR)
 2. **Ses sakin:** `[excited] [gasps] [laughs]` gibi komut yok, duraklar `ses/durak.py` ile. (SES: SAKİN HALİT)
-3. **İnsanlar yeni karakterlerden:** `animasyon-3d`, `cekim.py`, 24 kare; her videoda başka tip.
+3. **İnsanlar yeni karakterlerden, mekân ve eşya gerçekçi:** kişiler `animasyon-3d` + `cekim.py`, 24 kare, her videoda başka tip. Arka plan ve nesneler `mekan.py` ile gerçek ışık, doku ve gölgeyle; düz renkli çizim eşya yok. (USTA İŞİ)
 4. **Eller doğal ve sakin:** el bir hareket yapar, durur. Dururken parmak oynamaz. (OYUNCULUK VE EL STANDARDI)
 5. **Şablon ve kapak tekrarı yok:** iki kontrol de "UYGUN" demeden teslim yok.
 6. **Yazı Halit'in ağzından:** `yapay-zeka-yazi-isaretleri` becerisi.
-7. **Teslim mesajına tek satır yaz:** "Kurallar: halka ✓ ses ✓ karakter ✓ kontrol UYGUN". Yazamıyorsan video bitmemiştir.
+7. **Bitmiş videoyu izle, sonra teslim et:** "Kurallar: halka ✓ ses ✓ karakter ✓ mekân ✓ kontrol UYGUN" satırını yazamıyorsan video bitmemiştir. Hatayı kullanıcı bulmaz, sen bulursun.
+
+## USTA İŞİ: MEKÂN, EŞYA, ÇEKİM (29 Ara 2026, kullanıcı: "arka plan, çekimler, çizimler gerçekçi olacak… artık bir profesyonel gibi hareket etmen lazım, her şey en iyisi en kalitelisi olmalı, sürekli düzelttiriyorum") — BÜTÜN KANALLAR (Leo'nun sade tarzı hariç)
+- **Mekân ve ana nesne `animasyon-3d/mekan.py` ile** (Blender Cycles, kredi harcamaz): gerçek gök, güneş, doku, gölge, uzakta pus. Örnek sahne: `ornek_magara.py` (mağara + deri ayakkabı), beklenen görünüm `ornek/gercekci-mekan.jpg`. Sahne bir kere çizilir, `hareketli.py` ona gerçek kamera hareketi ve uçuşan toz verir.
+- **Kullanıcının istediği teknikler ve karşılığı:** displacement (`fbm` ile yüzey gerçekten girinti çıkıntılı), high poly (alt bölme, yüz binlerce yüz), normal map (`malzeme` içindeki kabartma), PBR (pürüz, yansıma), shadow map ve ambient occlusion (Cycles ışını kendisi yapar), volumetric smoke (`akiskan.py`: gerçek 3B akışkan hesabı, alev + duman), color grading (`ornek_film.py` → `renk`).
+- **Süre:** açı başına ~4–10 dk (1080x1920, 22–30 ışın), arka planda; `akiskan.py` 9 sn ateş/duman ~3 dk. Önce `.25` ölçekte dene, GÖZLE bak, düzelt, sonra tam çiz. Çizim sürerken başka çizim açma.
+- **Kamera kayması küçük:** `hareketli.py` ileri 0.4 m'ye kadar rahat; yana yakın planda ±0.012, genişte ±0.05 m. Fazlası kenarda ayna izi yapar.
+- **Örnekler (29 Ara gönderildi, kullanıcı inceliyor):** gece ateşi, taş tapınak, mağarada deri ayakkabı.
+- **Ana nesne gerçek biçiminde:** önce gerçek nesnenin neye benzediğine bak (müze fotoğrafı, ölçü), sonra modelle. Üstüne yapıştırılmış siyah konturlu düz resim yok.
+- **Çekim:** her videoda en az 3 ölçek: geniş (yer), yakın (olay), detay (doku). Aynı kadraj 5 sn'den uzun kalmaz; kesme cümlenin anlamıyla gelir.
+- **Kişi sahnede durur:** ışığı sahneyle aynı yönden, ayağının altında gölge, renk tonu mekânla uyumlu.
+- **Kadraj:** ana nesne halkanın (sol alt) ve altyazının üstünde kalır (dikeyde y 350–1000).
+- **Kendi kendine eleştiri:** bitince saniyede 1 kare çıkar, izle; "kullanıcı bunda neyi beğenmez?" diye en az 3 kusur ara, düzelt, sonra gönder. `sablon_kontrol.py` bunu `usta` alanında yazılı ister ve düz arka planı kendisi ölçer (%25'ten fazlası geçmez).
 
 
 Yeni Shorts hazırlamadan önce bunu oku. Kaynak: YouTube Analytics, Eylül–Aralık 2026 (vidIQ, 11 ve 13 Ara 2026).
