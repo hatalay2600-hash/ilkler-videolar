@@ -55,7 +55,7 @@ class Tip(Anime):
         s.yer=R[bas][:,1].min()-.12
     # ================= sac
     def _sac_kur(s,L,uzun=False):
-        PP=[];QQ=[];of=0;kis=[]; sp=any((a if isinstance(a,str) else a[0]) in('kep','sapka','bere','silindir','asci','migfer','pilot','bobi') for a in s.t.get('aksesuar',()))
+        PP=[];QQ=[];of=0;kis=[]; sp=any((a if isinstance(a,str) else a[0]) in('kep','sapka','bere','silindir','asci','migfer','pilot','bobi','kask') for a in s.t.get('aksesuar',()))
         for q,d,l,k,kw in L:
             if sp and q[1]>.68: continue
             kw=dict(kw); uz=kw.pop('uz',0); P,Q=s.tutam(q,d,l,k,**kw); PP.append(P); QQ+=[[i+of for i in f] for f in Q]; of+=len(P); kis.append(np.full(len(P),uz))
@@ -357,6 +357,8 @@ class Tip(Anime):
     def ak_toka(s,renk='#e2b13c'): [s._kure(s.yuz_n(sg*64,.70,.09),.035,renk,33,ol=(.5,1.5,.6)) for sg in(1,-1)]
     def ak_kupe(s,renk='#e2b13c',r_=.028,y=.27): [s._kure([sg*(float(s.w_(.385))+.022),y-.02*i,-.03],r_*(1-.2*i),renk,33) for sg in(1,-1) for i in(0,2)]
     def ak_kemik(s): pass
+    def ak_kask(s,renk='#a9b2bb'):  # yüzü açık miğfer (Bizans, Roma sonrası; 28 Ara 2026)
+        s._kukla(renk,.12,0,y0=.60); s.bant(.60,.67,koy_(renk,.8),34,.16)
     def ak_migfer(s,renk='#a9b2bb'):
         s._kukla(renk,.12,0,y0=.02); P=[];Q=[]; n=24; Yy=np.linspace(.02,.62,14)
         for y in Yy:
