@@ -41,3 +41,10 @@ Her cümle için yaz: **ne görünüyor, kim ne yapıyor**. "Kişi durur, el sal
 1. Saniyede bir kare çıkar, telefonda bakar gibi izle, 1–5'i tek tek karşılaştır. Kusur varsa gönderme, düzelt.
 2. `kontrol/sablon_kontrol.py` ve `kontrol/kapak_kontrol.py` "UYGUN" demeli.
 3. Halit'in istediğinin tersini yapma; emin değilsen çizimden önce tek kare göster.
+
+## 8. İlkler YouTube yayın düzeni (Halit, 29 Ara 2026; 1 Ocak 2027'den itibaren, hedef Avrupa ve Amerika)
+- Günde 3 Shorts, şimdiki kanalda: **17:45 Türkçe** (Claude zamanlar), **21:00 sözsüz** (Halit yükler), **gece 01:00 İngilizce** (Claude zamanlar). 13:15 ve 19:00'da video yok.
+- 01:00 nedeni (Halit): Türkiye uyurken yüklensin, Amerika'da iş çıkışı. Gece 01:00 = ertesi takvim günü, zamanlarken tarihe dikkat.
+- İngilizce video (Claude'un önerisi): bir önceki günün Türkçe videosunun İngilizcesi; çizim aynı, ses "halit" İngilizce, ekran yazıları, başlık, açıklama ve kapak İngilizce ve farklı. İlki 2 Ocak'ı 3 Ocak'a bağlayan gece. YouTube'da video dili ve başlık dili İngilizce seçilir.
+- 2 hafta denenir. Ölçü: İngilizce videoların ülke dağılımı (Türkiye payı) ve izlenme yüzdesi. Türkiye payı hâlâ yarıdan çoksa Halit'e ayrı kanal sorulur.
+- Yaz saatinde ABD 14 Mart, Avrupa 28 Mart 2027'de bizim saatle 1 saat erkene gelir; Halit'e sorulur.

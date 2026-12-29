@@ -141,7 +141,7 @@ Kurallar (her yeni Shorts):
 4. **Süre: hikâye belirler, 22–50 sn, her video farklı (27 Ara ŞABLON YASAĞI 2).** Eskisi: 35–45 sn (eski "45–60 sn" kuralının yerine). Hikâye kalıbı (sorun → kim → dönüm → "Sence…?") kalır, dolgu atılır. Bir video %60 tutmayı geçerse sonraki benzer videoda 50 sn denenir. Önce tut, sonra uzat.
 5. **Değerlendirme:** bu kalıpla çıkan 7 videodan sonra aynı analiz tekrarlanır (izlenme %, 2.000'i geçen video sayısı, 1.000'de abone/beğeni). Kural o zaman veriye göre güncellenir.
 6. **Ayrıntı standardı (kullanıcı 23 Ara 2026):** analiz, araştırma ve konu bulma gibi her iş **en ayrıntılı şekilde** yapılır. Bütün videolar ve uygun veri boyutları incelenir, gruplar ve sayılar verilir, video kareleri gerektiğinde açılıp bakılır. Konu önerilerinde her fikir için şunlar yazılır: ilk kare, ilk cümle, 5. sn sürprizi, döngü bitişi ve neden %100 tutabileceği. Yüzeysel özet yazılmaz.
-7. **Yayın ritmi (kullanıcı 21 Ara 2026, "günde 1 / 17:45" kararının yerine; hafızadan aktarıldı):** günde 2 İlkler Shorts, 13:15 ve 17:45 (TR), Instagram, TikTok ve YouTube'da birlikte; ayrıca Pazar günü 1 uzun video.
+7. **Yayın ritmi (kullanıcı 21 Ara 2026, "günde 1 / 17:45" kararının yerine; hafızadan aktarıldı):** günde 2 İlkler Shorts, 13:15 ve 17:45 (TR), Instagram, TikTok ve YouTube'da birlikte; ayrıca Pazar günü 1 uzun video. **1 Ocak 2027'den itibaren yerine KURALLAR.md bölüm 8 geçerli.**
 8. Ölçülemeyen ama olası etken: kanal adı "Halit ATALAY" ve kanalda Lego/oyuncak/tarih karışık olduğu için Shorts izleyicisi kanal sayfasında "İlkler"i görmüyor. Bu durum abone olmayı düşürebilir. Veriyle kanıtlanmadı, karar kullanıcıda.
 
 ## ABONE NEREDEN GELİYOR (28 Ara 2026, vidIQ, 1 Eyl–28 Ara 2026). BULGU, kural değişmedi; süre kararı kullanıcıda
@@ -381,7 +381,8 @@ Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
 - 27-31 Aralık sözsüz videoların beşi de hazır ve Halit'e gönderildi.
 - İs lekesi yüzü kaplamaz, birkaç gri leke olur.
 - **27–31 Ara:** günde 1 sözsüz video, "anime karakter" düzen sohbetinde üretilir; **kullanıcı kendisi 21:00'de yükler**, Claude yayınlamaz. 27 Ara: Kemik Paten (`sozsuz/kemik-paten`). Plan: 28 kütükten kayık, 29 ilk trafik lambası, 30 sıradaki konu, 31 bambu patlaması → yılbaşı havai fişeği. Durum: konular.md.
-- **1 Oca'dan itibaren İlkler YouTube sohbetinde "devam" = GÜNDE 3 VİDEO:** 2 sözlü İlkler Shorts (13:15 ve 17:45, Claude zamanlar/paylaşır) + 1 sözsüz video (Claude üretip gönderir, **kullanıcı 21:00'de kendisi paylaşır**). Bu, önceki "haftada 3 sözsüz" önerisinin yerine geçer.
+- **YENİ DÜZEN (Halit, 29 Ara 2026; "2 sözlü Türkçe" planının yerine):** saatler ve ayrıntı KURALLAR.md bölüm 8'de. Aşağıdaki eski satır yalnız sözsüz videonun ayrıntısı için geçerli.
+- **1 Oca'dan itibaren İlkler YouTube sohbetinde "devam" = GÜNDE 3 VİDEO:** 1 Türkçe (17:45) + 1 İngilizce (gece 01:00), ikisini Claude zamanlar, + 1 sözsüz video (Claude üretip gönderir, **kullanıcı 21:00'de kendisi paylaşır**). Bu, önceki "haftada 3 sözsüz" önerisinin yerine geçer.
 - **Sözsüzde açıklama GLOBAL ve ayrıntılı:** başlık ve açıklama İngilizce, altında kısa Türkçe özet, kaynak ve ses teşekkürü. Kapak yazısı en fazla 2–3 İngilizce kelime.
 - **Daha ayrıntılı anlat ("birazdaha anlaşılır olması için detaya in"):** her adım ayrı yakın çekimle görünür: sorun, fikrin geldiği an, malzeme, yapım adımları, deneme, sonuç, bugünkü hâli.
 - **Kapak dersi (kullanıcı ilk kapağı beğenmedi: "olmamış"):** yalnız bacak/nesne ya da videodan düz kare kapak olmaz. Büyük ve güçlü ifadeli yüz + konuyu anlatan nesne önde büyük + 2–3 kelime. Renk, yazı tipi ve düzen her seferinde değişir; örnek `sozsuz/kemik-paten/Kemik_Paten_kapak.jpg` kopyalanmaz.
