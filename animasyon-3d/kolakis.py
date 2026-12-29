@@ -58,7 +58,7 @@ def akis(k,P,q,t,A):
     i=max([0]+[j for j,(z,_) in enumerate(A) if z<=t]); (t0,p0)=A[i]; (t1,p1)=A[min(i+1,len(A)-1)]; m=yum_((t-t0)/(t1-t0)) if t1>t0 else 0.
     a=poz_(k,q,p0,t); b=poz_(k,q,p1,t) if m>0 else a; va,da,ea,ua,ya=_dogal(k,q,a); s,la,lb,sg=olcu(k,q)
     if m>0 and p0 is not p1:
-        vb,db,eb,ub,yb=_dogal(k,q,b); v=_yay(va,vb,m,b.get('via',a.get('via2'))); mb=yum_((m-.08)/.92); el=_don(ea,eb,mb); us=_don(ua,ub,mb); y=ya*(1-m)+yb*m; d=_don(da,db,m)
+        vb,db,eb,ub,yb=_dogal(k,q,b); v=_yay(va,vb,m,b.get('via',a.get('via2'))); mb=yum_((m-.08)/.92); el=_don(ea,eb,mb); us=_don(ua,ub,mb); ham=min(1,max(0,(t-t0)/(t1-t0))); py=lambda y:np.array([y*.6,y,y,y,y],float) if not hasattr(y,'__len__') else np.array(y,float); w_=np.array([yum_((ham-.10-.05*d)/(.90-.05*d)) for d in(1,0,1,2,3)]); y=py(ya)*(1-w_)+py(yb)*w_; d=_don(da,db,m)
         ort=math.sin(math.pi*m); F=_dogal(k,q,dict(v=v/(la+lb),d=d))[2]; el=n_(el*(1-.75*ort)+F*.75*ort)      # yolda bilek on kolu izler
     else: v,d,el,us,y=va,da,ea,ua,ya
     h=s+v; k.serbest=bool(b.get('degsin') or a.get('degsin') or p0 in('bel','belyum') or p1 in('bel','belyum')); P.update(kol2(k,q,[sg*h[0],h[1],h[2]],tuple(d),tuple(el),tuple(us),y)); k.serbest=0; return P

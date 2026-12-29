@@ -1,5 +1,16 @@
 # İlkler — büyüme kuralları (veriye dayalı)
 
+## ÖNCE BU 7 MADDE — HER SOHBET, HER KANAL, HER VİDEO (İlkler, Facebook TR+EN, global, drama, kitap, fıkra, Leo)
+"devam" denince önce `git pull`, sonra bu liste. Eski bir projeyi kopyalıyorsan içindeki eski anlatıcı, eski karakter ve duygu komutlarını çıkar.
+1. **Halit halkada, baştan sona:** `halit3d.py` + `HalitHalka.tsx`. Eski `HalitKucuk` yasak. (HALİT HEP GÖRÜNÜR)
+2. **Ses sakin:** `[excited] [gasps] [laughs]` gibi komut yok, duraklar `ses/durak.py` ile. (SES: SAKİN HALİT)
+3. **İnsanlar yeni karakterlerden:** `animasyon-3d`, `cekim.py`, 24 kare; her videoda başka tip.
+4. **Eller doğal ve sakin:** el bir hareket yapar, durur. Dururken parmak oynamaz. (OYUNCULUK VE EL STANDARDI)
+5. **Şablon ve kapak tekrarı yok:** iki kontrol de "UYGUN" demeden teslim yok.
+6. **Yazı Halit'in ağzından:** `yapay-zeka-yazi-isaretleri` becerisi.
+7. **Teslim mesajına tek satır yaz:** "Kurallar: halka ✓ ses ✓ karakter ✓ kontrol UYGUN". Yazamıyorsan video bitmemiştir.
+
+
 Yeni Shorts hazırlamadan önce bunu oku. Kaynak: YouTube Analytics, Eylül–Aralık 2026 (vidIQ, 11 ve 13 Ara 2026).
 
 ## YAZI ÜSLUBU (23 Ara 2026, kullanıcı: "ben ol", "tamamen her şeyine ekle")
@@ -41,7 +52,7 @@ Yayınlanmış ve 28–31 Ara için zamanlanmış videolara dokunulmaz.
 ## OYUNCULUK VE EL STANDARDI — BÜTÜN KANALLAR, DİKEY VE YATAY (28 Ara 2026, kullanıcı onayladı: "sen tüm videoları bu tarzda yap, karakter böyle olsun, yatay dikey tüm sohbetlerdeki karakterler böyle olsun"; parmak ve bilek için: "bu videodakiler güzel, doğallık var")
 Ölçü: `animasyon-3d/ornek/pantomim/ONAYLI-ORNEK.mp4` (kütük üstündeki polis). Yeni video yapmadan önce bir kez aç, bak. Çizim, parmak, bilek ve bel hareketi bunun altında kalmaz.
 - **Görünüm:** `animasyon-3d` karakterleri, aynı çizgi ve gölge. Tip her videoda farklı (aşağıdaki "Tip ve kurgu tekrarı yasak"), örnekteki polis kopyalanmaz.
-- **Parmak ve bilek:** parmaklar sırayla oynar, bilek kolu gecikmeli izler, sabit el yok. Bunu `canli.py` verir. Konuşan/duran kişi `cekim.py` ile çizilir; o da artık `canli.py` + `oyun.py` kullanır. Eski `hareket.py` sabit elleriyle kullanılmaz ("yuru" hariç).
+- **Parmak ve bilek (29 Ara düzeltmesi, kullanıcı: "parmakların sürekli hareket etmesi itici duruyor"):** el durunca parmak da DURUR. Parmak yalnız el bir jeste giderken onunla açılıp kapanır, bilek kolu biraz geriden izler. Sürekli kıpırtı, havada salınan el, her kelimede inip kalkan el yok. Bunu `canli.py` verir. Konuşan/duran kişi `cekim.py` ile çizilir; o da artık `canli.py` + `oyun.py` kullanır. Eski `hareket.py` sabit elleriyle kullanılmaz ("yuru" hariç).
 - **Kol:** el omuz etrafında yay çizer, dirsek sarkar, bilek ön kolun devamıdır (`kolakis.py`, `akis`). Bir jestten ötekine düz çizgiyle geçilmez, el yolda yüzün ve çenenin önünden kesmez. Bele konan el kalçanın yanında, sırtı dışarıda. Çizimden sonra `canli.yuz_kontrol(klasör, klip)` boş dönmeli.
 - **Bel:** omurga beş parçadan dalga gibi bükülür, omuz ve baş sonra gelir. Kazık gibi gövde yok.
 - **Oyunculuk (Chaplin'den yalnız oyunculuk, görünüm değil):** her an tek şey oynar, öteki uzuvlar sakin kalır. Hareketten önce küçük hazırlık, sonra duruş. Şaşırınca önce olaya, sonra seyirciye bakar. Kişi durumunu saklamaya çalışır, espri oradan çıkar. Sonuç bedeni etkiler: düşer, oturur, ıslanır.
@@ -54,7 +65,7 @@ Yayınlanmış ve 28–31 Ara için zamanlanmış videolara dokunulmaz.
 - Yayınlanmış videolar yeniden yapılmaz, bundan sonrakiler böyle çıkar.
 
 ## SES: SAKİN HALİT — BÜTÜN KANALLAR, BÜTÜN OTURUMLAR (29 Ara 2026, kullanıcı onayladı: "2. ses bana en yakını, 2. sesle devam edelim, karakterim de sakin normalde")
-Neden: heyecanlanma, iç çekme, bağırma komutları yapay zekâyla yapılan bütün videolarda aynı duyuluyor. Ölçü `ses/ONAYLI-SES.mp3`. 1 Ocak 2027'de çıkacak videolardan başlar, eskiler yeniden seslendirilmez.
+Neden: heyecanlanma, iç çekme, bağırma komutları yapay zekâyla yapılan bütün videolarda aynı duyuluyor. Ölçü `ses/ONAYLI-SES.mp3`. **29 Aralık 2026'dan itibaren yapılan HER videoda geçerli**, bekleme tarihi yok; bitmiş videolar yeniden seslendirilmez.
 - **Model:** "halit" sesi (faD1KKcHnW1P7WYurhjM), eleven_v4, tek çekim.
 - **Köşeli parantezli duygu komutu YOK:** `[excited] [gasps] [sighs] [laughs] [curious] [shouting] [whispers]` ve benzerleri metne girmez. Ünlem yok denecek kadar az. Altyazıda "HIH!", "OFF...", "HAHAHA", "HMM..." yazılmaz.
 - **Duyguyu cümle taşır.** Kısa, düz, arkadaşına anlatır gibi. Onaylı metin: "Bilinen en eski deri ayakkabı... beş bin beş yüz yaşında. İçi ot dolu. Hâlâ da sapasağlam. Sahibi bunu mağarada bırakmış, gitmiş. Beş bin yıl... kimse dönüp almamış. Büyük ihtimal ayağını sıkıyordu." (Yapısı örnektir, cümleleri başka videoda tekrarlanmaz.)
@@ -65,12 +76,12 @@ Neden: heyecanlanma, iç çekme, bağırma komutları yapay zekâyla yapılan b�
 - **Kapsam:** Halit'in anlattığı her şey, Türkçe ve İngilizce. Drama ve kitap videolarında başka karakterlerin repliği role göre oynanabilir, anlatıcı sakin kalır. Leo'da çocuk karakterlerin neşesi sürer, Halit'in cümleleri sakin ve sıcak.
 
 ## HALİT HEP GÖRÜNÜR — BÜTÜN VİDEOLAR, BÜTÜN OTURUMLAR (28 Ara 2026, kullanıcı ONAYLADI: "tamam olmuş, bunu tüm videolara empoze et, tüm oturumlarda uyarla, tüm videolarda olsun")
-**Başlangıç: 1 Ocak 2027'de yayınlanacak videolar** (kullanıcı 28 Ara: "1 Ocak'ta başlarız, eski yapılanları tekrar yapmaya gerek yok"). Daha önce yapılmış ya da zamanlanmış videolar yeniden yapılmaz, 29-31 Aralık sözsüz videoları olduğu gibi yayınlanır. 1 Ocak ve sonrası için bugünden hazırlanan video da bu kurala uyar.
+**Başlangıç: HEMEN (29 Ara 2026, kullanıcı: "kurallar tüm sohbetlerde okunmuyor, Facebook kanalı eskisi gibi").** Eski "1 Ocak'ta başlar" notu KALKTI. Bundan sonra üretilen her video, hangi gün yayınlanacaksa yayınlansın, yeni halkayla çıkar; eski küçük anlatıcı (`HalitKucuk`) hiçbir yeni videoda kullanılmaz. Yalnız daha önce BİTMİŞ videolar yeniden yapılmaz. Kontrol: `kontrol/sablon_kontrol.py yeni.json video.mp4` halkayı videonun içinde arar, yoksa DÜZELT der.
 **Teslim şartı:** video gönderilmeden ya da zamanlanmadan önce ilk, orta ve son kareye bakılır. Üçünde de Halit sol alt halkada yoksa video bitmemiştir.
 - Halit'in anlattığı her videoda gerçek yüzü **ilk kareden son kareye** ekrandadır; sahne değişince kaybolmaz.
 - Çizim: `animasyon-3d/halit3d.py` (gerçek yüz portresi, 5 ifade, ağız sese uyar, göz kırpar + yeni gövde, canlı parmak ve bilek). Eski çubuk kollu `HalitKucuk.tsx` yerine geçer. Plan: kelimeler, ifade, jest (jest adları README'de). Hızlı çizim: ikinci işlem `TERS=1`.
 - **İfade cümlenin duygusu:** normal anlatım duz, şaşırtıcı bilgi saskin, üzücü uzgun, şaka gulen, merak merakli. İfade göz kapalıyken değişir (araç yapar).
-- **Jest cümlenin anlamı:** sayı söylenince say, itirazda dur, "bilinmiyor"da omuzsilk, kendi yorumunda gogus, anlatırken anlat/ikna. 1,2–2 sn'de bir değişir, her videoda sıra farklı. Üzgün cümlede eller sakin kalır.
+- **Jest cümlenin anlamı:** sayı söylenince say, itirazda dur, "bilinmiyor"da omuzsilk, kendi yorumunda gogus, anlatırken anlat/ikna. 2-3,5 sn'de bir değişir, aralarda eller iner ve dinlenir; cümlelerin üçte biri jestsiz geçer. Her videoda sıra farklı. Üzgün cümlede eller sakin kalır.
 - **Yer (28 Ara akşamı, kullanıcı: "biraz daha aşağı al, yatayda da dikey gibi yap, sol köşe, 4'te 1 kadar yeter, daha küçük de olabilir"):** iki yönde de sol alt köşede, sarı çizgili lacivert halkanın içinden çıkar.
   - Dikey: merkez x 250, y 1287, yarıçap 226. Altyazı hemen altında (orta y ~1594).
   - Yatay: merkez x 222, y 888, yarıçap 168 (baş dahil yüksekliğin ~%40'ı). Daha büyük yapılmaz, sahnenin ortası olaya kalır; altyazı x ~1010, y ~936.
@@ -311,7 +322,8 @@ Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
 
 ## Facebook görsel tarzı (18 Ara 2026, kullanıcı kararı)
 - Facebook profilinde boyalı/gerçekçi çizim tarzındaki Reels'ler çok daha fazla izlendi (İlk Köy 60K, İlk Tapınak 58K, Güvercin 54K, İlk Sürü 30K); YouTube'da bu fark yok.
-- Facebook videoları (Türkçe + İngilizce, günde 2, savaş tarihi + "Who Did It First?") bu boyalı, gerçekçi tarzda yapılacak: tablo gibi sahneler + yavaş kamera hareketi, üstüne Halit sesi, köşe anlatıcı, altyazı, gerçek harita/oklar kodla.
+- **29 Ara: "ÖNCE BU 7 MADDE" Facebook için de aynen geçerli (Türkçe ve İngilizce).**
+- Facebook videoları (Türkçe + İngilizce, günde 2, savaş tarihi + "Who Did It First?") bu boyalı, gerçekçi tarzda yapılacak: tablo gibi sahneler + yavaş kamera hareketi, üstüne Halit'in sakin sesi, sarı halkadaki Halit (`HalitHalka`), altyazı, gerçek harita/oklar kodla.
 - YouTube/Instagram/TikTok İlkler kod animasyonuyla devam eder.
 - Kapak: sabit kalıp yok (27 Ara, KAPAK VE BAŞLIK TEKRARI YASAK).
 

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Seri üretim (şablon) kontrolü. Teslimden ÖNCE her videoda çalıştır.
-  python3 sablon_kontrol.py yeni.json [video.mp4]     -> UYGUN / DÜZELT
-  python3 sablon_kontrol.py yeni.json --kaydet        -> yayına giden videoyu kayit.json'a ekler
-yeni.json: {"kanal","tarih","baslik","sure","kalip","bitis","metin","hassas_aciklama"(isteğe bağlı)}
+  python3 sablon_kontrol.py yeni.json video.mp4       -> UYGUN / DÜZELT
+  python3 sablon_kontrol.py yeni.json video.mp4 --kaydet -> yayına giden videoyu kayit.json'a ekler
+yeni.json: {"kanal","tarih","baslik","sure","kalip","bitis","metin","hassas_aciklama"(isteğe bağlı),"halit":"yok"+"halit_neden"(yalnız istisnada)}
 kanal: ilkler|leo|facebook|kitap|drama   kalip: A..H   bitis: soru|cevap|dongu|espri|bilgi|sahne"""
 import json,os,re,subprocess,sys
 D=os.path.dirname(os.path.abspath(__file__)); KY=os.path.join(D,'kayit.json')
@@ -21,11 +21,26 @@ def donuk(v):
     o=subprocess.run(['ffmpeg','-hide_banner','-i',v,'-vf','crop=iw*.7:ih*.42:iw*.15:ih*.26,scale=240:-2,freezedetect=n=0.0015:d=1.5','-an','-f','null','-'],capture_output=True,text=True).stderr
     top=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',v])); b=[float(q) for q in re.findall(r'freeze_start: ([\d.]+)',o)]; d=[float(q) for q in re.findall(r'freeze_duration: ([\d.]+)',o)]
     return [(q,d[i] if i<len(d) else top-q) for i,q in enumerate(b)]  # sona kadar süren donmada süre yazılmaz
+def halka(v):
+    """HALİT HEP GÖRÜNÜR: sarı halka (dikey 250,1287 r226 / yatay 222,888 r168) 9 ayrı anda aranır; olmayan anları döndürür"""
+    import math; o=subprocess.check_output(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=width,height:format=duration','-of','json',v]); o=json.loads(o); w,h=o['streams'][0]['width'],o['streams'][0]['height']; top=float(o['format']['duration']); D_=h>w; W,Hh=(1080,1920) if D_ else (1920,1080); X,Y,R=(250,1287,226) if D_ else (222,888,168); rc=R-5*R/226; yok=[]
+    for p in (0,.12,.25,.37,.5,.62,.75,.87,.985):
+        b=subprocess.run(['ffmpeg','-v','error','-ss',f'{p*top:.2f}','-i',v,'-frames:v','1','-vf',f'scale={W}:{Hh}','-f','rawvideo','-pix_fmt','rgb24','-'],capture_output=True).stdout
+        if len(b)<W*Hh*3: continue
+        n=0
+        for a in range(0,360,5):
+            i=(int(Y+rc*math.sin(math.radians(a)))*W+int(X+rc*math.cos(math.radians(a))))*3; r,g,m=b[i:i+3]; n+=r>195 and 145<g<235 and m<135 and r-m>90
+        if n<72*.4: yok.append(round(p*top,1))
+    return yok
 def kontrol(y,kayit,video=None):
     H=[];U=[]; onc=[k for k in kayit if k['kanal']==y['kanal'] and k['baslik']!=y['baslik']][-8:]; uzun=y['sure']>120; fark=20 if uzun else 5
     if video:
         y['sure']=round(float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',video])),1); z=donuk(video)
         for s,d in z: (H if d>=3 else U).append(f'donuk görüntü: {s:.0f}. sn, {d:.1f} sn sürüyor')
+    if y.get('halit','')=='yok' and not y.get('halit_neden'): H.append('Halit yok denmiş ama halit_neden yazılmamış (geçerli: hassas konu, kullanıcının kendi çekimi)')
+    elif y['kanal']!='leo' and y.get('halit','')!='yok':
+        if video: z=halka(video); z and H.append(f'HALİT HALKASI YOK (saniye {z}): strateji.md "HALİT HEP GÖRÜNÜR", animasyon-3d/HalitHalka.tsx + halit3d.py. Eski HalitKucuk kabul edilmez')
+        else: H.append('video dosyası verilmedi, Halit halkası bakılamadı: komuta bitmiş .mp4 yolunu ekle')
     for k in onc[-3:]:
         if abs(k['sure']-y['sure'])<fark: H.append(f"süre çok yakın: {y['sure']:.0f} sn, \"{k['baslik'][:34]}\" {k['sure']:.0f} sn (en az {fark} sn fark)")
     t=bas_tipi(y['baslik'])
