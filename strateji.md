@@ -10,6 +10,14 @@
 6. **Yazı Halit'in ağzından:** `yapay-zeka-yazi-isaretleri` becerisi.
 7. **Bitmiş videoyu izle, sonra teslim et:** "Kurallar: halka ✓ ses ✓ karakter ✓ mekân ✓ kontrol UYGUN" satırını yazamıyorsan video bitmemiştir. Hatayı kullanıcı bulmaz, sen bulursun.
 
+## SÖZSÜZ VİDEODA BAŞROL HALİT (29 Ara 2026, kullanıcı istedi: "sessiz videolarda ekranda oynayan ben… Charlie Chaplin gibi, Mr. Bean gibi sessiz komedi") — KÜTÜK DENEMESİ GÖNDERİLDİ, ONAY BEKLENİYOR
+Onay gelince sözsüz videoların kalıcı biçimi budur; onaydan önce yeni sözsüz video bu biçimde yayına hazırlanmaz.
+- **Oyuncu:** `animasyon-3d/halit_rol.py` (boydan gövde + gerçek yüz, 5 ifade, baş bakışa göre döner, el yüzün önüne geçer). Oyun `rol_kutuk.py` gibi bir dosyada: hareket + ifade zamanları. Kıyafet krem gömlek, kahve pantolon askısı, kırmızı papyon.
+- **Halka yok:** sahnede kendisi oynadığı için; kontrolde `"halit":"basrol"`.
+- **Oyun kuralı:** kendinden emin başlar → iş bozulur → toparlar, rahatlar → aynı yerden daha kötü düşer → son bakış. Chaplin ve Mr. Bean'den yalnız oyunculuk mantığı alınır; kıyafet, bıyık, şapka, baston taklit edilmez.
+- **Mekân gerçekçi** (`mekan.py`, örnek `ornek_gol.py`); kamera düşen kişiyi izler, baş kadrajdan çıkmaz.
+- **Süre:** 16 sn'lik film ~380 kişi karesi; tek başına ~15–25 dk, aynı anda başka çizim açma. Kareler yüzünü içerir, depoya konmaz.
+
 ## USTA İŞİ: MEKÂN, EŞYA, ÇEKİM (29 Ara 2026, kullanıcı: "arka plan, çekimler, çizimler gerçekçi olacak… artık bir profesyonel gibi hareket etmen lazım, her şey en iyisi en kalitelisi olmalı, sürekli düzelttiriyorum") — BÜTÜN KANALLAR (Leo'nun sade tarzı hariç)
 - **Mekân ve ana nesne `animasyon-3d/mekan.py` ile** (Blender Cycles, kredi harcamaz): gerçek gök, güneş, doku, gölge, uzakta pus. Örnek sahne: `ornek_magara.py` (mağara + deri ayakkabı), beklenen görünüm `ornek/gercekci-mekan.jpg`. Sahne bir kere çizilir, `hareketli.py` ona gerçek kamera hareketi ve uçuşan toz verir.
 - **Kullanıcının istediği teknikler ve karşılığı:** displacement (`fbm` ile yüzey gerçekten girinti çıkıntılı), high poly (alt bölme, yüz binlerce yüz), normal map (`malzeme` içindeki kabartma), PBR (pürüz, yansıma), shadow map ve ambient occlusion (Cycles ışını kendisi yapar), volumetric smoke (`akiskan.py`: gerçek 3B akışkan hesabı, alev + duman), color grading (`ornek_film.py` → `renk`).

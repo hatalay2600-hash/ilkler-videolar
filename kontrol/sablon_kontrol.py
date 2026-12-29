@@ -2,7 +2,7 @@
 """Seri üretim (şablon) kontrolü. Teslimden ÖNCE her videoda çalıştır.
   python3 sablon_kontrol.py yeni.json video.mp4       -> UYGUN / DÜZELT
   python3 sablon_kontrol.py yeni.json video.mp4 --kaydet -> yayına giden videoyu kayit.json'a ekler
-yeni.json: {"kanal","tarih","baslik","sure","kalip","bitis","metin","hassas_aciklama"(isteğe bağlı),"halit":"yok"+"halit_neden"(yalnız istisnada),
+yeni.json: {"kanal","tarih","baslik","sure","kalip","bitis","metin","hassas_aciklama"(isteğe bağlı),"halit":"yok"+"halit_neden"(yalnız istisnada) ya da "basrol" (sahnede kendisi oynuyor, halka aranmaz),
   "usta":{"mekan","esya","kisi","cekim","kadraj","bilgi"}: bitmiş videoyu izledikten sonra her biri için gördüğünü yaz}
 kanal: ilkler|leo|facebook|kitap|drama   kalip: A..H   bitis: soru|cevap|dongu|espri|bilgi|sahne"""
 import json,os,re,subprocess,sys
@@ -50,7 +50,7 @@ def kontrol(y,kayit,video=None):
         y['sure']=round(float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',video])),1); z=donuk(video)
         for s,d in z: (H if d>=3 else U).append(f'donuk görüntü: {s:.0f}. sn, {d:.1f} sn sürüyor')
     if y.get('halit','')=='yok' and not y.get('halit_neden'): H.append('Halit yok denmiş ama halit_neden yazılmamış (geçerli: hassas konu, kullanıcının kendi çekimi)')
-    elif y['kanal']!='leo' and y.get('halit','')!='yok':
+    elif y['kanal']!='leo' and y.get('halit','') not in('yok','basrol'):
         if video: z=halka(video); z and H.append(f'HALİT HALKASI YOK (saniye {z}): strateji.md "HALİT HEP GÖRÜNÜR", animasyon-3d/HalitHalka.tsx + halit3d.py. Eski HalitKucuk kabul edilmez')
         else: H.append('video dosyası verilmedi, Halit halkası bakılamadı: komuta bitmiş .mp4 yolunu ekle')
     if y['kanal']!='leo':
