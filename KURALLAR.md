@@ -1,6 +1,11 @@
 # KURALLAR — TEK SAYFA. Her sohbet, her kanal, her videodan önce bunu oku.
 Bu sayfa ile `strateji.md` çelişirse **BU SAYFA geçerli**. `strateji.md` yalnız veri, araç ayrıntısı ve kanal bilgisi içindir. Yeni karar buraya yazılır, eskisi silinir; ek bölüm açılmaz. Sayfa 60 satırı geçmez.
 
+## 0. "devam" gelince (Halit, 29 Ara 2026: "devam dediğimde gelecek konulardaki videolar da bu şekilde olacak")
+Bütün kanallar, bütün yeni konular (Leo'nun sade tarzı hariç). Sıra değişmez:
+1. `git pull`, bu sayfa, sonra konu. 2. Metin. 3. Sahne listesi: her cümlenin karşısında ekrandaki iş. 4. `kalabalik.py` + `mekan.py` ile o konuya özel sahne; eksik kıyafet, poz ya da eşya varsa önce onu ekle, varmış gibi geçme. 5. İlk sahneden bir kareyi Halit'e göster. 6. Tamam deyince kalanı, kontrol, teslim.
+Örnek görünüm: `animasyon-3d/ornek/kalabalik.jpg`. Örnek sahne listesi: `facebook/YENIDEN-roma-duvari-ve-piramit.md`.
+
 ## 1. Önce sahne listesi (çizimden önce, zorunlu)
 Her cümle için yaz: **ne görünüyor, kim ne yapıyor**. "Kişi durur, el sallar" olay değildir. Cümlede kesiyor, taşıyor, geçiyor, yazıyor varsa ekranda o iş yapılır. Cümlede geçen ana nesne (çorap, mektup, tekne) mutlaka görünür.
 - İlk 2 saniyede insan ya da hareket var. Boş manzarayla açılmaz.
