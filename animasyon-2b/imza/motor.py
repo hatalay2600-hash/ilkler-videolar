@@ -5,7 +5,7 @@ F=24
 class M: pass
 A=M()
 def ayar(klasor,sari,dil='tr',halit=True):
-    A.d=klasor; A.KW=json.load(open(f'{klasor}/kelime.json')); A.SURE=A.KW[-1][2]+(.35 if klasor!='yavru' else .8); A.sari=set(sari); A.FON={}; A.h={}; A.halit=halit; A.FIL=['Halit ATALAY','ABONE OL','TAKİP ET'] if dil=='tr' else ['Halit ATALAY','SUBSCRIBE','FOLLOW']; A.HT=.56; A.HX=1600 if YATAY else 270
+    A.d=klasor; A.KW=json.load(open(f'{klasor}/kelime.json')); A.SURE=A.KW[-1][2]+(.35 if klasor!='yavru' else .8); A.sari=set(sari); A.FON={}; A.h={}; A.halit=halit; A.dil=dil; A.FIL=['Halit ATALAY','ABONE OL','TAKİP ET'] if dil=='tr' else ['Halit ATALAY','SUBSCRIBE','FOLLOW']; A.HT=.56; A.HX=1600 if YATAY else 270
 def sozsuz(sure): 'konusmasiz film: Halit yok, altyazi yok, yalniz silik ad'; A.d='.'; A.KW=[]; A.SURE=sure; A.sari=set(); A.FON={}; A.h={}; A.halit=False; A.FIL=['Halit ATALAY']*3; A.HT=9; A.HX=0
 def bs(s,n=0): KW=A.KW; return [KW[i][1] for i in range(len(KW)) if ' '.join(q[0] for q in KW[i:i+len(s.split())])==s][n]
 def fon(k,ad,f,*a,dx=0):
@@ -26,7 +26,7 @@ def halit(k,t):
 def en(s,b):
     if not hasattr(Kagit,'_kalin'): Kagit(1).yaz('A',0,0,10)
     return skia.Font(Kagit._kalin,b).measureText(s)
-buyuk=lambda s:s.replace('i','İ').replace('ı','I').upper().strip('.,?!')
+buyuk=lambda s:(s.upper() if getattr(A,'dil','tr')=='en' else s.replace('i','İ').replace('ı','I').upper()).strip('.,?!')
 def kare(SB,t,kk=2):
     k=Kagit(kk,(PW,PH)); c=k.c; j=max(i for i,(f,a) in enumerate(SB) if a<=t+1e-6); G=.24; S_=A.SURE; KW=A.KW
     def ciz(j): f,a=SB[j]; b=SB[j+1][1] if j+1<len(SB) else S_; c.save(); dunya(c); f(k,t-a,b-a); c.restore()
