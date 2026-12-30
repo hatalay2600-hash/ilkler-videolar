@@ -1,5 +1,6 @@
 """Sifirdan 2B cizgi roman insani. Bas (yaw, ifade, sac), eklemli govde (IK), eller. Birim: boy ~1000, yer y=0."""
 from esya import *
+from esya import ONL as _ONL,ONLG as _ONLG
 KADRO=dict(
  percy=dict(sac='yatik',srenk='#120d14',isik='#4b78b8',ust='onluk',kravat='#c9281e',pant='#3b4358',ten=(TEN,TENG,TENG2)),
  arkadas=dict(sac='kel',srenk='#8a4b22',isik='#d08a4a',biyik=1,gozluk=1,ust='onluk',kravat='#2f7d5b',pant='#5a4a3c',ten=('#f9cfae','#e09a78','#bb6e55'),sis=1.16),
@@ -33,6 +34,13 @@ KADRO=dict(
  cirak=dict(sac='dagin',srenk='#a8501e',isik='#f0a050',cil=1,genc=1,ust='kurk',ilkel=1,renk=('#b98a50','#7f5a30'),pant='#000000',ten=('#fbd0ae','#e39c78','#c0705a'),boy=.74,basb=1.16),
  ilkusta=dict(sac='kabarik',srenk='#5a2c18',isik='#b8683a',sakal=1,ust='kurk',ilkel=1,renk=('#8f7a5a','#64523a'),pant='#000000',ten=('#f2c096','#d38e64','#ab6246'),sis=1.06),
  siyahsac=dict(sac='dalga',srenk='#1c1418',isik='#5b6b98',kadin=1,ust='kurk',ilkel=1,uzunluk=1,renk=('#8a5a3a','#5c3a22'),pant='#000000',ten=('#f7c9a2','#dc946c','#b5654a')),
+ may=dict(ufak=1,sac='orgu',srenk='#d9a03a',isik='#fff0a0',cil=1,genc=1,ust='onluk',palto=('#d9433a','#9a2620'),kravat=None,pant='#e6dccb',pabuc='#4a2a1c',ten=('#fbd0ae','#e39c78','#c0705a'),boy=.60,basb=1.42),
+ postaci=dict(sac='kasket',kasket=('#33508a','#223761','#1c2433'),srenk='#5a3218',isik='#b87a45',biyik=1,ust='onluk',palto=('#3f62a8','#29437a'),kravat='#1c2433',pant='#26345a',pabuc='#2a1c18',ten=('#f9cfae','#e09a78','#bb6e55'),sis=1.06),
+ memur=dict(sac='yatik',srenk='#2a1c18',isik='#7a6a90',gozluk=1,genc=1,ust='yelek',kravat='#29437a',pant='#26345a',pabuc='#2a1c18',ten=(TEN,TENG,TENG2)),
+ mudur=dict(sac='kel',srenk='#8f8f96',isik='#d8d8de',biyik=1,gozluk=1,ust='onluk',palto=('#5a4a6b','#3a2f48'),kravat='#c9281e',pant='#2f2838',pabuc='#1c1218',ten=('#f9cfae','#e09a78','#bb6e55'),sis=1.2),
+ nine=dict(sac='topuz',srenk='#c9c4ba',isik='#ffffff',kadin=1,gozluk=1,ust='onluk',palto=('#8f5fb0','#653f80'),kravat=None,pant='#653f80',pabuc='#4a2a1c',ten=('#fbd0b2','#e6a07e','#c4735c')),
+ baba14=dict(sac='kisa',srenk='#7a3f1c',isik='#c98350',ust='yelek',kravat='#3a6a4a',pant='#5a4a3c',ten=('#f6c39a','#d98d66','#b5654a')),
+ anne14=dict(sac='topuz',srenk='#7a3a1c',isik='#d98a4a',kadin=1,ust='tunik',uzunluk=1,renk=('#4f9a86','#2f6c5c'),pabuc='#4a2a1c',pant='#000000',ten=('#fbd0b2','#e6a07e','#c4735c')),
  kadin=dict(sac='dalga',srenk='#8a2f1c',isik='#e8794a',kadin=1,ust='kazakk',kravat=None,pant='#2f4a6b',ten=('#fbd0b2','#e6a07e','#c4735c')))
 def sac_arka(k,D):
     sr,isk=D['srenk'],D['isik']
@@ -54,7 +62,7 @@ def bas(k,D,I,yaw=0.):
         x=f(x)+gx*.1-s_*0-(yaw*46 if s_*yaw<0 else 0)*-1*.6; E=[(x-s_*6,730),(x+s_*34,712),(x+s_*52,760),(x+s_*40,830),(x+s_*14,880),(x-s_*8,866)]; k.dol(E,T if s_<0 else TG); k.cizgi(E,11,.4,.4); k.cizgi([(x+s_*10,760),(x+s_*32,768),(x+s_*22,815),(x+s_*8,838)],7,.2,.3)
     yp=k.dol(Y,T); k.kes(yp); k.dol([(700+gx*.6,560),(694+gx*.6,700),(724+gx*.6,800),(714+gx*.6,900),(690+gx*.4,985),(640+gx*.4,1040+dj*.8),(585,1080+dj),(560,1140+dj),(860,1130+dj),(860,560)],TG)
     if not k.sade: k.nokta((590,600,790,1180),13,lambda x,y:max(0,min(.40,(x-640-gx*.6)/330)),'#c0553f',.55)
-    c.save(); c.translate(gx,0); [k.dol([(q+45,905),(q,880),(q-23,905),(q-3,950),(q+35,950)],'#f4a07c',.7,bul=9) for q in ((395,) if not kd else (395,690))]; c.restore()
+    c.save(); c.translate(gx,0); [k.dol([(q+45,905),(q,880),(q-23,905),(q-3,950),(q+35,950)],'#f4a07c',.7,bul=9) for q in ((395,) if not kd and not D.get('ufak') else (395,690))]; c.restore()
     k.dol([(352,560),(790,560),(790,640),(700,612),(560,640),(430,628),(340,690)],TG,.9)
     if D.get('cil'): [k.c.drawCircle(562+gx+dx,890+dy,6,k.boya(TG2)) for dx,dy in((-120,0),(-96,22),(-140,26),(96,4),(120,24),(140,-2))]
     if D.get('sakal')==2: q=D['srenk']; k.dol([(330,840),(392,900),(440,930),(500,915),(562+gx,925),(630,915),(690,930),(740,900),(800,840),(820,1200+dj),(320,1200+dj)],q)
@@ -64,12 +72,13 @@ def bas(k,D,I,yaw=0.):
     c.save(); c.translate(gx*1.55,0); b=-1 if yaw<-.12 else 1
     if b<0: c.translate(1172,0); c.scale(-1,1)
     if kd: k.cizgi([(596,860),(618,900),(604,926),(584,930)],9,.1,.3); k.dol([(566,926),(580,920),(588,930)],k.mur); k.dol([(600,850),(634,900),(622,930),(600,934)],TG2,.5)
+    elif D.get('ufak'): k.dol([(536,900),(562,884),(590,902),(584,926),(542,926)],TG2,.75); k.cizgi([(532,908),(546,930),(580,930),(594,906)],10,.3,.3); k.cizgi([(552,896),(566,892)],6,.2,.2,c='#fff1dc')
     else: k.dol([(600,770),(612,840),(648,888),(652,922),(622,944),(580,950),(600,900),(592,840)],TG2,.85); k.cizgi([(560,790),(556,840),(532,892),(534,924),(558,934)],9,.1,.5); k.cizgi([(604,780),(612,840),(645,885),(648,920),(624,938)],11,.1,.6); k.dol([(548,926),(566,918),(582,932),(566,940)],k.mur); k.dol([(600,934),(618,920),(634,926),(626,940)],k.mur); k.cizgi([(566,868),(576,860),(590,868)],7,.1,.1,c='#fff1dc')
     c.restore()
     # gozler
     g_=I.get('goz',-.6); bx,by=I.get('bakis',(0,.1)); kr=D['srenk'] if D['sac'] not in('yatik',) else '#1c1218'
     for s_,x in((-1,452),(1,672)):
-        uz=1-.20*max(0,s_*yaw); c.save(); c.translate(x+gx-s_*max(0,s_*yaw)*14,0); c.scale(uz,1); c.translate(-x,0); y=775; r=54+10*g_
+        uz=1-.20*max(0,s_*yaw); c.save(); c.translate(x+gx-s_*max(0,s_*yaw)*14,0); c.scale(uz,1); c.translate(-x,0); y=775; r=(54+10*g_)*(1.26 if D.get('ufak') else 1)
         kx=70*kas; ik=I.get('kizgin',0)*26; K_=[(x-s_*62,668-kx*.55+ik),(x-s_*22,640-kx+ik*.4),(x+s_*34,632-kx-ik*.5),(x+s_*82,672-kx*.65-ik),(x+s_*32,662-kx-ik*.5),(x-s_*20,674-kx+ik*.4),(x-s_*60,700-kx*.5+ik)]
         if kd: K_=[(px,py+6 if i<4 else py-9) for i,(px,py) in enumerate(K_)]
         if I.get('kir') or I.get('mutlu'):
@@ -77,7 +86,7 @@ def bas(k,D,I,yaw=0.):
         else:
             G=[(x-r,y+8),(x-r*.62,y-40-20*g_),(x,y-54-26*g_),(x+r*.64,y-38-20*g_),(x+r,y+10),(x+r*.55,y+38+8*g_),(x,y+46+10*g_),(x-r*.55,y+38+8*g_)]
             k.dol([(px+(px-x)*.22,py+(py-y)*.24) for px,py in G],TG,.8); gp=k.dol(G,'#fffdf5'); k.kes(gp); k.dol([(x-r,y-90),(x+r,y-90),(x+r,y-26-20*g_),(x,y-38-24*g_),(x-r,y-22-18*g_)],'#b9c6d4'); ix,iy=x+bx*20,y+by*18; ir=D.get('goz','#3f86a8')
-            c.drawCircle(ix,iy,27,k.boya(k.mur)); c.drawCircle(ix,iy,21,k.boya(ir)); c.drawCircle(ix,iy,11,k.boya(k.mur)); c.drawCircle(ix-9,iy-11,8,k.boya('#ffffff')); k.bit()
+            ub=1.38 if D.get('ufak') else 1; c.drawCircle(ix,iy,27*ub,k.boya(k.mur)); c.drawCircle(ix,iy,21*ub,k.boya(ir)); c.drawCircle(ix,iy,11*ub,k.boya(k.mur)); c.drawCircle(ix-9*ub,iy-11*ub,8*ub,k.boya('#ffffff')); k.bit()
             k.cizgi(G[:5],19 if kd else 16,.25,.35); k.cizgi([G[4],G[5],G[6],G[7],G[0]],6,.2,.2); k.cizgi([(x-r*.7,y+66+8*g_),(x,y+80+8*g_),(x+r*.6,y+68+8*g_)],7,.05,.05) if not kd else [k.cizgi([(x+s_*(r-8-14*i),y-18-13*i-10*g_),(x+s_*(r+20-12*i),y-36-15*i-12*g_)],9,.7,.05) for i in range(3)]
         k.dol(K_,kr); k.cizgi([(x-s_*40,664-kx*.8),(x,650-kx),(x+s_*40,650-kx)],5,.1,.1,c=D['isik'])
         if D.get('gozluk'):
@@ -114,7 +123,7 @@ def bas(k,D,I,yaw=0.):
         SA=[(334,770),(300,640),(320,500),(400,420),(470,330),(560,350),(640,310),(720,370),(790,420),(830,550),(808,690),(790,770),(776,680),(740,590),(650,600),(560,560),(470,610),(390,600),(356,690)]; k.dol(SA,sr); k.kes(SA); [k.cizgi(q,18,.05,.05,c=isk) for q in ([(430,520),(480,420),(560,400)],[(560,510),(620,410),(700,420)],[(690,540),(740,470),(790,500)],[(340,640),(350,540),(400,480)])]; k.bit(); k.cizgi(SA,15,kapali=True)
     elif h=='kasket':
         for q in ([(336,660),(322,760),(350,800),(372,700)],[(784,660),(800,760),(774,800),(756,700)],[(420,600),(450,680),(520,610),(560,670),(620,600)]): k.dol(q,sr); k.cizgi(q,10,kapali=True)
-        P=[(300,610),(290,500),(380,392),(560,350),(740,392),(836,500),(826,610),(560,570)]; k.dol(P,'#8a7a5a'); k.kes(P); k.dol([(700,340),(860,460),(860,640),(720,600)],'#5f5440'); [k.cizgi([(560,350),(x,590)],8,.1,.4) for x in(380,500,640,760)]; k.bit(); k.cizgi(P,16,kapali=True); V=[(300,600),(430,560),(640,556),(800,590),(740,660),(520,672),(340,664)]; k.dol(V,'#6f624a'); k.cizgi(V,15,kapali=True); c.drawCircle(560,352,16,k.boya(k.mur))
+        P=[(300,610),(290,500),(380,392),(560,350),(740,392),(836,500),(826,610),(560,570)]; KR=D.get('kasket',('#8a7a5a','#5f5440','#6f624a')); k.dol(P,KR[0]); k.kes(P); k.dol([(700,340),(860,460),(860,640),(720,600)],KR[1]); [k.cizgi([(560,350),(x,590)],8,.1,.4) for x in(380,500,640,760)]; k.bit(); k.cizgi(P,16,kapali=True); V=[(300,600),(430,560),(640,556),(800,590),(740,660),(520,672),(340,664)]; k.dol(V,KR[2]); k.cizgi(V,15,kapali=True); c.drawCircle(560,352,16,k.boya(k.mur)); D.get('kasket') and (k.dol([(500,440),(620,440),(606,520),(560,540),(514,520)],'#f2c14a'),k.cizgi([(500,440),(620,440),(606,520),(560,540),(514,520)],11,kapali=True))
     elif h=='bere':
         P=[(326,640),(320,520),(400,410),(560,362),(720,410),(800,520),(796,640),(560,600)]; k.dol(P,'#c9462c'); k.kes(P); k.dol([(690,360),(830,480),(830,660),(706,640)],'#8a2718'); [k.cizgi([(x,380),(x+(x-560)*.25,640)],7,.3,.3) for x in range(380,780,50)]; k.bit(); k.cizgi(P,16,kapali=True); V=[(316,590),(560,548),(806,590),(808,668),(560,628),(314,668)]; k.dol(V,'#e0603f'); k.cizgi(V,14,kapali=True)
     elif h in('kivir','bant'):
@@ -130,7 +139,7 @@ def bas(k,D,I,yaw=0.):
         SA=[(316,800),(270,720),(292,560),(270,470),(380,410),(420,330),(520,360),(610,300),(690,360),(790,370),(800,470),(870,560),(836,700),(822,800),(790,730),(780,640),(730,560),(690,620),(640,556),(590,612),(530,560),(480,620),(430,580),(380,650),(350,740)]; k.dol(SA,sr); k.kes(SA); [k.cizgi(q,17,.05,.05,c=isk) for q in ([(380,540),(420,450),(490,410)],[(500,520),(560,420),(630,390)],[(640,520),(700,430),(770,450)],[(310,680),(330,580),(330,520)],[(800,690),(820,590),(800,540)])]; k.bit(); k.cizgi(SA,14,kapali=True)
     elif h in('orgu','topuz'):
         SA=[(330,760),(306,650),(322,510),(420,400),(570,362),(720,400),(808,510),(822,650),(800,760),(778,660),(720,580),(640,540),(565,470),(500,540),(410,590),(356,680)]; k.dol(SA,sr); k.kes(SA); [k.cizgi(q,17,.05,.05,c=isk) for q in ([(380,580),(440,490),(540,440)],[(610,450),(700,500),(770,600)],[(340,660),(352,570),(400,500)])]; k.cizgi([(565,370),(565,468)],8,.4,.4); k.bit(); k.cizgi(SA,14,kapali=True)
-        if h=='orgu': P=[(330,640),(560,590),(800,640),(800,668),(560,620),(330,668)]; k.dol(P,'#f4e6c8'); k.cizgi(P,9,kapali=True); [(c.drawCircle(x,y,15,k.boya(k.mur)),c.drawCircle(x,y,9,k.boya('#c9462c'))) for x,y in((440,628),(560,608),(690,630))]
+        if h=='orgu': P=[(330,640),(560,590),(800,640),(800,668),(560,620),(330,668)]; k.dol(P,'#3f62a8' if D.get('ufak') else '#f4e6c8'); k.cizgi(P,9,kapali=True); D.get('ufak') and [(k.dol([(562,470),(562+a*110,410),(562+a*130,470),(562+a*110,530)],'#3f62a8'),k.cizgi([(562,470),(562+a*110,410),(562+a*130,470),(562+a*110,530)],12,kapali=True)) for a in(-1,1)]; D.get('ufak') or [(c.drawCircle(x,y,15,k.boya(k.mur)),c.drawCircle(x,y,9,k.boya('#c9462c'))) for x,y in((440,628),(560,608),(690,630))]
     elif h=='dalga':
         SA=[(320,800),(286,660),(310,500),(420,390),(570,350),(720,390),(820,500),(846,660),(806,800),(786,690),(740,590),(640,520),(560,560),(440,610),(366,680)]; k.dol(SA,sr); k.kes(SA); [k.cizgi(q,20,.05,.05,c=isk) for q in ([(430,560),(520,460),(640,440)],[(600,500),(700,470),(790,580)],[(330,660),(350,540),(420,460)])]; k.bit(); k.cizgi(SA,16,kapali=True)
     c.restore()
@@ -178,7 +187,7 @@ def sapka(k,tip,yaw,P):
         w=P.get('sallan',0)*40; A=[(326,640),(330,480),(430,370),(570,300),(760,250),(930,330+w),(990,470+w),(900,440+w),(800,470),(806,640),(560,560)]; k.dol(A,'#5b8fd6'); k.kes(A); [k.dol([(x,200),(x+50,200),(x+130,700),(x+70,700)],'#ffffff',ham=True) for x in range(240,960,140)]; k.dol([(700,240),(1000,300),(1000,700),(740,640)],'#2b4f8f',.35); k.bit(); k.cizgi(A,16,kapali=True); c.drawCircle(975,495+w,46,k.boya(k.mur)); c.drawCircle(975,495+w,34,k.boya('#ffe03a')); V=[(306,600),(560,540),(822,600),(824,676),(560,612),(306,676)]; k.dol(V,'#ffffff'); k.cizgi(V,14,kapali=True)
 def insan(k,ad,x,y,s,P,on=None):
     """P: kalca(dx,dy) egim(derece) sol/sag=(x,y) el hedefi (omuz ortasina gore), elt=(tip,tip) ela=(aci,aci) dirsek=(±1,±1) aysol/aysag=(x,y) topuk acisi, diz, bas=(aci), yaw, yon, I"""
-    D=KADRO[ad]; b=D.get('boy',1.); sis=D.get('sis',1.); c=k.c; eski,ks=k.kal,k.sade; k.kal=1.0; k.sade=s<.75; c.save(); c.translate(x,y); yon=P.get('yon',1); c.scale(s*yon,s); T,TG,TG2=D['ten']
+    D=KADRO[ad]; ONL,ONLG=D.get('palto',(_ONL,_ONLG)); b=D.get('boy',1.); sis=D.get('sis',1.); c=k.c; eski,ks=k.kal,k.sade; k.kal=1.0; k.sade=s<.75; c.save(); c.translate(x,y); yon=P.get('yon',1); c.scale(s*yon,s); T,TG,TG2=D['ten']
     kx,ky=P.get('kalca',(0,0)); BC=430*b; K=np.float64((kx,-BC+ky-20)); eg=math.radians(P.get('egim',0)); GV=330*b; O=K+np.float64((math.sin(eg)*GV,-math.cos(eg)*GV)); ust=D['ust']; pn=D['pant']; pg=koyu(pn,.62)
     # bacaklar (uzun etekte yalniz etegin altindan gorunur)
     uzn=ust in('tunik','kurk') and D.get('uzunluk') and not P.get('etekb'); uzn and (c.save(),c.clipRect(skia.Rect(-900,float(K[1]+270*b),900,400)))
@@ -229,7 +238,7 @@ def insan(k,ad,x,y,s,P,on=None):
     # boyun, bas
     bs=.305*D.get('basb',1.)*(b**.35); ba=P.get('bas',0)+math.degrees(eg)*.35; N=G(0,318); NN=[G(-34 if not D.get('kadin') else -24,300),G(-32 if not D.get('kadin') else -22,350),G(32 if not D.get('kadin') else 22,350),G(34 if not D.get('kadin') else 24,300),G(0,276)]; k.dol(NN,TG2); k.cizgi([NN[0],NN[1]],10,.6,.6); k.cizgi([NN[3],NN[2]],10,.6,.6)
     if ust in('onluk','yelek'): [ (k.dol([G(a*4,300),G(a*40,344),G(a*54,312),G(a*34,268)],'#ffffff' if a<0 else '#cfdcea',ham=True),k.cizgi([(*G(a*4,300),1),(*G(a*40,344),1),(*G(a*54,312),1),(*G(a*34,268),1),(*G(a*4,300),1)],8,.8,.8)) for a in(-1,1)]
-    c.save(); c.translate(float(N[0]),float(N[1])); c.rotate(ba); c.translate(0,-22); c.scale(bs,bs); c.translate(-562,-1075); ky_=k.kal; k.kal=1.6; sac_arka(k,D); bas(k,D,P.get('I',{}),P.get('yaw',0)); D.get('sapka') and sapka(k,D['sapka'],P.get('yaw',0),P); k.kal=ky_; c.restore()
+    c.save(); c.translate(float(N[0]),float(N[1])); c.rotate(ba); c.translate(0,-22); c.scale(bs*(1.22 if D.get('ufak') else 1),bs*(.90 if D.get('ufak') else 1)); c.translate(-562,-1075); ky_=k.kal; k.kal=1.6; sac_arka(k,D); bas(k,D,P.get('I',{}),P.get('yaw',0)); D.get('sapka') and sapka(k,D['sapka'],P.get('yaw',0),P); k.kal=ky_; c.restore()
     for i in(0,1):
         if on_[i]:
             u=kol(i); 
