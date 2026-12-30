@@ -89,8 +89,8 @@ Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış ku
 - Kasım: heykel, evcil köpek, çanak çömlek, ekmek, Göbeklitepe, tarım, evcilleştirilen sürü, Çatalhöyük, ayna, dokuma kumaş, metal (bakır), sulama kanalı, tekerlek, şehir, yazı, tunç, para (ağırlık), piramit, papirüs, takvim (Mısır yılbaşı), ip (Neandertal), bira, kütük kayık, dişe delik (9.000 yıl), şarap, peynir, yelken, mumya (Chinchorro), altın (Varna), at binme, saban, cam boncuk, okul, makyaj
 - Kasım hayvanlar: güvercin taş yer, ahtapot, baykuş, kurbağa, zürafa, arı kovanı, kedi düşüşü, deve hörgücü, yunus uykusu, su ayısı, bal, wombat, flamingo, denizatı
 
-## Facebook'ta yapılanlar (1-9. gün)
-- Edison ve Swan, ataların dişleri, Fatih'in karadan gemileri, Truva atı, Pelusium kedileri, Mezopotamya yemeği, Zanzibar 1896, Lidya sikkesi, Kamikaze, Meucci ve telefon, Viking baskını (Lindisfarne), Göbeklitepe, Roma'nın çöküşü (476), Arap rakamları, Halkın Haçlı Seferi, Marconi ve Tesla, Rum ateşi, Farnsworth televizyon
+## Facebook'ta yapılanlar (1-12. gün)
+- Edison ve Swan, ataların dişleri, Fatih'in karadan gemileri, Truva atı, Pelusium kedileri, Mezopotamya yemeği, Zanzibar 1896, Lidya sikkesi, Kamikaze, Meucci ve telefon, Viking baskını (Lindisfarne), Göbeklitepe, Roma'nın çöküşü (476), Arap rakamları, Halkın Haçlı Seferi, Marconi ve Tesla, Rum ateşi, Farnsworth televizyon, Hannibal'ın filleri ve Alpler (12. gün), dikiş makinesi Thimonnier/Howe/Singer (12. gün)
 
 ## Birden çok kez yapılmış olanlar (bir daha ASLA)
 - köpek (1 Kas, 18 Ara, 27 Ara uzun video, 30 Ara deneme iptal), Göbeklitepe, Çatalhöyük, tekerlek, papirüs, piramit, okul, kütük kayık, para, ayna, gözlük, flüt

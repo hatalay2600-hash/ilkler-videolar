@@ -27,6 +27,24 @@ KADRO=dict(
  uykucu=dict(sac='kisa',srenk='#5a3218',isik='#b87a45',sapka='gece',pabuc='#c9462c',biyik=1,ust='tunik',uzunluk=1,renk=('#fffaf0','#c9d3e6'),pant='#000000',ten=('#f9cfae','#e09a78','#bb6e55'),sis=1.1),
  huysuz=dict(pabuc='#5b8fd6',sac='kel',srenk='#8f4a22',isik='#d08a4a',sakal=1,ust='tunik',uzunluk=1,renk=('#ffd9d0','#d99a8e'),pant='#000000',ten=('#f6c39a','#d98d66','#b5654a'),sis=1.2),
  genc27=dict(sac='kabarik',srenk='#2a1c18',isik='#7a5a45',genc=1,ust='kazak',kravat=None,pant='#4d5b78',ten=('#fbd0ae','#e39c78','#c0705a')),
+ kart1=dict(sac='kivir',srenk='#1c1218',isik='#5b6b98',sakal=1,sapka='migfer',ust='tunik',renk=('#b8322a','#7d1f1a'),pant='#000000',ten=('#f2bd94','#d58a62','#ad6047'),sis=1.08),
+ kart2=dict(sac='kisa',srenk='#3a2418',isik='#7a5a45',sapka='migfer',genc=1,ust='tunik',renk=('#e8dcc0','#b5a680'),pant='#000000',ten=('#f6c39a','#d98d66','#b5654a')),
+ kart3=dict(sac='kivir',srenk='#4a2a18',isik='#a8693a',biyik=1,sapka='migfer',ust='tunik',renk=('#2f6f8a','#1c4a5e'),pant='#000000',ten=('#f2bd94','#d58a62','#ad6047'),sis=1.12),
+ kart4=dict(sac='uzun',srenk='#2a1a14',isik='#7a5a45',sakal=2,ust='kurk',renk=('#9a6a3e','#6b4526'),pant='#000000',ten=('#f2bd94','#d58a62','#ad6047'),sis=1.1),
+ hannibal=dict(sac='kivir',srenk='#120d14',isik='#4b5b88',sakal=1,sapka='migfer',ust='tunik',renk=('#7d1f3a','#4f0f22'),pant='#000000',ten=('#f2bd94','#d58a62','#ad6047'),sis=1.14),
+ roma1=dict(sac='kisa',srenk='#3a2418',isik='#7a5a45',sapka='migfer',ust='tunik',renk=('#c9281e','#8a1a14'),pant='#000000',ten=('#f6c39a','#d98d66','#b5654a'),sis=1.1),
+ roma2=dict(sac='kivir',srenk='#5a3218',isik='#b87a45',biyik=1,sapka='migfer',ust='tunik',renk=('#c9281e','#8a1a14'),pant='#000000',ten=('#f2bd94','#d58a62','#ad6047')),
+ dagli=dict(sac='uzun',srenk='#8a4b22',isik='#d08a4a',sakal=2,ust='kurk',renk=('#6f5a3e','#4a3a26'),pant='#000000',ten=('#f6c39a','#d98d66','#b5654a'),sis=1.12),
+ bilimci=dict(sac='topuz',srenk='#2a1a14',isik='#8a5a3a',kadin=1,gozluk=1,ust='onluk',kravat='#7d1f3a',pant='#3b4358',ten=('#fbd0b2','#e6a07e','#c4735c')),
+ thimo=dict(sac='yatik',srenk='#3a2418',isik='#7a5a45',biyik=1,ust='yelek',kravat='#1c1218',pant='#4a3a2c',ten=('#f6c39a','#d98d66','#b5654a'),sis=1.06),
+ howe=dict(sac='kabarik',srenk='#2a1c18',isik='#7a5a45',biyik=1,ust='yelek',kravat='#2b5fa8',pant='#3b4358',ten=('#f2bd94','#d58a62','#ad6047')),
+ singer=dict(sac='yatik',srenk='#5a3218',isik='#b87a45',sakal=2,sapka='silindir',ust='yelek',kravat='#c9281e',pant='#1c1820',ten=('#f9cfae','#e09a78','#bb6e55'),sis=1.15),
+ terzi1=dict(sac='bere',srenk='#2a1c18',isik='#6b5548',sakal=1,ust='tulum',kravat=None,pant='#5a4a3c',ten=('#f2bd94','#d58a62','#ad6047'),sis=1.1),
+ terzi2=dict(sac='kel',srenk='#8a4b22',isik='#d08a4a',biyik=1,ust='yelek',kravat='#3a3a44',pant='#5a4a3c',ten=('#f9cfae','#e09a78','#bb6e55'),sis=1.16),
+ terzi3=dict(sac='kasket',srenk='#4a2a18',isik='#a8693a',ust='kazak',kravat=None,pant='#3b4358',ten=('#f6c39a','#d98d66','#b5654a')),
+ dikisci=dict(sac='topuz',srenk='#5a3218',isik='#b87a45',kadin=1,ust='tunik',uzunluk=1,renk=('#4a5a7a','#2f3b52'),pant='#000000',ten=('#fbd0b2','#e6a07e','#c4735c')),
+ dikisci2=dict(sac='orgu',srenk='#a34a1e',isik='#ef9a52',kadin=1,ust='tunik',uzunluk=1,renk=('#7d3a4a','#552432'),pant='#000000',ten=('#fbd0b2','#e6a07e','#c4735c')),
+ hakim=dict(sac='kel',srenk='#b9b4aa',isik='#ffffff',sakal=1,gozluk=1,ust='tunik',uzunluk=1,renk=('#1c1820','#0e0c12'),pant='#000000',ten=('#f9cfae','#e09a78','#bb6e55'),sis=1.15),
  gazali=dict(sac='kisa',srenk='#1a1216',isik='#4a4258',sakal=1,biyik=1,sapka='sarik',taylasan=1,ust='tunik',uzunluk=1,uzunkol=1,cubbe='#efe3c2',kusak='#efe3c2',renk=('#2f4a86','#1d2f5a'),pabuc='#6b3a1c',pant='#2a2440',ten=('#f2bd94','#d58a62','#ad6047'),sis=1.06),
  okcu=dict(sac='kisa',srenk='#5a3218',isik='#b87a45',sapka='bork',biyik=1,ust='tunik',uzunkol=1,kusak='#c9281e',renk=('#d99a2b','#9a6418'),pabuc='#4a2a1c',pant='#5a3a2a',ten=(TEN,TENG,TENG2)),
  jonathan=dict(sac='yatik',srenk='#5a3a24',isik='#b07a4a',genc=1,ust='onluk',renk=('#6b4a34','#432c1e'),kravat='#2b2b3a',pant='#3a3a48',ten=('#fbd0ae','#e39c78','#c0705a')),
@@ -209,6 +227,14 @@ def sapka(k,tip,yaw,P,D={}):
         A=[(330,610),(340,470),(420,320),(540,190),(620,180),(720,320),(792,470),(800,610),(560,560)]; k.dol(A,D.get('borkr',('#a8324a','#74203a'))[0]); k.kes(A); k.dol([(640,160),(840,300),(840,640),(700,600)],D.get('borkr',('#a8324a','#74203a'))[1]); [k.cizgi([(570,190),(x,590)],8,.2,.5) for x in(440,560,680)]; k.bit(); k.cizgi(A,16,kapali=True); V=[(296,600),(330,552),(430,536),(560,520),(690,536),(796,552),(832,600),(820,672),(700,628),(560,612),(424,628),(308,672)]; k.dol(V,'#7a5533'); [k.cizgi([(x,556+abs(x-560)*.1),(x+10,618+abs(x-560)*.1)],8,.8,.1,c='#c9a06a') for x in range(330,820,34)]; k.cizgi(V,14,kapali=True)
     elif tip=='gece':
         w=P.get('sallan',0)*40; A=[(326,640),(330,480),(430,370),(570,300),(760,250),(930,330+w),(990,470+w),(900,440+w),(800,470),(806,640),(560,560)]; k.dol(A,'#5b8fd6'); k.kes(A); [k.dol([(x,200),(x+50,200),(x+130,700),(x+70,700)],'#ffffff',ham=True) for x in range(240,960,140)]; k.dol([(700,240),(1000,300),(1000,700),(740,640)],'#2b4f8f',.35); k.bit(); k.cizgi(A,16,kapali=True); c.drawCircle(975,495+w,46,k.boya(k.mur)); c.drawCircle(975,495+w,34,k.boya('#ffe03a')); V=[(306,600),(560,540),(822,600),(824,676),(560,612),(306,676)]; k.dol(V,'#ffffff'); k.cizgi(V,14,kapali=True)
+    elif tip=='migfer':
+        A=[(300,650),(306,480),(390,350),(560,300),(730,350),(814,480),(820,650),(760,600),(560,560),(360,600)]; k.dol(A,'#d6a640'); k.kes(A); k.dol([(640,300),(860,420),(860,680),(700,600)],'#9a6a22'); k.nokta((300,300,820,650),14,lambda x,y:.25,'#7a4f18',.8); k.bit(); k.cizgi(A,17,kapali=True)
+        V=[(292,610),(560,540),(828,610),(830,668),(560,604),(290,668)]; k.dol(V,'#b5852e'); k.cizgi(V,14,kapali=True)
+        for a in(-1,1): Y=[(560+a*250,640),(560+a*262,820),(560+a*190,880),(560+a*170,700)]; k.dol(Y,'#c9963a'); k.cizgi(Y,13,kapali=True)
+        T=[(470,330),(500,170),(560,120),(660,150),(720,250),(650,320)]; k.dol(T,P.get('tuy','#c9281e')); k.cizgi(T,14,kapali=True); [k.cizgi([(520+i*40,300),(560+i*30,170)],7,.6,.6) for i in range(4)]
+    elif tip=='silindir':
+        A=[(330,600),(350,120),(774,120),(794,600)]; k.dol(A,'#1c1820'); k.kes(A); k.dol([(640,100),(820,100),(820,620),(680,620)],'#0e0c12'); k.bit(); k.cizgi(A+[A[0]],16,.9,.9,ham=True); R_=[(338,470),(786,470),(790,540),(334,540)]; k.dol(R_,'#7d1f3a',ham=True); k.cizgi(R_+[R_[0]],12,.9,.9,ham=True)
+        V=[(230,600),(560,560),(894,600),(880,660),(560,620),(244,660)]; k.dol(V,'#1c1820'); k.cizgi(V,15,kapali=True)
 def insan(k,ad,x,y,s,P,on=None):
     """P: kalca(dx,dy) egim(derece) sol/sag=(x,y) el hedefi (omuz ortasina gore), elt=(tip,tip) ela=(aci,aci) dirsek=(±1,±1) aysol/aysag=(x,y) topuk acisi, diz, bas=(aci), yaw, yon, I"""
     D=KADRO[ad]; ONL,ONLG=D.get('palto') or (D['renk'] if D['ust']=='onluk' and 'renk' in D else (_ONL,_ONLG)); b=D.get('boy',1.); sis=D.get('sis',1.); c=k.c; eski,ks=k.kal,k.sade; k.kal=1.0; k.sade=s<.75; c.save(); c.translate(x,y); yon=P.get('yon',1); c.scale(s*yon,s); T,TG,TG2=D['ten']

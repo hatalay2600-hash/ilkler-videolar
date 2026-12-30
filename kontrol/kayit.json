@@ -726,5 +726,467 @@
   "metin": "Biscuit, look! A big farm! Hi friends, it's Halit. Today Leo and Biscuit are visiting a farm, and every animal here has its own song. But who took Biscuit's red ball? Hello, farm! Hello, sun! Moo, baa, oink! Let's have fun! Who lives here? Come and see! Sing your song with Leo and me! Moo! Hello, Leo! I am a cow. Hello, cow! What do you do? I eat green grass all day long, and I give you milk! Moo, moo, munch and chew, Fresh white milk for me and you! Grass is green and sky is blue, Moo means hello, I love you! Biscuit, your ball is not here. Buk-buk! I am a hen. Look, I laid an egg! Wow! And who are they? My baby chicks! Peep, peep, peep! Cluck, cluck, one, two, three, Little chicks, come follow me! Four, five, six, run around, Peep, peep, peep, the happy sound! Is your ball in the hen house, Biscuit? No! Quack, quack! I am a duck. I live by the pond. Can you swim, duck? Yes! My feet are like paddles. Watch me! Quack, quack, paddle and swim, Splashing water, jump right in! Biscuit, the ball is not in the pond. Come on! Baa! I am a sheep. Touch my soft wool! So fluffy! Like a cloud! My wool can make a warm sweater for you. Baa, baa, fluffy and white, Warm and cozy every night! Oink, oink! I am a pig, and I love mud! Mud? Why, pig? Pigs can't sweat like you. The mud keeps me cool! Splish, splash, roll around, Muddy fun all over the ground! Come on, Biscuit! Jump in! Oh no, Biscuit! You are all muddy! Neigh! I am a horse. I can run very fast! Can I ride with you? Hop on! And here is a secret. I can sleep standing up! Clip, clop, trot along, Gallop, gallop, sing our song! Up the hill and down we go, Riding fast and riding slow! Thank you, farm friends! Let's dance! Moo, buk-buk, baa, oink, neigh! We love the farm, hooray, hooray! Clap your hands and stomp your feet, Farm friends dancing, what a treat! Spin around and jump up high, Farm friends dancing, touch the sky! But wait... where is Biscuit's ball? Here it is! Baa! I am the little lamb. I was playing with it! A little lamb! Biscuit, you have a new friend! Bye bye, farm! Bye bye, Leo! Bye bye, Biscuit! What a happy day on the farm. Which animal was your favorite, friends? See you next time.",
   "halit": "yok",
   "halit_neden": "Leo kanalı: köşe Halit yok (KURALLAR), sesi açılış ve kapanışta"
+ },
+ {
+  "kanal": "facebook",
+  "tarih": "2026-12-31",
+  "baslik": "Hannibal'ın Filleri Alpleri Nasıl Aştı",
+  "sure": 54.8,
+  "kalip": "C",
+  "bitis": "yorum",
+  "metin": "Milattan önce 218. Kartacalı Hannibal, otuz yedi savaş filiyle Alpleri tırmanıyor. Roma saldırıyı denizden bekliyor, dağdan gelecek bir ordu kimsenin aklında yok. Peki bu dağı en sağlam kim geçti? Yol dar ve buzlu. Yukarıdan dağlılar kaya yuvarlıyor. Atlar kayıp uçuruma düşüyor. Askerler geceyi karın içinde, ateş başında geçiriyor. İnişte dev bir kaya yolu kapatıyor. Anlatılana göre kayayı ateşle ısıtıp üstüne sirke döküyorlar, çatlayınca kırıp yol açıyorlar. On beş günde İtalya'ya iniyorlar, ama ordunun neredeyse yarısı yolda kalmış. 2026 yazında bilim insanları hesap yaptı. Askerler vücut yağının beşte birine yakınını yakmış. Filler ise çok azını. Dağı en rahat onlar geçmiş, çoğu sağ inmiş. Ben olsam fillerin arkasından yürürdüm.",
+  "usta": {
+   "mekan": "imza çizgi roman: karlı Alpler, liman, buzlu uçurum yolu, gece kampı, dev kaya, İtalya ovası, laboratuvar, gerçek kıyı verisiyle harita",
+   "kisi": "Kartacalı askerler miğferli ve mızraklı, savaş filleri yürüyor, dağlılar kaya itiyor, Romalı nöbetçiler; hepsi sahnenin içinde iş yaparken",
+   "esya": "filler, mızrak, kaya, ateş, sirke testisi, kazma, yağ göstergesi",
+   "cekim": "dron (kol), geniş (liman, ova), yakın (kaya, ateş), tam ekran harita",
+   "kadraj": "Halit sol alt köşede halkasız, ana olay x>380 ya da y<1250",
+   "bilgi": "218 MÖ, 37 fil, 15 gün, 46.000 → 26.000 (Polybius), Temmuz 2026 enerji çalışması (askerler yağın beşte biri, fillerin çoğu sağ)"
+  },
+  "sahneler": [
+   {
+    "cumle": "Milattan önce 218, Hannibal filleriyle Alpleri tırmanıyor",
+    "olay": "dron açısından karlı Alplerde zikzak yolda asker ve fil kolu yürüyor",
+    "arka": "alp",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Kartacalı Hannibal otuz yedi savaş filiyle",
+    "olay": "Hannibal büyük filin sırtında yolu gösteriyor, askerler yanından yürüyor",
+    "arka": "alp",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Roma saldırıyı denizden bekliyor",
+    "olay": "Romalı nöbetçiler limanda mızraklarıyla denize bakıyor, biri gemileri gösteriyor",
+    "arka": "liman",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Dağdan ordu kimsenin aklında yok",
+    "olay": "bir nöbetçi mızrağına yaslanıp esniyor, öteki denizi izliyor, arkada dağlar",
+    "arka": "liman",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Bu dağı en sağlam kim geçti?",
+    "olay": "bir asker ve bir fil önlerindeki dağı süzüyor",
+    "arka": "boga",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Yol dar ve buzlu",
+    "olay": "askerler buzlu dar yolda kayarak birbirine tutunup ilerliyor",
+    "arka": "buz",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Dağlılar kaya yuvarlıyor",
+    "olay": "dağlılar kayalığın tepesinden kaya itiyor, kayalar askerlerin üstüne düşüyor",
+    "arka": "buz",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Atlar kayıp uçuruma düşüyor",
+    "olay": "at buzda kayıp uçuruma düşüyor, asker ipini çekiyor",
+    "arka": "buz2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Geceyi karda ateş başında geçiriyorlar",
+    "olay": "gece karda askerler ateşin başında ellerini ısıtıyor, geride fil",
+    "arka": "gece",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Dev bir kaya yolu kapatıyor",
+    "olay": "iki asker yolu kapatan dev kayanın önünde şaşırıp ellerini kaldırıyor",
+    "arka": "kaya",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Kayayı ateşle ısıtıp sirke döküyorlar",
+    "olay": "kayanın dibinde ateş yanıyor, asker testiden sirke döküyor, buhar çıkıyor",
+    "arka": "kaya2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Çatlayınca kırıp yol açıyorlar",
+    "olay": "iki asker kazmayla çatlayan kayayı kırıyor",
+    "arka": "kaya2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "On beş günde İtalya'ya iniyorlar",
+    "olay": "ordu ve filler yeşil İtalya ovasına iniyor",
+    "arka": "ova",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Ordunun yarısı yolda kalmış",
+    "olay": "tam ekran gerçek harita: Kartagena'dan Alplere kırmızı yol çiziliyor, 46.000'den 26.000'e",
+    "arka": "harita",
+    "kisi": "yok"
+   },
+   {
+    "cumle": "2026'da bilim insanları hesap yaptı",
+    "olay": "laboratuvarda kadın bilim insanı ekranı gösteriyor, yanında fil maketi",
+    "arka": "lab",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Askerler yağının beşte birini yakmış",
+    "olay": "üşüyen asker uçurum kenarında titriyor, yağ göstergesi yüzde yirmi düşüyor",
+    "arka": "buz3",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Filler çok azını, çoğu sağ inmiş",
+    "olay": "filler ovaya yürüyor, gösterge yüzde dört",
+    "arka": "ova2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Ben fillerin arkasından yürürdüm",
+    "olay": "asker fillerin arkasında rüzgârdan korunarak yürüyor",
+    "arka": "boga3",
+    "kisi": "boydan"
+   }
+  ]
+ },
+ {
+  "kanal": "facebook-en",
+  "tarih": "2026-12-31",
+  "baslik": "How Hannibal's Elephants Crossed the Alps",
+  "sure": 55.7,
+  "kalip": "C",
+  "bitis": "yorum",
+  "metin": "218 BC. Hannibal of Carthage is climbing the Alps with thirty-seven war elephants. Rome expects an attack from the sea. Nobody imagines an army coming over the mountains. So who crossed these mountains best? The path is narrow and icy. Mountain tribes roll rocks down from above. Horses slip and fall off the cliffs. Soldiers spend the night in the snow, around their fires. On the way down, a huge boulder blocks the road. The story goes, they heat it with fire, pour vinegar on it, and when it cracks, they smash through. In fifteen days they reach Italy, but almost half the army is lost on the way. In the summer of 2026, scientists ran the numbers. The soldiers burned nearly a fifth of their body fat. The elephants burned very little. They had the easiest crossing, and most of them made it. If I were there, I'd walk right behind the elephants.",
+  "usta": {
+   "mekan": "imza çizgi roman: karlı Alpler, liman, buzlu uçurum yolu, gece kampı, dev kaya, İtalya ovası, laboratuvar, gerçek kıyı verisiyle harita",
+   "kisi": "Kartacalı askerler miğferli ve mızraklı, savaş filleri yürüyor, dağlılar kaya itiyor, Romalı nöbetçiler; hepsi sahnenin içinde iş yaparken",
+   "esya": "filler, mızrak, kaya, ateş, sirke testisi, kazma, yağ göstergesi",
+   "cekim": "dron (kol), geniş (liman, ova), yakın (kaya, ateş), tam ekran harita",
+   "kadraj": "Halit sol alt köşede halkasız, ana olay x>380 ya da y<1250",
+   "bilgi": "218 MÖ, 37 fil, 15 gün, 46.000 → 26.000 (Polybius), Temmuz 2026 enerji çalışması (askerler yağın beşte biri, fillerin çoğu sağ)"
+  },
+  "sahneler": [
+   {
+    "cumle": "Milattan önce 218, Hannibal filleriyle Alpleri tırmanıyor",
+    "olay": "dron açısından karlı Alplerde zikzak yolda asker ve fil kolu yürüyor",
+    "arka": "alp",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Kartacalı Hannibal otuz yedi savaş filiyle",
+    "olay": "Hannibal büyük filin sırtında yolu gösteriyor, askerler yanından yürüyor",
+    "arka": "alp",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Roma saldırıyı denizden bekliyor",
+    "olay": "Romalı nöbetçiler limanda mızraklarıyla denize bakıyor, biri gemileri gösteriyor",
+    "arka": "liman",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Dağdan ordu kimsenin aklında yok",
+    "olay": "bir nöbetçi mızrağına yaslanıp esniyor, öteki denizi izliyor, arkada dağlar",
+    "arka": "liman",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Bu dağı en sağlam kim geçti?",
+    "olay": "bir asker ve bir fil önlerindeki dağı süzüyor",
+    "arka": "boga",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Yol dar ve buzlu",
+    "olay": "askerler buzlu dar yolda kayarak birbirine tutunup ilerliyor",
+    "arka": "buz",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Dağlılar kaya yuvarlıyor",
+    "olay": "dağlılar kayalığın tepesinden kaya itiyor, kayalar askerlerin üstüne düşüyor",
+    "arka": "buz",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Atlar kayıp uçuruma düşüyor",
+    "olay": "at buzda kayıp uçuruma düşüyor, asker ipini çekiyor",
+    "arka": "buz2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Geceyi karda ateş başında geçiriyorlar",
+    "olay": "gece karda askerler ateşin başında ellerini ısıtıyor, geride fil",
+    "arka": "gece",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Dev bir kaya yolu kapatıyor",
+    "olay": "iki asker yolu kapatan dev kayanın önünde şaşırıp ellerini kaldırıyor",
+    "arka": "kaya",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Kayayı ateşle ısıtıp sirke döküyorlar",
+    "olay": "kayanın dibinde ateş yanıyor, asker testiden sirke döküyor, buhar çıkıyor",
+    "arka": "kaya2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Çatlayınca kırıp yol açıyorlar",
+    "olay": "iki asker kazmayla çatlayan kayayı kırıyor",
+    "arka": "kaya2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "On beş günde İtalya'ya iniyorlar",
+    "olay": "ordu ve filler yeşil İtalya ovasına iniyor",
+    "arka": "ova",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Ordunun yarısı yolda kalmış",
+    "olay": "tam ekran gerçek harita: Kartagena'dan Alplere kırmızı yol çiziliyor, 46.000'den 26.000'e",
+    "arka": "harita",
+    "kisi": "yok"
+   },
+   {
+    "cumle": "2026'da bilim insanları hesap yaptı",
+    "olay": "laboratuvarda kadın bilim insanı ekranı gösteriyor, yanında fil maketi",
+    "arka": "lab",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Askerler yağının beşte birini yakmış",
+    "olay": "üşüyen asker uçurum kenarında titriyor, yağ göstergesi yüzde yirmi düşüyor",
+    "arka": "buz3",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Filler çok azını, çoğu sağ inmiş",
+    "olay": "filler ovaya yürüyor, gösterge yüzde dört",
+    "arka": "ova2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Ben fillerin arkasından yürürdüm",
+    "olay": "asker fillerin arkasında rüzgârdan korunarak yürüyor",
+    "arka": "boga3",
+    "kisi": "boydan"
+   }
+  ]
+ },
+ {
+  "kanal": "facebook",
+  "tarih": "2026-12-31",
+  "baslik": "Dikiş Makinesinin Parası Kime Gitti",
+  "sure": 38.0,
+  "kalip": "D",
+  "bitis": "soru",
+  "metin": "1831, Paris. Seksen dikiş makinesi Fransız ordusuna üniforma dikiyor. Bir gün öfkeli terziler atölyeyi basıyor, makinelerin hepsini kırıyor. Peki sonunda bu makine yüzünden kim kime para ödedi? 1846'da Amerika'da Elias Howe makinesinin patentini alıyor. Ama kimse satın almıyor. Şansını İngiltere'de deniyor, eli boş dönüyor. Döndüğünde her yerde Isaac Singer'ın makineleri satılıyor, içinde de Howe'un dikiş yöntemi var. Howe dava açıyor ve 1854'te kazanıyor. Yani makineyi Singer satıyor, parasının bir kısmını Howe'a ödüyor. Bence ilk alkışı Paris'te makineleri kırılan Thimonnier hak ediyor. Sence makinenin üstüne kimin adı yazılmalı?",
+  "usta": {
+   "mekan": "imza çizgi roman: 1831 Paris atölyesi, Boston dükkânı, gemi, New York sokağı ve Singer vitrini, mahkeme, fabrika",
+   "kisi": "1830-1850 kıyafetli terziler, dikişçi kadınlar, Howe, silindir şapkalı Singer, hâkim; hepsi iş yaparken",
+   "esya": "Thimonnier makinesi, Singer makinesi, patent belgesi, çekiç, meşale, para kesesi, paralar",
+   "cekim": "geniş (atölye, sokak), yakın (vitrin, dikiş), mahkeme, fabrika bandı",
+   "kadraj": "Halit sol alt köşede halkasız, ana olay x>380",
+   "bilgi": "1831 80 makine kırıldı, 1846 patent, 1854 dava, her makineden pay (BL, Smithsonian, Encyclopedia.com)"
+  },
+  "sahneler": [
+   {
+    "cumle": "1831 Paris, makineler üniforma dikiyor",
+    "olay": "atölyede işçiler dikiş makinelerinde mavi üniforma dikiyor",
+    "arka": "atolye",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Öfkeli terziler atölyeyi basıyor",
+    "olay": "meşaleli ve çekiçli terziler atölyeye yürüyor",
+    "arka": "atolye",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Makinelerin hepsini kırıyorlar",
+    "olay": "terziler çekiçle makineleri parçalıyor, parçalar uçuşuyor",
+    "arka": "atolye2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Kim kime para ödedi?",
+    "olay": "Howe ve Singer karşı karşıya, aralarında paralar dönüyor",
+    "arka": "isin",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "1846'da Howe patent alıyor",
+    "olay": "Howe dükkânında patent belgesini kaldırıyor, yanında makinesi",
+    "arka": "dukkan",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Kimse satın almıyor",
+    "olay": "Howe makineyi tanıtıyor, müşteriler başlarını sallayıp geçiyor",
+    "arka": "dukkan",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "İngiltere'de deniyor, eli boş dönüyor",
+    "olay": "Howe gemide bavuluyla üzgün bekliyor",
+    "arka": "gemi",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Her yerde Singer'ın makineleri",
+    "olay": "Singer dükkânının önünde bir kadın satın aldığı makineyi kucağında taşıyor, öteki kadın satıcıya para uzatıyor",
+    "arka": "sokak",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "İçinde Howe'un dikişi var",
+    "olay": "Howe vitrindeki makineyi işaret ediyor, büyüteçte dikiş görünüyor",
+    "arka": "sokak",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Howe dava açıyor, 1854'te kazanıyor",
+    "olay": "mahkemede hâkim tokmağı vuruyor, Howe ve Singer karşısında",
+    "arka": "mahkeme",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Singer satıyor, Howe'a ödüyor",
+    "olay": "Singer vitrininde Singer para kesesini Howe'a uzatıyor",
+    "arka": "vitrin",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Parasının bir kısmını Howe'a ödüyor",
+    "olay": "fabrikada bantta makineler geçiyor, her birinden Howe'un kutusuna para düşüyor",
+    "arka": "fabrika",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "İlk alkışı Thimonnier hak ediyor",
+    "olay": "Thimonnier kırık makinelerin arasında kalan makinesinin başında, kadınlar alkışlıyor",
+    "arka": "atolye3",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Makinenin üstüne kimin adı yazılmalı?",
+    "olay": "üç mucit yan yana, ortadaki makinenin ad plakası boş",
+    "arka": "isin2",
+    "kisi": "boydan"
+   }
+  ],
+  "hassas_aciklama": "tarih anlatısı: 1854 patent davası ve ödenen paylar, kimseye tavsiye yok"
+ },
+ {
+  "kanal": "facebook-en",
+  "tarih": "2026-12-31",
+  "baslik": "Singer's Machine, Howe's Stitch",
+  "sure": 39.1,
+  "kalip": "D",
+  "bitis": "soru",
+  "metin": "1831, Paris. Eighty sewing machines are stitching uniforms for the French army. One day, angry tailors storm the workshop and smash every machine. So in the end, who paid whom because of this machine? In 1846, in America, Elias Howe patents his machine. But nobody buys it. He tries his luck in England and comes back empty-handed. When he returns, Isaac Singer's machines are selling everywhere, and inside them is Howe's stitch. Howe sues, and in 1854, he wins. So Singer sells the machines, and pays part of the money to Howe. I think the first applause belongs to Thimonnier, whose machines were smashed in Paris. Whose name do you think should go on the machine?",
+  "usta": {
+   "mekan": "imza çizgi roman: 1831 Paris atölyesi, Boston dükkânı, gemi, New York sokağı ve Singer vitrini, mahkeme, fabrika",
+   "kisi": "1830-1850 kıyafetli terziler, dikişçi kadınlar, Howe, silindir şapkalı Singer, hâkim; hepsi iş yaparken",
+   "esya": "Thimonnier makinesi, Singer makinesi, patent belgesi, çekiç, meşale, para kesesi, paralar",
+   "cekim": "geniş (atölye, sokak), yakın (vitrin, dikiş), mahkeme, fabrika bandı",
+   "kadraj": "Halit sol alt köşede halkasız, ana olay x>380",
+   "bilgi": "1831 80 makine kırıldı, 1846 patent, 1854 dava, her makineden pay (BL, Smithsonian, Encyclopedia.com)"
+  },
+  "sahneler": [
+   {
+    "cumle": "1831 Paris, makineler üniforma dikiyor",
+    "olay": "atölyede işçiler dikiş makinelerinde mavi üniforma dikiyor",
+    "arka": "atolye",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Öfkeli terziler atölyeyi basıyor",
+    "olay": "meşaleli ve çekiçli terziler atölyeye yürüyor",
+    "arka": "atolye",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Makinelerin hepsini kırıyorlar",
+    "olay": "terziler çekiçle makineleri parçalıyor, parçalar uçuşuyor",
+    "arka": "atolye2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Kim kime para ödedi?",
+    "olay": "Howe ve Singer karşı karşıya, aralarında paralar dönüyor",
+    "arka": "isin",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "1846'da Howe patent alıyor",
+    "olay": "Howe dükkânında patent belgesini kaldırıyor, yanında makinesi",
+    "arka": "dukkan",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Kimse satın almıyor",
+    "olay": "Howe makineyi tanıtıyor, müşteriler başlarını sallayıp geçiyor",
+    "arka": "dukkan",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "İngiltere'de deniyor, eli boş dönüyor",
+    "olay": "Howe gemide bavuluyla üzgün bekliyor",
+    "arka": "gemi",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Her yerde Singer'ın makineleri",
+    "olay": "Singer dükkânının önünde bir kadın satın aldığı makineyi kucağında taşıyor, öteki kadın satıcıya para uzatıyor",
+    "arka": "sokak",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "İçinde Howe'un dikişi var",
+    "olay": "Howe vitrindeki makineyi işaret ediyor, büyüteçte dikiş görünüyor",
+    "arka": "sokak",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Howe dava açıyor, 1854'te kazanıyor",
+    "olay": "mahkemede hâkim tokmağı vuruyor, Howe ve Singer karşısında",
+    "arka": "mahkeme",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Singer satıyor, Howe'a ödüyor",
+    "olay": "Singer vitrininde Singer para kesesini Howe'a uzatıyor",
+    "arka": "vitrin",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Parasının bir kısmını Howe'a ödüyor",
+    "olay": "fabrikada bantta makineler geçiyor, her birinden Howe'un kutusuna para düşüyor",
+    "arka": "fabrika",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "İlk alkışı Thimonnier hak ediyor",
+    "olay": "Thimonnier kırık makinelerin arasında kalan makinesinin başında, kadınlar alkışlıyor",
+    "arka": "atolye3",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Makinenin üstüne kimin adı yazılmalı?",
+    "olay": "üç mucit yan yana, ortadaki makinenin ad plakası boş",
+    "arka": "isin2",
+    "kisi": "boydan"
+   }
+  ],
+  "hassas_aciklama": "tarih anlatısı: 1854 patent davası ve ödenen paylar, kimseye tavsiye yok"
  }
 ]
