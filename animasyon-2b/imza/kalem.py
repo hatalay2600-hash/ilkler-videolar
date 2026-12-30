@@ -1,6 +1,7 @@
 """Sifirdan 2B cizgi roman kalemi: egri, dolgu, kalinligi degisen murekkep, tarama, nokta."""
-import skia,numpy as np,math
-W,H=1080,1920
+import skia,numpy as np,math,os
+# PW,PH = ekran; W,H = sahne dunyasi. Dikeyde ayni. Yatayda dunya 2667x1920, ekrana .72 ile iner (zemin/ayak y degerleri dikeyle ayni kalir).
+YATAY=os.environ.get('YON')=='yatay'; PW,PH=(1920,1080) if YATAY else (1080,1920); W,H=(2667,1920) if YATAY else (1080,1920); YER=os.path.dirname(os.path.abspath(__file__))
 def renk(h,a=1.): h=h.lstrip('#'); return skia.Color4f(int(h[:2],16)/255,int(h[2:4],16)/255,int(h[4:],16)/255,a)
 def egri(P,kapali=False,n=14):
     "noktalardan gecen yumusak egri; (x,y,1) keskin kose"
@@ -16,7 +17,7 @@ def egri(P,kapali=False,n=14):
 def yol(P,kapali=True):
     p=skia.Path(); p.moveTo(*map(float,P[0][:2])); [p.lineTo(*map(float,q[:2])) for q in P[1:]]; kapali and p.close(); return p
 class Kagit:
-    def __init__(s,k=2): s.k=k; s.y=skia.Surface(W*k,H*k); s.c=s.y.getCanvas(); s.c.scale(k,k); s.mur='#120d14'; s.kal=1.; s.sade=False
+    def __init__(s,k=2,b=None): b=b or (W,H); s.k=k; s.y=skia.Surface(int(b[0]*k),int(b[1]*k)); s.c=s.y.getCanvas(); s.c.scale(k,k); s.mur='#120d14'; s.kal=1.; s.sade=False
     def boya(s,c,a=1.,bul=0,karis=None):
         p=skia.Paint(AntiAlias=True,Color4f=renk(c,a) if isinstance(c,str) else c)
         if bul: p.setMaskFilter(skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle,bul))
@@ -47,13 +48,8 @@ class Kagit:
         for t in np.arange(-R/2,R/2,ar): a=m+nn*t; s.cizgi([a-d*R/2*uz+r.normal(0,2,2),a+nn*r.normal(0,1.5)+d*0,a+d*R/2*uz+r.normal(0,2,2)],w*r.uniform(.8,1.2),.5,.05,.2,c)
         s.bit()
     def yaz(s,t,x,y,b,c='#ffffff',k=0,kc=None,ac=0,font='mont',egim=0,yay=0):
-        F={'mont':'/usr/share/fonts/truetype/google-fonts/ofl/montserrat','rom':'/usr/share/fonts/truetype/google-fonts/ofl/comicrelief'}[font]; import glob; f=[q for q in glob.glob(F+'/**/*.ttf',recursive=True) if 'Italic' not in q and (font=='mont' or 'Bold' in q)][0]; tf=skia.Typeface.MakeFromFile(f)
-        if font=='mont' and not hasattr(Kagit,'_kalin'):
-            import os; yk='/home/claude/imza/kalin.ttf'
-            if not os.path.exists(yk):
-                from fontTools.ttLib import TTFont; from fontTools.varLib.instancer import instantiateVariableFont as iv; iv(TTFont(f),{'wght':900}).save(yk)
-            Kagit._kalin=skia.Typeface.MakeFromFile(yk)
-        if font=='mont': tf=Kagit._kalin
+        if not hasattr(Kagit,'_kalin'): Kagit._kalin=skia.Typeface.MakeFromFile(YER+'/font/kalin.ttf'); Kagit._rom=skia.Typeface.MakeFromFile(YER+'/font/comicrelief-bold.ttf')
+        tf=Kagit._rom if font=='rom' else Kagit._kalin
         fn=skia.Font(tf,b); fn.setSkewX(egim); s.c.save(); s.c.translate(x,y); s.c.rotate(ac); w=fn.measureText(t); X=-w/2
         gl=[(ch,fn.measureText(ch)) for ch in t]
         for asama in(0,1):
@@ -66,3 +62,5 @@ class Kagit:
                 yy=yay*((X+cw/2)/(w/2+1e-6))**2; s.c.drawString(ch,X,b*.36+yy,fn,p); X+=cw
         s.c.restore()
     def kaydet(s,y): im=s.y.makeImageSnapshot().resize(W,H,skia.SamplingOptions(skia.FilterMode.kLinear,skia.MipmapMode.kLinear)); im.save(y,skia.kPNG); return im
+
+Kagit._kalin=skia.Typeface.MakeFromFile(YER+'/font/kalin.ttf'); Kagit._rom=skia.Typeface.MakeFromFile(YER+'/font/comicrelief-bold.ttf')
