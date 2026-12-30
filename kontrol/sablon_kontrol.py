@@ -56,8 +56,8 @@ def kontrol(y,kayit,video=None):
         for s,d in z: (H if d>=3 else U).append(f'donuk görüntü: {s:.0f}. sn, {d:.1f} sn sürüyor')
     if y.get('halit','')=='yok' and not y.get('halit_neden'): H.append('Halit yok denmiş ama halit_neden yazılmamış (geçerli: sözsüz video, hassas konu, kullanıcının kendi çekimi)')
     elif y['kanal']!='leo' and y.get('halit','') not in('yok','basrol'):
-        if video: z=halka(video); z and H.append(f'HALİT HALKASI YOK (saniye {z}): strateji.md "HALİT HEP GÖRÜNÜR", animasyon-3d/HalitHalka.tsx + halit3d.py. Eski HalitKucuk kabul edilmez')
-        else: H.append('video dosyası verilmedi, Halit halkası bakılamadı: komuta bitmiş .mp4 yolunu ekle')
+        if video and y.get('eski_halka'): z=halka(video); z and H.append(f'HALİT HALKASI YOK (saniye {z}): strateji.md "HALİT HEP GÖRÜNÜR", animasyon-3d/HalitHalka.tsx + halit3d.py. Eski HalitKucuk kabul edilmez')
+        elif not video: H.append('video dosyası verilmedi, bakılamadı: komuta bitmiş .mp4 yolunu ekle')
     if y['kanal']!='leo':
         if video:
             z=duzluk(video); o=sum(z)/len(z)

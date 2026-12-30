@@ -152,8 +152,8 @@ def halit(k,t):
     i=min(int(t*12),SURE and max(0,len(HD)-1)); 
     if not HD: return
     if i not in _h: _h.clear(); q=cv2.imread(HD[i],-1); q=q if q.shape[2]==4 else cv2.cvtColor(q,cv2.COLOR_BGR2BGRA); _h[i]=skia.Image.fromarray(cv2.cvtColor(q,cv2.COLOR_BGRA2RGBA),colorType=skia.kRGBA_8888_ColorType,alphaType=skia.kUnpremul_AlphaType)
-    c=k.c; x,y,r=250,1287,226; c.drawCircle(x,y,r+7,k.boya(k.mur)); c.drawCircle(x,y,r,k.boya('#ffc834')); c.drawCircle(x,y,r-12,k.boya('#1d3f6b')); c.save(); p=skia.Path(); p.addCircle(x,y,r-12); c.clipPath(p,True); k.nokta((x-r,y-r,x+r,y+r),20,lambda a,b:.30*max(0,(b-y+60)/r),'#122a4c'); c.restore(); z=ZZ=.40; hx,hy=x+4,y+r-6-1300*z/2
-    c.save(); q=skia.Path(); q.addRect(skia.Rect(0,0,W,y+120)); q2=skia.Path(); q2.addCircle(x,y,r-12); c.clipPath(skia.Op(q,q2,skia.PathOp.kUnion_PathOp),True); c.translate(hx-750*z,hy-650*z); c.scale(z,z); c.drawImage(_h[i],0,0,skia.SamplingOptions(skia.FilterMode.kLinear,skia.MipmapMode.kLinear)); c.restore(); pp=k.boya('#ffc834'); pp.setStyle(skia.Paint.kStroke_Style); pp.setStrokeWidth(12); c.save(); c.clipRect(skia.Rect(0,y+110,W,H)); c.drawCircle(x,y,r-6,pp); pp=k.boya(k.mur); pp.setStyle(skia.Paint.kStroke_Style); pp.setStrokeWidth(5); c.drawCircle(x,y,r-13,pp); c.restore()
+    c=k.c; z=.52; c.save(); c.translate(205-750*z,H-1300*z+14); c.scale(z,z); c.drawImage(_h[i],0,0,skia.SamplingOptions(skia.FilterMode.kLinear,skia.MipmapMode.kLinear)); c.restore()
+def en(s,b): return skia.Font(Kagit._kalin,b).measureText(s) if hasattr(Kagit,'_kalin') else len(s)*b*.75
 buyuk=lambda s:s.replace('i','İ').replace('ı','I').upper().strip('.,?!')
 SARI={'ÇİKOLATA','ERİMİŞTİ','SPENCER','ERİTTİ','MISIRLAR','PATLADI','DALGALAR','ISINIYOR','KUTUYA','KİLO','SOKAMAZDIM','KÜÇÜLDÜ','MİKRODALGA','GÖRÜNMEYEN'}
 def kare(t,kk=2):
@@ -163,13 +163,13 @@ def kare(t,kk=2):
     if d<G and j>0:
         f,a=SB[j-1]; c.save(); f(k,t-a,SB[j][1]-a); c.restore(); u=S(0,G,d); x=-420+1920*u; Q=[(-900,-10),(x,-10),(x-420,H+10),(-900,H+10)]; Q=[(W-q,y) for q,y in Q] if j%2 else Q; c.save(); c.clipPath(yol(Q),True); ciz(j); c.restore(); e=[Q[1],Q[2]]; k.cizgi(e,60,1,1,ham=True); k.cizgi(e,40,1,1,c='#fffdf5',ham=True)
     else: ciz(j)
-    halit(k,t); q=int(t//2); s=['Halit ATALAY','ABONE OL','TAKİP ET'][q%3]; x,y=[(860,90),(780,1760),(270,1770),(830,1850),(240,80)][q%5]; a=.34*S(0,.25,t%2)*(1-S(1.75,2,t%2)); tm=SURE*.56
+    halit(k,t); q=int(t//2); s=['Halit ATALAY','ABONE OL','TAKİP ET'][q%3]; x,y=[(860,90),(780,1760),(560,70),(830,1860),(240,80)][q%5]; a=.34*S(0,.25,t%2)*(1-S(1.75,2,t%2)); tm=SURE*.56
     a=0 if tm-.1<t<tm+2.2 else a; c.saveLayerAlpha(None,int(a*255)) if a>.01 else None; a>.01 and (k.yaz(s,x,y,42,'#ffffff',7),c.restore())
     g=S(tm,tm+.2,t)*(1-S(tm+1.9,tm+2.1,t))
     if g>0: [k.yaz(s,270,120+76*i-50*(1-g),56,cc,16) for i,(s,cc) in enumerate((('ABONE OL','#ff5c48'),('TAKİP ET','#ffd64a')))]
     for i,(w,a,b) in enumerate(KW):
         nx=KW[i+1][1] if i+1<len(KW) else 99
-        if a-.04<=t<min(b+.16,nx-.04): s=buyuk(w); z=.84+.16*S(a-.04,a+.08,t); f=min(1,(W-150)/(len(s)*78)); k.yaz(s,540,1594,112*z*f,'#ffe03a' if s in SARI else '#ffffff',30,ac=-1.5)
+        if a-.04<=t<min(b+.16,nx-.04): s=buyuk(w); z=.84+.16*S(a-.04,a+.08,t); f=min(1,630/en(s,112)); k.yaz(s,725,1600,112*z*f,'#ffe03a' if s in SARI else '#ffffff',30*max(.75,f),ac=-1.5)
     return k
 def dizi(t): im=kare(t).y.makeImageSnapshot().resize(W,H,skia.SamplingOptions(skia.FilterMode.kLinear,skia.MipmapMode.kLinear)); return cv2.cvtColor(im.toarray(colorType=skia.kRGBA_8888_ColorType),cv2.COLOR_RGBA2BGR)
 if __name__=='__main__':

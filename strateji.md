@@ -1,3 +1,5 @@
+> **30 Ara 2026: ÇİZİM TARZI DEĞİŞTİ. İmza tarz çizgi roman; KURALLAR.md'nin başındaki "İMZA TARZ" bölümü bu dosyadaki bütün tarz, 3D ve halka kurallarının yerine geçer.**
+
 # İlkler — büyüme kuralları (veriye dayalı)
 
 ## DUR: ÖNCE `KURALLAR.md` OKU

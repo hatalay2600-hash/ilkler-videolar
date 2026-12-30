@@ -1,6 +1,14 @@
 # KURALLAR — TEK SAYFA. Her sohbet, her kanal, her videodan önce bunu oku.
 Bu sayfa ile `strateji.md` çelişirse **BU SAYFA geçerli**. `strateji.md` yalnız veri, araç ayrıntısı ve kanal bilgisi içindir. Yeni karar buraya yazılır, eskisi silinir; ek bölüm açılmaz. Sayfa 60 satırı geçmez.
 
+## İMZA TARZ: ÇİZGİ ROMAN (Halit, 30 Ara 2026: "yeni animasyon türümüz bu, bizim imzamız bu olacak")
+Bu bölüm aşağıdaki ve strateji.md'deki BÜTÜN çizim tarzı kurallarının yerine geçer (3D, gölgeli Insan, eski halka).
+- **Bütün yeni videolar** (bütün kanallar ve sohbetler) `animasyon-2b/imza` ile çizilir: mürekkep çizgi, düz renk, noktalı gölge, "BUM!" yazıları, çizgi roman geçişi. Eski 3D karakter, sahne ya da filtre KULLANILMAZ, karıştırılmaz. Eski videolar yeniden yapılmaz. Leo çocuk kanalı kendi tarzında kalır (Halit ayrıca söylemedikçe).
+- Önce `animasyon-2b/imza/README.md` oku. Yeni konu = yeni film_<konu>.py; insanlar `insan.py` KADRO'dan, olmayan tip/kıyafet oraya eklenir (dönemine uygun).
+- **Halit'in yeri (30 Ara 2026: "beni tam köşeye kadar indir, arkamdaki yuvarlağı da kaldır"):** daire/halka YOK. Kesilmiş hâliyle karenin en alt sol köşesine oturur (motor.py `halit`). Altyazı onun sağında (x 725, y 1600). Ana olay x>380 ya da y<1250'de. Sözsüz videoda Halit hiç yok.
+- Anlatılan her şey sahnede yapılır; 40 sn'lik videoda 14-16 ayrı sahne, sahne başı 2-3 sn, hiçbiri donuk kalmaz.
+- Teslimden önce bak: omuza yakın elde dirsek yukarı fırlıyor mu (dirsek işareti), yazı kenardan taşıyor mu, ayak/masa çakışması, ters yazı (yon=-1).
+
 ## 0. "devam" gelince (Halit, 29 Ara 2026: "devam dediğimde gelecek konulardaki videolar da bu şekilde olacak")
 Bütün kanallar, bütün yeni konular (Leo'nun sade tarzı hariç). Sıra değişmez:
 1. `git pull`, bu sayfa, sonra konu. 2. Metin. 3. Sahne listesi: her cümlenin karşısında ekrandaki iş. 4. `kalabalik.py` + `mekan.py` ile o konuya özel sahne; eksik kıyafet, poz ya da eşya varsa önce onu ekle, varmış gibi geçme. 5. İlk sahneden bir kareyi Halit'e göster. 6. Tamam deyince kalanı, kontrol, teslim.
@@ -25,7 +33,7 @@ Her cümle için yaz: **ne görünüyor, kim ne yapıyor**. "Kişi durur, el sal
 - Harita ekranın tamamını kaplar, boş şerit yok, yer adları telefonda okunur.
 
 ## 4. Halit ve ses
-- Sarı halkada baştan sona, sol altta. **SÖZSÜZDE HALİT YOK** (Halit, 30 Ara 2026: "sözsüz olanda beni koyma, engel oluyor"): halka da köşe anlatıcı da konmaz, olay kareyi doldurur; kontrol dosyasında "halit":"yok","halit_neden":"sözsüz". Başrol Halit denemesi rafta. Ölüm, felaket ve Leo hariç.
+- Baştan sona sol alt köşede, HALKASIZ (bkz. İMZA TARZ). **SÖZSÜZDE HALİT YOK** (Halit, 30 Ara 2026: "sözsüz olanda beni koyma, engel oluyor"): halka da köşe anlatıcı da konmaz, olay kareyi doldurur; kontrol dosyasında "halit":"yok","halit_neden":"sözsüz". Başrol Halit denemesi rafta. Ölüm, felaket ve Leo hariç.
 - Sakin 2. ses, duygu komutu yok. Arkada her an gerçek ortam sesi vardır, konuşmayı bastırmaz. Ses seviyesi -14 LUFS (±2).
 
 ## 5. Ekran
