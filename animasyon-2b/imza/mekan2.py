@@ -99,7 +99,7 @@ def dalga(k,cx,cy,r,a0,a1,w=15,c='#fff3a0',gen=16,n=26,a=1.):
     P=[(cx+(r+(gen if i%2 else -gen))*math.cos(q),cy+(r+(gen if i%2 else -gen))*math.sin(q)) for i,q in enumerate(np.linspace(a0,a1,n))]; q=egri(P,n=6); k.cizgi(q,w+13,.3,.3,ham=True); k.cizgi(q,w,.3,.3,c=c,ham=True)
 def etiket(k,x,y,s1,s2=None,b=76,z=1.,ac=-2,c='#ffde60'):
     if z<=.03: return
-    cv=k.c; cv.save(); cv.translate(x,y); cv.rotate(ac); cv.scale(z,z); w=max(len(s1)*b*.72,len(s2 or '')*b*.45)/2+36; h=b*.72+(b*.42 if s2 else 0); k.dol([(-w+12,-h+14),(w+12,-h+14),(w+12,h+14),(-w+12,h+14)],k.mur,ham=True); kutu(k,-w,-h,w,h,c,None,12); k.yaz(s1,0,-b*.30 if s2 else 0,b,k.mur); s2 and k.yaz(s2,0,b*.55,b*.52,'#7d1218'); cv.restore()
+    cv=k.c; cv.save(); cv.translate(x,y); cv.rotate(ac); cv.scale(z,z); hasattr(Kagit,'_kalin') or Kagit(1).yaz('A',0,0,10); en_=lambda q,z:skia.Font(Kagit._kalin,z).measureText(q); w=max(en_(s1,b),en_(s2 or '',b*.52))/2+40; h=b*.72+(b*.42 if s2 else 0); k.dol([(-w+12,-h+14),(w+12,-h+14),(w+12,h+14),(-w+12,h+14)],k.mur,ham=True); kutu(k,-w,-h,w,h,c,None,12); k.yaz(s1,0,-b*.30 if s2 else 0,b,k.mur); s2 and k.yaz(s2,0,b*.55,b*.52,'#7d1218'); cv.restore()
 def efekt(k,s,x,y,b,c,t,ac=-8):
     "ekrana tasmaz: gercek genislik olculur, gerekirse kuculur"
     if not hasattr(Kagit,'_kalin'): Kagit(1).yaz('A',0,0,10)

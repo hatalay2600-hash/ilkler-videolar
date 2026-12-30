@@ -71,7 +71,7 @@ def kontrol(y,kayit,video=None):
         if len(L)<4: H.append('sahne listesi yok: "sahneler":[{"cumle","olay","arka","kisi":"boydan|kenarda|yok"}] her cümle için yaz (KURALLAR.md 1)')
         else:
             for i,q in enumerate(L):
-                if len(str(q.get('olay','')))<15 or re.search(r'(durur|duruyor|bakar|bakıyor|el sall\w*|selam ver\w*)\.?$',kucuk(str(q.get('olay','')).strip())): H.append(f'sahne {i+1}: olay yok, kişi bir iş yapmalı')
+                if len(str(q.get('olay','')))<15 or re.search(r'\b(durur|duruyor|bakar|bakıyor|el sall\w*|selam ver\w*)\.?$',kucuk(str(q.get('olay','')).strip())): H.append(f'sahne {i+1}: olay yok, kişi bir iş yapmalı')
                 if q.get('kisi') not in('boydan','kenarda','yok'): H.append(f'sahne {i+1}: kişi "boydan" (yere basar), "kenarda" (gövde ekran kenarında biter) ya da "yok" olmalı')
             for r in {q.get('arka') for q in L}:
                 n=sum(q.get('arka')==r and (i==0 or L[i-1].get('arka')!=r) for i,q in enumerate(L))

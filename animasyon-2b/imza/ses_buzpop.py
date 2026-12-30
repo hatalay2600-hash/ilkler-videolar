@@ -1,0 +1,22 @@
+from ortak_ses import *; import film_buzpop as F
+SB=kur(F,F.SB); T=SB
+for i in(0,1): oda(SB,i,'AMBForst_Night_LOOP',.30)
+oda(SB,2,'WINDVege_LightWindTreesBirds_LOOP',.42,.7); oda(SB,2,'AMBForst_Night_LOOP',.2)
+for i in(3,4): oda(SB,i,'AMBForst_ForestBirds_OS' if Q.bul('AMBForst_ForestBirds_OS') else 'WINDVege_LightWindTreesBirds_LOOP',.25)
+for i in(5,6): oda(SB,i,'AMBHome_RoomTone_LOOP',.28)
+oda(SB,7,'CRWDConv_Restaurant_LOOP',.24,1.25); oda(SB,8,'CRWDConv_Restaurant_LOOP',.34); oda(SB,8,'WATRLap_WaterLapping_LOOP',.2)
+for i in(9,10): oda(SB,i,'CRWDConv_Restaurant_LOOP',.16,1.1)
+[koy(al('SWSH_Swoosh_OS',i%4,1+.06*(i%3)),t-.06,.2) for i,t in enumerate(SB[1:-1])]
+def kar(t0,t1): [koy(al('foley-glass-touch',0,1.5+.12*(i%3),0,.25),t,.34) for i,t in enumerate(np.arange(t0,t1,.185))]; koy(al('WATRBubl_WaterBubbles_LOOP',0,1.7,0,max(.4,t1-t0)),t0,.34,.03,.1)
+kar(.05,T[1]-.05); koy(al('MUSCStngr_AcousticGuitarPositive_OS',0),.1,.16,0,.4)
+t=T[1]; koy(al('DOORHdwr_OfficeDoorKnob_OS',0),t+.0,.35); koy(al('VOXEfrt_Female01Effort_OS',0) if Q.bul('VOXEfrt_Female01Effort_OS') else al('SWSH_Swoosh_OS',1),t+.2,.2); koy(al('CLOTHMvmt_ClothingMovement_OS',0),t+.4,.3); [koy(al('WOODFric_CreaksCreepy_OS',0,1.6,0,.5),t+.95,.2)]; koy(al('VOXEfrt_Male01Effort_OS',0,1.6),t+.9,.16); adim(t+.95,.8,.2,.2)
+t=T[2]; [koy(al('foley-glass-touch',0,2.0+.15*i,0,.2),t+.6+.17*i,.22) for i in range(5)]; koy(al('MUSCChim_WindChimes_LOOP',0,1.1,0,1.8),t+.1,.18,.2,.4); koy(al('GOREBone_SkullCracking_OS',0,1.5,0,.5),t+1.4,.42); koy(al('CERMImpt_CeramicSmallImpact_OS',0,1.5),t+1.42,.35)
+t=T[3]; koy(al('TOONBoing_BounceCartoony_OS',0,1.5),t+.15,.34); koy(al('HMNBrth_MaleBreathing_OS',0,1.8,0,.3),t+.3,.4); koy(al('shimmer-short-bright'),t+.45,.28)
+t=T[4]; [koy(al('VOXEfrt_Male0%dEffort_OS'%(1+i%2),0,1.55),t+.08+.42*i,.17) for i in range(2)]; [koy(al('WOODFric_CreaksCreepy_OS',0,1.9,0,.22),t+.1+.28*i,.2) for i in range(4)]; [koy(al('SWSH_Swoosh_OS',i%4,1.15+.08*i),t+1.15+.30*i,.42) for i in range(4)]; koy(al('VOXScrm_MaleScream_OS',0,1.7,0,.8),t+1.25,.12,0,.3)
+t=T[5]; koy(al('WATRPlmb_FaucetWaterRun_LOOP',0,1.1,0,1.),t+.3,.42,.06,.12); koy(al('FIREBurn_x',0) if Q.bul('FIREBurn_x') else al('WATRPlmb_FaucetWaterRun_LOOP',0,2.2,0,.9),t+.4,.16,.1,.2); koy(al('pops-bubble',0,.7) if Q.bul('pops-bubble') else al('TOONBoing_BounceCartoony_OS',2,1.8),t+1.25,.8); koy(al('TOONBoing_BounceCartoony_OS',1,1.4),t+1.3,.35); koy(al('shimmer-short-bright'),t+1.6,.4)
+t=T[6]; [koy(al('GORESqsh_BloodSquishSlimy_OS',i%4,1.7,0,.22),t+.1+.33*i,.22) for i in range(3)]; koy(al('CERMImpt_CeramicSmallImpact_OS',0,1.9,0,.2),t+1.05,.34); koy(al('UIAlert_CasualPopsError_OS',0),t+1.1,.24); [koy(al('METLFric_ScratchCreepy_OS',0,2.2,0,.12),t+1.35+.16*i,.12) for i in range(4)]; koy(al('VOXEfrt_Male01Effort_OS',0,1.6),t+1.4,.15)
+t=T[7]; koy(al('MUSCStngr_VictoryOrchestral_OS',0),t+.03,.24,0,.5); [koy(al('VOXLaff_Female0%dLaugh_OS'%(1+i%2),0,1.5+.1*i,0,.8),t+.2+.4*i,.17,0,.2) for i in range(3)]; adim(t,1.8,.285,.24)
+t=T[8]; [koy(al('OBJCoin_CoinDrop_OS',0,1+.1*(i%3),0,.45),t+.3+.4*i,.24) for i in range(5)]; koy(al('props-shop-bell'),t+.05,.34); koy(al('VOXLaff_Male02Laugh_OS',0,1.1),t+.6,.08)
+t=T[9]; [koy(al('props-drip',0,1+.12*i),t+.15+.24*i,.4) for i in range(4)]; koy(al('TOONBoing_BounceCartoony_OS',3,.7),t+1.02,.22); koy(al('GORESqsh_BloodSquishSlimy_OS',1,.9),t+1.3,.5); koy(al('props-splash',0,1.3,0,.5),t+1.3,.3); koy(al('UIAlert_CasualPopsError_OS',0,.8),t+1.5,.22)
+t=T[10]; koy(al('tone-ding-high'),t+.1,.45); koy(al('MUSCStngr_AcousticGuitarPositive_OS',0),t+.8,.2,0,.4); kar(t+.85,T[11]-.02)
+Q.bitir('buzpop/son.wav',-14)
