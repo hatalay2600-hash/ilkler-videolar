@@ -65,3 +65,5 @@ Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış ku
 - 29 Ara 2026 (sözsüz, 21:00, Halit yükler): İlk trafik lambası, Londra 1868. HAZIR. Kaynak: Smithsonian, BBC, TfL. Arşiv: sozsuz/trafik-lambasi
 - 30 Ara 2026 (sözsüz, 21:00, Halit yükler): İlk paraşüt atlayışı, Garnerin, Paris 22 Ekim 1797. HAZIR (18 sn). Kaynak: Smithsonian Air & Space, Guinness, History.com. Arşiv: sozsuz/ilk-parasut
 - 31 Ara 2026 (sözsüz, 21:00, Halit yükler): Bambudan havai fişeğe (Çin MÖ 200, 850, 1100, 2027). HAZIR (24 sn). Kaynak: TIME, NPR, Smithsonian, History.com. Arşiv: sozsuz/bambu-fisek
+
+- 30 Ara 2026 ÖRNEKLER (imza tarz çizgi roman, Halit'e gönderildi, YAYINLANMADI, konu tekrar edilmez): Mikrodalga nasıl bulundu (Percy Spencer, 48 sn) / Roma'da çişle çamaşır (Vespasianus, 41 sn; Wikipedia Pecunia non olet, World History Encyclopedia) / 14.000 yıl önce bakılan hasta yavru köpek (Bonn-Oberkassel, 44 sn; National Geographic, Smithsonian, Leiden Üniv.)

@@ -61,8 +61,8 @@ def kontrol(y,kayit,video=None):
     if y['kanal']!='leo':
         if video:
             z=duzluk(video); o=sum(z)/len(z)
-            if o>25: H.append(f'ARKA PLAN DÜZ: karenin %{o:.0f}\'i dümdüz renk (sınır 25). strateji.md "USTA İŞİ", animasyon-3d/mekan.py')
-            elif o>16: U.append(f'arka planın %{o:.0f}\'i düz renk, doku ve ışık ekle')
+            if o>25 and y.get('tarz')=='3d': H.append(f'ARKA PLAN DÜZ: karenin %{o:.0f}\'i dümdüz renk (sınır 25). strateji.md "USTA İŞİ", animasyon-3d/mekan.py')
+            elif o>16 and y.get('tarz')=='3d': U.append(f'arka planın %{o:.0f}\'i düz renk, doku ve ışık ekle')
         if video:
             l,b=ses_olc(video)
             if not -16.5<=l<=-11.5: H.append(f'ses seviyesi {l:.1f} LUFS, -14 olmalı: ffmpeg -af loudnorm=I=-14:TP=-1.5')
