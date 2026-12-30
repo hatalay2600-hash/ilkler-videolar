@@ -4,7 +4,7 @@
 Geçerli kurallar tek sayfada, `KURALLAR.md`. Aşağıdakiler onunla çelişirse geçersizdir. Eski projeyi kopyalıyorsan eski anlatıcıyı, eski karakteri ve duygu komutlarını çıkar.
 
 ## RAFTA: SÖZSÜZ VİDEODA BAŞROL HALİT (29 Ara 2026, denendi; kullanıcı: "bu şimdilik kalsın, bir önceki tarzda devam edelim")
-**KULLANILMAZ.** Sözsüz videolar önceki tarzda sürer: yeni karakterler (OYUNCULUK VE EL STANDARDI), Halit köşedeki halkada sessiz tepki verir, konu ve düzen "SÖZSÜZ GLOBAL VİDEO" bölümündeki gibi. Kullanıcı kendisi istemeden önerme ve yapma. Araç duruyor: `animasyon-3d/halit_rol.py`, `rol_kutuk.py`, `ornek_rol_film.py`.
+**KULLANILMAZ.** Sözsüz videolar önceki tarzda sürer: yeni karakterler (OYUNCULUK VE EL STANDARDI), Halit halkası YOK (30 Ara 2026), konu ve düzen "SÖZSÜZ GLOBAL VİDEO" bölümündeki gibi. Kullanıcı kendisi istemeden önerme ve yapma. Araç duruyor: `animasyon-3d/halit_rol.py`, `rol_kutuk.py`, `ornek_rol_film.py`.
 
 ## USTA İŞİ: MEKÂN, EŞYA, ÇEKİM (29 Ara 2026, kullanıcı: "arka plan, çekimler, çizimler gerçekçi olacak… artık bir profesyonel gibi hareket etmen lazım, her şey en iyisi en kalitelisi olmalı, sürekli düzelttiriyorum") — BÜTÜN KANALLAR (Leo'nun sade tarzı hariç)
 - **Mekân ve ana nesne `animasyon-3d/mekan.py` ile** (Blender Cycles, kredi harcamaz): gerçek gök, güneş, doku, gölge, uzakta pus. Örnek sahne: `ornek_magara.py` (mağara + deri ayakkabı), beklenen görünüm `ornek/gercekci-mekan.jpg`. Sahne bir kere çizilir, `hareketli.py` ona gerçek kamera hareketi ve uçuşan toz verir.
@@ -69,7 +69,7 @@ Yayınlanmış ve 28–31 Ara için zamanlanmış videolara dokunulmaz.
 - **Yatay (16:9):** aynı araç, aynı kalite. Kişi boydan, yere basar; belden yukarı plan yalnız gövde ekranın alt kenarında bitiyorsa (KURALLAR.md 2).
 - **Kare hızı:** 24 (`cekim.py` varsayılanı). 12'ye düşürülmez, parmak ve bilek kopuk görünür.
 - **Süre:** 1080 boyda kare ~3 sn, iki işlem yan yana (`TERS=1` ikinciyi sondan başlatır), arka planda. İkiden fazla işlem açılmaz.
-- **Kapsam:** İlkler (yatay ve dikey), sözsüz global videolar, Facebook, 7 Gün Sonra/drama, kitap ve fıkra videoları. Leo'nun kadrosu ile Dracula, Gazali, Barış Manço kendi yüzleriyle sürer (27 Ara kararı); onlarda da el, bilek ve oyunculuk kuralı geçerli. Halit'in kendisi için HALİT HEP GÖRÜNÜR bölümü geçerlidir.
+- **Kapsam:** İlkler (yatay ve dikey), Facebook, 7 Gün Sonra/drama, kitap ve fıkra videoları. Leo'nun kadrosu ile Dracula, Gazali, Barış Manço kendi yüzleriyle sürer (27 Ara kararı); onlarda da el, bilek ve oyunculuk kuralı geçerli. Halit'in kendisi için HALİT HEP GÖRÜNÜR bölümü geçerlidir.
 - Yayınlanmış videolar yeniden yapılmaz, bundan sonrakiler böyle çıkar.
 
 ## SES: SAKİN HALİT — BÜTÜN KANALLAR, BÜTÜN OTURUMLAR (29 Ara 2026, kullanıcı onayladı: "2. ses bana en yakını, 2. sesle devam edelim, karakterim de sakin normalde")
@@ -83,7 +83,7 @@ Neden: heyecanlanma, iç çekme, bağırma komutları yapay zekâyla yapılan b�
 - **Halit'in gerçek tepkileri (gülme, "hadi ya", "yok artık"):** kullanıcı kaydı sonra atacak. Gelince `ses/tepki/` altına kesilir, videoda en fazla 1-2 tane, yeri her seferinde farklı. Gelene kadar yerine yapay ses konmaz.
 - **Kapsam:** Halit'in anlattığı her şey, Türkçe ve İngilizce. Drama ve kitap videolarında başka karakterlerin repliği role göre oynanabilir, anlatıcı sakin kalır. Leo'da çocuk karakterlerin neşesi sürer, Halit'in cümleleri sakin ve sıcak.
 
-## HALİT HEP GÖRÜNÜR — BÜTÜN VİDEOLAR, BÜTÜN OTURUMLAR (28 Ara 2026, kullanıcı ONAYLADI: "tamam olmuş, bunu tüm videolara empoze et, tüm oturumlarda uyarla, tüm videolarda olsun")
+## HALİT HEP GÖRÜNÜR — SESLİ BÜTÜN VİDEOLAR, BÜTÜN OTURUMLAR; SÖZSÜZDE YOK (28 Ara 2026, kullanıcı ONAYLADI: "tamam olmuş, bunu tüm videolara empoze et, tüm oturumlarda uyarla, tüm videolarda olsun")
 **Başlangıç: HEMEN (29 Ara 2026, kullanıcı: "kurallar tüm sohbetlerde okunmuyor, Facebook kanalı eskisi gibi").** Eski "1 Ocak'ta başlar" notu KALKTI. Bundan sonra üretilen her video, hangi gün yayınlanacaksa yayınlansın, yeni halkayla çıkar; eski küçük anlatıcı (`HalitKucuk`) hiçbir yeni videoda kullanılmaz. Yalnız daha önce BİTMİŞ videolar yeniden yapılmaz. Kontrol: `kontrol/sablon_kontrol.py yeni.json video.mp4` halkayı videonun içinde arar, yoksa DÜZELT der.
 **Teslim şartı:** video gönderilmeden ya da zamanlanmadan önce ilk, orta ve son kareye bakılır. Üçünde de Halit sol alt halkada yoksa video bitmemiştir.
 - Halit'in anlattığı her videoda gerçek yüzü **ilk kareden son kareye** ekrandadır; sahne değişince kaybolmaz.
@@ -97,7 +97,7 @@ Neden: heyecanlanma, iç çekme, bağırma komutları yapay zekâyla yapılan b�
 - Elini yüzünün önüne getiren jest yok (portre öne çizilir).
 - **Remotion'da:** `animasyon-3d/HalitHalka.tsx` en üst katmana bir kez konur (`<HalitHalka klasor="halit/h" kare={N} />`), yer ve boy içinde sabit. Python filmlerinde örnek `animasyon-3d/ornek/anlatici.py`. Yer ve boy videodan videoya değişmez; değişen ifade, jest ve tişört rengidir.
 - **Kapsam:** İlkler (dikey, yatay, uzun video), Facebook (Türkçe ve İngilizce), global İngilizce kanal, 7 Gün Sonra/drama, kitap ve fıkra videoları, X'e konan videolar. Kullanıcının kendi çektiği (Lego, el yapımı) ve Gemini'de kendi ürettiği videolar kapsam dışı.
-- **Sözsüz global videolar da dahil:** Halit konuşmaz (`kelimeler` verilmez, ağız kapalı), olayı izleyip yüzü ve eliyle tepki verir: şaşırır, güler, omuz silker. Tepki olaydan 0,2-0,4 sn sonra gelir. Yalnız önemli anda oynar, arada sakin durur ki göz olaydan kaçmasın.
+- **Sözsüz videolar HARİÇ (Halit, 30 Ara 2026: "sözsüz olanda beni koyma engel oluyor"):** sözsüzde halka ve Halit yok. Eski "sessiz tepki verir" kuralı kalktı.
 - **Leo:** Halit'in kendi açılış ve kapanış cümlelerinde görünür, çocukların konuştuğu sahnelerde çekilir. Filigran ve abone yazısı Leo'da yine yok.
 - **Hassas konu (ölüm, katliam, afet):** ŞABLON YASAĞI sürer, o videoda görünmez.
 

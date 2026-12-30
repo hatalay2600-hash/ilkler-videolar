@@ -25,7 +25,7 @@ Her cümle için yaz: **ne görünüyor, kim ne yapıyor**. "Kişi durur, el sal
 - Harita ekranın tamamını kaplar, boş şerit yok, yer adları telefonda okunur.
 
 ## 4. Halit ve ses
-- Sarı halkada baştan sona, sol altta. Sözsüzde sessiz tepki verir. Başrol Halit denemesi rafta. Ölüm, felaket ve Leo hariç.
+- Sarı halkada baştan sona, sol altta. **SÖZSÜZDE HALİT YOK** (Halit, 30 Ara 2026: "sözsüz olanda beni koyma, engel oluyor"): halka da köşe anlatıcı da konmaz, olay kareyi doldurur; kontrol dosyasında "halit":"yok","halit_neden":"sözsüz". Başrol Halit denemesi rafta. Ölüm, felaket ve Leo hariç.
 - Sakin 2. ses, duygu komutu yok. Arkada her an gerçek ortam sesi vardır, konuşmayı bastırmaz. Ses seviyesi -14 LUFS (±2).
 
 ## 5. Ekran
@@ -48,6 +48,8 @@ Her cümle için yaz: **ne görünüyor, kim ne yapıyor**. "Kişi durur, el sal
 - İngilizce video (Claude'un önerisi): bir önceki günün Türkçe videosunun İngilizcesi; çizim aynı, ses "halit" İngilizce, ekran yazıları, başlık, açıklama ve kapak İngilizce ve farklı. İlki 2 Ocak'ı 3 Ocak'a bağlayan gece. YouTube'da video dili ve başlık dili İngilizce seçilir.
 - 2 hafta denenir. Ölçü: İngilizce videoların ülke dağılımı (Türkiye payı) ve izlenme yüzdesi. Türkiye payı hâlâ yarıdan çoksa Halit'e ayrı kanal sorulur.
 - Yaz saatinde ABD 14 Mart, Avrupa 28 Mart 2027'de bizim saatle 1 saat erkene gelir; Halit'e sorulur.
+
+- Sözsüzde halka kalkınca boşalan alt sol görünür: masanın altında havada duran ayak, masaya gömülen el, boş zemin var mı bak; masa önü kapalı çizilir, kamera kişiye yaklaşır.
 
 ## 9. İlkler konu düzeni (Halit, 29 Ara 2026: "tek kalıpta gitmeyelim, tarih kalıbında")
 - İlkler tarih kanalı değil, **yapım kanalı**: nasıl bulundu, nasıl yapıldı, içinde ne var. Halit ayrıca Lego videoları atacak.

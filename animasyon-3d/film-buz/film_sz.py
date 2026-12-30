@@ -29,8 +29,8 @@ def kare(t):
     elif c=='topla': o=ara('acil',74*(1-S(0,1.12,tc)),118)
     elif c=='cep': o=ara('cep',n,74)
     else: o=oku(c,min(n,80 if c=='kadran' else 63))
-    o=o.copy(); halka_koy(o,t)
-    q=int(t//4); a=.28*S(0,.25,t%4)*(1-S(3.7,4.,t%4)); koy(o,yaz('Halit ATALAY',44,e=3),*[(300,215),(760,1740),(770,240)][q%3],1,0,a)
+    o=o.copy()
+    q=int(t//4); a=.28*S(0,.25,t%4)*(1-S(3.7,4.,t%4)); koy(o,yaz('Halit ATALAY',44,e=3),*[(300,215),(760,1815),(770,240)][q%3],1,0,a)
     if c=='baba': g=S(.2,.45,tc)*(1-S(2.7,2.95,tc)); g>0 and koy(o,yaz('1642',150,(255,214,74)),540,360,.8+.2*g,0,g)
     if c=='kadran':
         s='7' if tc<1.75 else '7 + 5' if tc<2.75 else '7 + 5 = 12'; b=0.3 if tc<1.75 else 1.75 if tc<2.75 else 2.75; g=S(b,b+.12,tc); g>0 and koy(o,yaz(s,140,(255,214,74) if '=' in s else (255,255,255)),540,1660,.75+.25*g,0,g)
