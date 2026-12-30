@@ -8,3 +8,5 @@
 7. `sh bitir.sh <konu> <Dosya_Adi>` (yatayda `YON=yatay sh bitir.sh ...`) → `teslim/`. Bitince kare kare bak.
 **İnsan:** `insan(k,ad,x,yer_y,ölçek,poz)`; tipler `insan.py` KADRO. Olmayan kişi/dönem/kıyafet KADRO'ya eklenir ve depoya geri konur. sol/sag = el hedefi (omuz ortasına göre). dirsek: kalkan sağ el omuz DIŞINDA (x>240) +1, omuz içinde -1; yanlışsa dirsek havaya fırlar. EL_ (önde kavuşmuş el) ayakta durana. `yavru()` köpek.
 **Devam eden dizilerde** (Dracula, Gazali, 7 Günde Bir Hayat) kişi KADRO'ya bir kez eklenir: saç, sakal, kıyafet, yaş eski hâliyle aynı kalır, yalnız çizim değişir; sonraki bölümler hep o kaydı kullanır.
+
+**Kitap dizileri (30 Ara 2026, Halit onayladı):** Gazali kadrosu `gazali, itirazci, sarraf, kalpazan, talebe, filozof, filozof2, okcu` (mekân ve eşya `gaz7_mekan.py`: gece avlu, medrese odası, çarşı, nehir, kitap, rahle, kese, akçe). Dracula kadrosu `jonathan, drakula` (yaşlı), `drakulag` (genç), `gelin1-3, cingene, cingene2` (`dr7_mekan.py`: hol, mahzen, dehliz, duvar, Kont'un odası, avlu, gerçek Avrupa haritası). Örnek filmler `film_gaz7.py`, `film_dr7.py`; kapaklar `kapak_7.py`. Sahneler kitaptan alınır, uydurma olay konmaz.
