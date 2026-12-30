@@ -180,6 +180,18 @@ def bas(k,D,I,yaw=0.):
     if I.get('ter'): t=I['ter']; [(k.dol([(x,y-34*z),(x+17*z,y+4*z),(x,y+24*z),(x-17*z,y+4*z)],'#bfeaff'),k.cizgi([(x,y-34*z),(x+17*z,y+4*z),(x,y+24*z),(x-17*z,y+4*z)],7,kapali=True)) for x,y,z in ((280,540+(t*90)%60,1.2),(250,680+(t*70)%50,.9))]
 def ik(a,b,l1,l2,y=1):
     a,b=np.float64(a),np.float64(b); d=b-a; L=max(1e-3,np.hypot(*d)); u=d/L; L2=min(L,(l1+l2)*.998); b=a+u*L2 if L>L2 else b; c=(l1*l1-l2*l2+L2*L2)/(2*L2); h=math.sqrt(max(0,l1*l1-c*c)); return a+u*c+np.array([-u[1],u[0]])*h*y,b
+_ACI=np.linspace(0,2*np.pi,90,endpoint=False); _YC=np.linspace(.50,1.,11); _G=np.stack([np.outer(_YC,np.cos(_ACI)).ravel(),np.outer(_YC,np.sin(_ACI)).ravel()],1); _GR=np.repeat(_YC,90)
+def kol_ik(a,h,l1,l2,yan):
+    '''Insan kolu (Halit 30 Ara: "ters dirsek oyle kivrilamaz asla"): dirsek hep asagida ve govdenin yaninda kalir, omuz hizasina firlamaz.
+    El yakinsa kol yana acilmaz, one dogru kisalmis gorunur. El omzun ustundeyse dirsek yanda ve elden asagida. yan=-1 sol, +1 sag. Yumusak secim: poz degisirken sicramaz.'''
+    a,h=np.float64(a),np.float64(h); d=h-a; L=max(1e-3,np.hypot(*d)); T=(l1+l2)*.985
+    if L>T: h=a+d*T/L; d=h-a; L=T
+    E=_G*l1; r2=np.hypot(*(d-E).T)/l2; hx=yan*d[0]/T; hy=d[1]/T; ox=yan*E[:,0]/l1; oy=E[:,1]/l1
+    tx=.20+.62*max(0,hx)-.05*max(0,-hx); u=np.clip((hy+.25)/.55,0,1); ty=min(.92,-.05+.95*u*u*(3-2*u)+.80*max(0,1-L/T))
+    if hy<0: tx+=.45*min(1,-hy*2.2)*min(1,L/T*1.3)
+    C=1.1*(1-_GR)**2*4+1.6*np.clip(1-r2,0,1)**2+60*np.clip(r2-1.07,0,9)**2+1.5*(ox-tx)**2+1.2*(oy-ty)**2+3*np.clip(-ox-.02,0,1)**2
+    kk=np.clip((-hy-.35)/.4,0,1); kk=kk*kk*(3-2*kk); up=.05-1.0*kk; C=C+14*np.clip(up-oy,0,2)**2      # el gercekten yukarida degilse dirsek omzun ustune cikamaz
+    w=np.exp(-(C-C.min())/.10); return a+(E*w[:,None]).sum(0)/w.sum(),h
 def kapli(k,A,B,cp,p0,yan,mur):
     ic,di=(A,B) if (A[0]-p0)[0]*yan<(B[0]-p0)[0]*yan else (B,A); m=[q for q in cp if (q-p0)[0]*yan>-2]; m=m if len(m)>1 else []
     if m and np.hypot(*(m[0]-di[0]))<np.hypot(*(m[-1]-di[0])): m=m[::-1]
@@ -196,6 +208,20 @@ def uzuv(k,a,m,b,w,renk_,golge,mur=13,sd=0,kivrim=True,kap=0):
     else: k.dol(np.vstack([A,B[::-1]]),renk_,ham=True)
     s=1 if n[len(n)//2][0]+n[len(n)//2][1]*.5>0 else -1; ic_=(1-.85*np.clip(u/.30,0,1))[:,None] if kap else .15; k.dol(np.vstack([P+n*r*s,(P+n*r*s*ic_)[::-1]]),golge,ham=True); (kapli(k,suz(A,P,r),suz(B,P,r),cp,P[0],kap,mur) if kap else (k.cizgi(suz(A,P,r),mur,.6,.6,ham=True),k.cizgi(suz(B,P,r),mur,.6,.6,ham=True)))
     if kivrim and np.dot(m-a,b-m)>0: e=len(P)//2; s2=np.sign((m-a)[0]*(b-m)[1]-(m-a)[1]*(b-m)[0]) or 1; q=P[e]-n[e]*r[e]*s2*-1; [k.cizgi([q,q+(P[e]-q)*.55+(np.float64((dx,dy)))],6,.6,.05,.1) for dx,dy in((0,-9),(4,8))]
+def gitar(k,x,y,s=1.,ac=-24,yon=1):
+    "govdenin onunde gitar; (x,y) ses deligi; sap yon tarafina ve yukari. P['onde'] icinde cagir"
+    c=k.c; c.save(); c.translate(float(x),float(y)); c.scale(s*yon,s); c.rotate(ac)
+    B=[(-150,0),(-140,-66),(-86,-96),(-30,-70),(6,-60),(54,-74),(92,-44),(98,0),(92,44),(54,74),(6,60),(-30,70),(-86,96),(-140,66)]; k.dol(B,'#d9822b'); k.kes(B); k.dol([(-170,20),(-60,60),(40,40),(120,10),(120,120),(-170,120)],'#a85a18'); k.cizgi([(-128,-40),(-90,-74),(-50,-66)],10,.1,.1,c='#ffc27a'); k.bit(); k.cizgi(B,13,kapali=True)
+    c.drawCircle(10,0,34,k.boya(k.mur)); c.drawCircle(10,0,25,k.boya('#3a1a10')); k.dol([(-104,-26),(-84,-26),(-84,26),(-104,26)],'#4a2412',ham=True)
+    S=[(60,-15),(330,-13),(330,13),(60,15)]; k.dol(S,'#5b3016',ham=True); k.cizgi(S+[S[0]],10,.9,.9,ham=True); [k.cizgi([(q,-13),(q,13)],4,.9,.9,ham=True,c='#d9c6a0') for q in range(96,326,34)]
+    K_=[(330,-20),(398,-30),(410,0),(398,30),(330,20)]; k.dol(K_,'#7a4220',ham=True); k.cizgi(K_+[K_[0]],11,.9,.9,ham=True); [(c.drawCircle(q,z*40,11,k.boya(k.mur)),c.drawCircle(q,z*40,6,k.boya('#efe6d2'))) for q in(346,368,390) for z in(-1,1)]
+    [k.cizgi([(-94,z*3.4),(392,z*3.0)],2.6,.9,.9,ham=True,c='#fff4dc') for z in(-3,-1.8,-.6,.6,1.8,3)]; c.restore()
+def gitar_pozu(t=0,hiz=9,P=None):
+    '''insan(k,ad,x,y,s,gitar_pozu(t)): bir el telde (asagi yukari vurur), bir el sapta; dirsekler dogal'''
+    v=math.sin(t*hiz); q=dict(sol=(-34,262+20*v),sag=(196+4*math.sin(t*2.2),176-3*math.sin(t*2.2)),elt=('yumruk','yumruk'),ela=(-62+10*v,150),sapkolu=1,onde=lambda k,O:gitar(k,O[0]-44,O[1]+262,1.12,-20)); q.update(P or {}); return q
+def kalkan_kol(k,x,y,boy,ac=0,ten=('#fbd0ae','#e39c78','#c0705a'),renk_='#3f62a8',golge_='#29437a',s=1.,tip='acik'):
+    "seyirci kolu: bilek, avuc ve parmaklar gorunur (yuvarlak top el YASAK). (x,y) kolun alti"
+    c=k.c; c.save(); c.translate(float(x),float(y)); c.rotate(ac); c.scale(s,s); uzuv(k,(0,0),(4,-boy*.5),(0,-boy),[84,78,70,64,58],renk_,golge_,kivrim=False); M=[(-34,-boy+10),(34,-boy+10),(32,-boy-12),(-32,-boy-12)]; k.dol(M,'#ffffff',ham=True); k.cizgi(M+[M[0]],10,.9,.9,ham=True); elcik(k,(0,-boy-14),180,tip,dict(ten=ten),1,1.15); c.restore()
 def elcik(k,p,ac,tip='yumruk',D=None,ayna=1,s=1.):
     "p bilek; ac derece: parmaklarin yonu (0=asagi)"
     T,TG,_=D['ten']; c=k.c; c.save(); c.translate(float(p[0]),float(p[1])); c.rotate(ac); c.scale(ayna*s,s)
@@ -236,7 +262,7 @@ def sapka(k,tip,yaw,P,D={}):
         A=[(330,600),(350,120),(774,120),(794,600)]; k.dol(A,'#1c1820'); k.kes(A); k.dol([(640,100),(820,100),(820,620),(680,620)],'#0e0c12'); k.bit(); k.cizgi(A+[A[0]],16,.9,.9,ham=True); R_=[(338,470),(786,470),(790,540),(334,540)]; k.dol(R_,'#7d1f3a',ham=True); k.cizgi(R_+[R_[0]],12,.9,.9,ham=True)
         V=[(230,600),(560,560),(894,600),(880,660),(560,620),(244,660)]; k.dol(V,'#1c1820'); k.cizgi(V,15,kapali=True)
 def insan(k,ad,x,y,s,P,on=None):
-    """P: kalca(dx,dy) egim(derece) sol/sag=(x,y) el hedefi (omuz ortasina gore), elt=(tip,tip) ela=(aci,aci) dirsek=(±1,±1) aysol/aysag=(x,y) topuk acisi, diz, bas=(aci), yaw, yon, I"""
+    """P: kalca(dx,dy) egim(derece) sol/sag=(x,y) el hedefi (omuz ortasina gore), elt=(tip,tip) ela=(aci,aci) dirsek: ARTIK YOK, kol_ik kendisi bulur; onde=f(k,O): govdenin onu, kollarin arkasi (gitar, kutu) aysol/aysag=(x,y) topuk acisi, diz, bas=(aci), yaw, yon, I"""
     D=KADRO[ad]; ONL,ONLG=D.get('palto') or (D['renk'] if D['ust']=='onluk' and 'renk' in D else (_ONL,_ONLG)); b=D.get('boy',1.); sis=D.get('sis',1.); c=k.c; eski,ks=k.kal,k.sade; k.kal=1.0; k.sade=s<.75; c.save(); c.translate(x,y); yon=P.get('yon',1); c.scale(s*yon,s); T,TG,TG2=D['ten']
     kx,ky=P.get('kalca',(0,0)); BC=430*b; K=np.float64((kx,-BC+ky-20)); eg=math.radians(P.get('egim',0)); GV=330*b; O=K+np.float64((math.sin(eg)*GV,-math.cos(eg)*GV)); ust=D['ust']; pn=D['pant']; pg=koyu(pn,.62)
     # bacaklar (uzun etekte yalniz etegin altindan gorunur)
@@ -252,13 +278,13 @@ def insan(k,ad,x,y,s,P,on=None):
     om=np.float64((math.cos(eg),math.sin(eg))); up=np.float64((math.sin(eg),-math.cos(eg))); G=lambda u,v:K+om*u*b*sis+up*v*b  # yerel: u yan, v yukari
     OW=98; so,sa=G(-OW,276),G(OW,276); elh=[np.float64(P.get('sol',(-150,330))),np.float64(P.get('sag',(150,330)))]; rk=D.get('renk',('#888888','#555555')); ciplak=ust in('tunik','toga','kurk'); kolr={'tunik':rk,'toga':('#fffdf5','#c3cfe0'),'kurk':rk,'onluk':(ONL,ONLG),'yelek':('#ffffff','#b9c9da'),'kazak':('#d99a2b','#a06a18'),'tulum':('#e8dcc0','#b5a680'),'kazakk':('#2f8f86','#1d5f5c')}[ust]; dr=P.get('dirsek',(1,-1)); on_=P.get('kolon',(1,1)); el_uc=[]; ck=ciplak and not D.get('uzunkol')
     def kol(i):
-        a=(so,sa)[i]; h=O+elh[i]*b; dz,bl=ik(a,h,175*b,168*b,dr[i]); uzuv(k,a,dz,bl,[92*sis*b,88*sis*b,74*b,68*b,62*b] if not ck else [84*sis*b,82*sis*b,66*b,62*b,50*b],*(kolr if not ck else (T,TG)),kap=(-1,1)[i],kivrim=not ck)
+        a=(so,sa)[i]; h=O+elh[i]*b; dz,bl=kol_ik(a,h,175*b,168*b,(-1,1)[i]); uzuv(k,a,dz,bl,[92*sis*b,88*sis*b,74*b,68*b,62*b] if not ck else [84*sis*b,82*sis*b,66*b,62*b,50*b],*(kolr if not ck else (T,TG)),kap=(-1,1)[i],kivrim=not ck)
         if ck and not(D.get('ilkel') and i==0): e=a+(dz-a)*(.64 if not D.get('ilkel') else .30); dv=(dz-a)/max(np.hypot(*(dz-a)),1e-3); nv=np.array([-dv[1],dv[0]]); r1=52*sis*b; uzuv(k,a,a+(e-a)*.5,e,[96*sis*b,98*sis*b,100*sis*b,102*sis*b,104*sis*b],*kolr,kap=(-1,1)[i],kivrim=False); Z=np.array([e+nv*r1*(1-2*u/6)+dv*(16*b if ust=='kurk' and u%2 else 0) for u in range(7)]); k.dol(np.vstack([Z,e-nv*r1*.98-dv*6,e+nv*r1*.98-dv*6]),kolr[0],ham=True) if ust=='kurk' else None; k.cizgi(Z,10,.7,.7,ham=True)
         yo=bl-dz; ac=P.get('ela',(None,None))[i]; ac=math.degrees(math.atan2(-yo[0],yo[1])) if ac is None else ac
         d=yo/max(np.hypot(*yo),1e-3); n=np.array([-d[1],d[0]])
         if ck: return (bl+d*2,ac)
         MA=[bl-d*20+n*34*b,bl+d*6+n*36*b,bl+d*6-n*36*b,bl-d*20-n*34*b]; k.dol(MA,'#ffffff' if ust in('onluk','yelek') else D.get('cubbe') or kolr[1],ham=True); k.cizgi(MA+[MA[0]],10,.9,.9,ham=True); return (bl+d*8,ac)
-    def eli(i,u): elcik(k,u[0],u[1],P.get('elt',('yumruk','yumruk'))[i],D,(1,-1)[i],1.12*(b**.6))
+    def eli(i,u): P.get('elsiz') or elcik(k,u[0],u[1],P.get('elt',('yumruk','yumruk'))[i],D,(1,-1)[i],1.12*(b**.6))
     for i in(0,1):
         if not on_[i]: u=kol(i); eli(i,u); el_uc.append((i,u))
     if ust=='onluk':
@@ -290,8 +316,11 @@ def insan(k,ad,x,y,s,P,on=None):
     bs=.305*D.get('basb',1.)*(b**.35); ba=P.get('bas',0)+math.degrees(eg)*.35; N=G(0,318); NN=[G(-34 if not D.get('kadin') else -24,300),G(-32 if not D.get('kadin') else -22,350),G(32 if not D.get('kadin') else 22,350),G(34 if not D.get('kadin') else 24,300),G(0,276)]; k.dol(NN,TG2); k.cizgi([NN[0],NN[1]],10,.6,.6); k.cizgi([NN[3],NN[2]],10,.6,.6)
     if ust in('onluk','yelek'): [ (k.dol([G(a*4,300),G(a*40,344),G(a*54,312),G(a*34,268)],'#ffffff' if a<0 else '#cfdcea',ham=True),k.cizgi([(*G(a*4,300),1),(*G(a*40,344),1),(*G(a*54,312),1),(*G(a*34,268),1),(*G(a*4,300),1)],8,.8,.8)) for a in(-1,1)]
     c.save(); c.translate(float(N[0]),float(N[1])); c.rotate(ba); c.translate(0,-22); c.scale(bs*(1.22 if D.get('ufak') else 1),bs*(.90 if D.get('ufak') else 1)); c.translate(-562,-1075); ky_=k.kal; k.kal=1.6; sac_arka(k,D); bas(k,D,P.get('I',{}),P.get('yaw',0)); D.get('sapka') and sapka(k,D['sapka'],P.get('yaw',0),P,D); k.kal=ky_; c.restore()
+    sk=P.get('sapkolu'); us=kol(sk) if sk is not None else None      # sapi tutan kol: once kol, sonra esya, en son el
+    if P.get('onde'): c.save(); P['onde'](k,O); c.restore()
+    if sk is not None: eli(sk,us)
     for i in(0,1):
-        if on_[i]:
+        if on_[i] and i!=sk:
             u=kol(i); 
             if on and i in on: c.save(); on[i](k,u); c.restore()
             eli(i,u)
