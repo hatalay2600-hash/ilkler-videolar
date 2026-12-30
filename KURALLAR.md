@@ -48,3 +48,11 @@ Her cümle için yaz: **ne görünüyor, kim ne yapıyor**. "Kişi durur, el sal
 - İngilizce video (Claude'un önerisi): bir önceki günün Türkçe videosunun İngilizcesi; çizim aynı, ses "halit" İngilizce, ekran yazıları, başlık, açıklama ve kapak İngilizce ve farklı. İlki 2 Ocak'ı 3 Ocak'a bağlayan gece. YouTube'da video dili ve başlık dili İngilizce seçilir.
 - 2 hafta denenir. Ölçü: İngilizce videoların ülke dağılımı (Türkiye payı) ve izlenme yüzdesi. Türkiye payı hâlâ yarıdan çoksa Halit'e ayrı kanal sorulur.
 - Yaz saatinde ABD 14 Mart, Avrupa 28 Mart 2027'de bizim saatle 1 saat erkene gelir; Halit'e sorulur.
+
+## 9. İlkler konu düzeni (Halit, 29 Ara 2026: "tek kalıpta gitmeyelim, tarih kalıbında")
+- İlkler tarih kanalı değil, **yapım kanalı**: nasıl bulundu, nasıl yapıldı, içinde ne var. Halit ayrıca Lego videoları atacak.
+- Dört başlık döner, aynı başlık iki gün üst üste gelmez: **Parçalarına ayır** (makineyi aç, içini göster) / **Yokken nasıl yapıyorlardı** / **Yanlışlıkla bulundu** / **Bugüne nasıl geldi**.
+- Aynı başlıktan 6-8 Shorts birikince birleşip yatay uzun video olur (ör. "Makinelerin içi").
+- Hedef Avrupa ve Amerika: tarih bilgisi istemeyen, herkesin bildiği eşya ve işler. Konu seçerken önce o bölgede tutmuş örneklere bak.
+- Çizim düzeneği: animasyon-3d/film-buz (insanlar iş yapar, sesli) ve animasyon-3d/film-makine (parçalarına ayırma). README'lerini oku.
+- 30 Ara 2026 örnekleri (Halit'e bakması için gönderildi, YAYINLANMADI): "Çölde buz" TR+EN, "İlk hesap makinesi" sözsüz. Onaylarsa Ocak planına girer; konular tekrar üretilmez.
