@@ -1,3 +1,5 @@
+> **ESKİ TARZ (30 Ara 2026).** Yeni videolar `../animasyon-2b/imza` ile çizilir. Bu klasörden yalnız `halit3d.py` (köşedeki Halit) kullanılır.
+
 # Gerçekçi 3D sahne sistemi (kod, kredi harcamaz)
 Göbeklitepe sahnesi + gerçekçi insan (tel tel saç/sakal, göz, cilt) + yürüyen tilki. `ornek/yatay-kareler.jpg` = beklenen görünüm.
 

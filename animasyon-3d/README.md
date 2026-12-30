@@ -1,3 +1,5 @@
+> **ESKİ TARZ (30 Ara 2026).** Yeni videolar `../animasyon-2b/imza` ile çizilir. Bu klasörden yalnız `halit3d.py` (köşedeki Halit) kullanılır.
+
 # ÖNCE OKU: oyunculuk ve el standardı (28 Ara 2026, kullanıcı onayladı)
 `../strateji.md` → "OYUNCULUK VE EL STANDARDI". Onaylı örnek: `ornek/pantomim/ONAYLI-ORNEK.mp4`.
 - **Konuşan, duran, tepki veren kişi:** `cekim.py` (24 kare, doğal parmak ve bilek, el durunca parmak da durur). Varsayılan `"plan":"boydan"` (ayak yere basar, altına gölge). `"yarim"` yalnız gövde ekranın alt kenarında ya da bir eşyanın arkasında bitiyorsa. İstersen `"jest":[[0,"sarkik","sarkik"],[0.6,"anlat","sarkik"],[1.8,"say","bel"]]` (saniye, sağ el, sol el); vermezsen kelimelere göre kendisi seçer, ama anlama uyan jesti elle seçmek daha iyi.

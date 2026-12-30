@@ -2,7 +2,7 @@
 Halit'in sözü: "Bir şey anlatılıyorsa arkasında o konuyla alakalı olacak. Duvarın üstünden bakıyorlardı diyorsa duvarın üstüne drone kamerasıyla bakan adamlar çiz. Kalabalık istiyorsa kalabalık çiz. Taşları taşıdılar diyor, taşıyan adamlar nerede?"
 
 **Facebook sohbetinde "devam" ya da "videoları tekrarla" = önce bu ikisi.** Ses, metin ve kelime zamanları aynı kalır (yeni ses üretme, kredi harcama); yalnız görüntü baştan çizilir. El sallayan, sahnenin önüne yapıştırılmış kişi YOK. Türkçe bitince İngilizcesi aynı görüntüyle.
-Araç: `animasyon-3d/kalabalik.py` + `ornek_kalabalik.py` (hazır iki sahne: `tas`, `duvar`), nasıl kullanılır README'de.
+Araç: `animasyon-2b/imza` (çizgi roman, KURALLAR.md). Halit 30 Ara: imza tarz bütün sohbetlerde bu. Sahne listesi aynen geçerli, kalabalık ve dron açısı çizgi romanla çizilir.
 
 ## 1. Roma duvarı (~49 sn)
 | Cümle | Ekranda ne oluyor |

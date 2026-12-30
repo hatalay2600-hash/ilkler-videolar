@@ -6,9 +6,11 @@
 Geçerli kurallar tek sayfada, `KURALLAR.md`. Aşağıdakiler onunla çelişirse geçersizdir. Eski projeyi kopyalıyorsan eski anlatıcıyı, eski karakteri ve duygu komutlarını çıkar.
 
 ## RAFTA: SÖZSÜZ VİDEODA BAŞROL HALİT (29 Ara 2026, denendi; kullanıcı: "bu şimdilik kalsın, bir önceki tarzda devam edelim")
+> **ESKİ ÇİZİM TARZI, KULLANILMAZ (30 Ara 2026).** Yerine KURALLAR.md "İMZA TARZ: ÇİZGİ ROMAN". Buradan yalnız çizimle ilgisi olmayan bilgi alınır.
 **KULLANILMAZ.** Sözsüz videolar önceki tarzda sürer: yeni karakterler (OYUNCULUK VE EL STANDARDI), Halit halkası YOK (30 Ara 2026), konu ve düzen "SÖZSÜZ GLOBAL VİDEO" bölümündeki gibi. Kullanıcı kendisi istemeden önerme ve yapma. Araç duruyor: `animasyon-3d/halit_rol.py`, `rol_kutuk.py`, `ornek_rol_film.py`.
 
 ## USTA İŞİ: MEKÂN, EŞYA, ÇEKİM (29 Ara 2026, kullanıcı: "arka plan, çekimler, çizimler gerçekçi olacak… artık bir profesyonel gibi hareket etmen lazım, her şey en iyisi en kalitelisi olmalı, sürekli düzelttiriyorum") — BÜTÜN KANALLAR (Leo'nun sade tarzı hariç)
+> **ESKİ ÇİZİM TARZI, KULLANILMAZ (30 Ara 2026).** Yerine KURALLAR.md "İMZA TARZ: ÇİZGİ ROMAN". Buradan yalnız çizimle ilgisi olmayan bilgi alınır.
 - **Mekân ve ana nesne `animasyon-3d/mekan.py` ile** (Blender Cycles, kredi harcamaz): gerçek gök, güneş, doku, gölge, uzakta pus. Örnek sahne: `ornek_magara.py` (mağara + deri ayakkabı), beklenen görünüm `ornek/gercekci-mekan.jpg`. Sahne bir kere çizilir, `hareketli.py` ona gerçek kamera hareketi ve uçuşan toz verir.
 - **Kullanıcının istediği teknikler ve karşılığı:** displacement (`fbm` ile yüzey gerçekten girinti çıkıntılı), high poly (alt bölme, yüz binlerce yüz), normal map (`malzeme` içindeki kabartma), PBR (pürüz, yansıma), shadow map ve ambient occlusion (Cycles ışını kendisi yapar), volumetric smoke (`akiskan.py`: gerçek 3B akışkan hesabı, alev + duman), color grading (`ornek_film.py` → `renk`).
 - **Süre:** açı başına ~4–10 dk (1080x1920, 22–30 ışın), arka planda; `akiskan.py` 9 sn ateş/duman ~3 dk. Önce `.25` ölçekte dene, GÖZLE bak, düzelt, sonra tam çiz. Çizim sürerken başka çizim açma.
@@ -60,6 +62,7 @@ Tespit: 31 eski kapağın hepsi lacivert zemin + sarı yazı + kırmızı etiket
 Yayınlanmış ve 28–31 Ara için zamanlanmış videolara dokunulmaz.
 
 ## OYUNCULUK VE EL STANDARDI — BÜTÜN KANALLAR, DİKEY VE YATAY (28 Ara 2026, kullanıcı onayladı: "sen tüm videoları bu tarzda yap, karakter böyle olsun, yatay dikey tüm sohbetlerdeki karakterler böyle olsun"; parmak ve bilek için: "bu videodakiler güzel, doğallık var")
+> **ESKİ ÇİZİM TARZI, KULLANILMAZ (30 Ara 2026).** Yerine KURALLAR.md "İMZA TARZ: ÇİZGİ ROMAN". Buradan yalnız çizimle ilgisi olmayan bilgi alınır.
 Ölçü: `animasyon-3d/ornek/pantomim/ONAYLI-ORNEK.mp4` (kütük üstündeki polis). Yeni video yapmadan önce bir kez aç, bak. Çizim, parmak, bilek ve bel hareketi bunun altında kalmaz.
 - **Görünüm:** `animasyon-3d` karakterleri, aynı çizgi ve gölge. Tip her videoda farklı (aşağıdaki "Tip ve kurgu tekrarı yasak"), örnekteki polis kopyalanmaz.
 - **Parmak ve bilek (29 Ara düzeltmesi, kullanıcı: "parmakların sürekli hareket etmesi itici duruyor"):** el durunca parmak da DURUR. Parmak yalnız el bir jeste giderken onunla açılıp kapanır, bilek kolu biraz geriden izler. Sürekli kıpırtı, havada salınan el, her kelimede inip kalkan el yok. Bunu `canli.py` verir. Konuşan/duran kişi `cekim.py` ile çizilir; o da artık `canli.py` + `oyun.py` kullanır. Eski `hareket.py` sabit elleriyle kullanılmaz ("yuru" hariç).
@@ -86,6 +89,7 @@ Neden: heyecanlanma, iç çekme, bağırma komutları yapay zekâyla yapılan b�
 - **Kapsam:** Halit'in anlattığı her şey, Türkçe ve İngilizce. Drama ve kitap videolarında başka karakterlerin repliği role göre oynanabilir, anlatıcı sakin kalır. Leo'da çocuk karakterlerin neşesi sürer, Halit'in cümleleri sakin ve sıcak.
 
 ## HALİT HEP GÖRÜNÜR — SESLİ BÜTÜN VİDEOLAR, BÜTÜN OTURUMLAR; SÖZSÜZDE YOK (28 Ara 2026, kullanıcı ONAYLADI: "tamam olmuş, bunu tüm videolara empoze et, tüm oturumlarda uyarla, tüm videolarda olsun")
+> **ESKİ ÇİZİM TARZI, KULLANILMAZ (30 Ara 2026).** Yerine KURALLAR.md "İMZA TARZ: ÇİZGİ ROMAN". Buradan yalnız çizimle ilgisi olmayan bilgi alınır.
 **Başlangıç: HEMEN (29 Ara 2026, kullanıcı: "kurallar tüm sohbetlerde okunmuyor, Facebook kanalı eskisi gibi").** Eski "1 Ocak'ta başlar" notu KALKTI. Bundan sonra üretilen her video, hangi gün yayınlanacaksa yayınlansın, yeni halkayla çıkar; eski küçük anlatıcı (`HalitKucuk`) hiçbir yeni videoda kullanılmaz. Yalnız daha önce BİTMİŞ videolar yeniden yapılmaz. Kontrol: `kontrol/sablon_kontrol.py yeni.json video.mp4` halkayı videonun içinde arar, yoksa DÜZELT der.
 **Teslim şartı:** video gönderilmeden ya da zamanlanmadan önce ilk, orta ve son kareye bakılır. Üçünde de Halit sol alt halkada yoksa video bitmemiştir.
 - Halit'in anlattığı her videoda gerçek yüzü **ilk kareden son kareye** ekrandadır; sahne değişince kaybolmaz.
@@ -104,6 +108,7 @@ Neden: heyecanlanma, iç çekme, bağırma komutları yapay zekâyla yapılan b�
 - **Hassas konu (ölüm, katliam, afet):** ŞABLON YASAĞI sürer, o videoda görünmez.
 
 ## YENİ KARAKTERLER — BÜTÜN VİDEOLAR (27 Ara 2026, kullanıcı: "tüm videolar o karakterlerle çıksın")
+> **ESKİ ÇİZİM TARZI, KULLANILMAZ (30 Ara 2026).** Yerine KURALLAR.md "İMZA TARZ: ÇİZGİ ROMAN". Buradan yalnız çizimle ilgisi olmayan bilgi alınır.
 - `animasyon-3d/` içindeki 125 karakter (adlar `karakterler.py`, görünüm `sayfalar/*.jpg`) artık videoların **varsayılan insanlarıdır**; Remotion'daki `Insan`/`karakterSeti` figürlerinin yerine geçer. Halit için yukarıdaki HALİT HEP GÖRÜNÜR bölümü geçerlidir.
 - **Kurulum:** `bash animasyon-3d/kur.sh`. **Hareket + ağız:** `cd /home/claude/toon && python3 cekim.py plan.json <video>/public/karakter` (kelime zamanı verilince ağız sese uyar; kare ~3-4 sn, bu yüzden çekimleri kısa tut, işi arka planda yürüt). **Remotion:** `animasyon-3d/KareKarakter.tsx`.
 - Çağa uyan karakter seçilir. Arşivde o çağ yoksa (Osmanlı, Selçuklu, Orta Çağ…) `karakterler.py`'ye yeni tarif yazılır, depoya eklenir; bir daha çizilmez. Aynı kişi üst üste iki videoda başrol olmaz, koyu kahve ten yok.
@@ -324,6 +329,7 @@ Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
 - Kanalda eski, konu dışı 2 oyuncak videosu var (9XKo_W3VLuw robot araba, Ig3HSw2vgZw blok çiçek). Hâlâ izleniyor; tarih izleyicisi dışında kitle getiriyor. Karar kullanıcıda.
 
 ## Animasyon kalitesi (15 Ara 2026, kullanıcı onayladı — bütün kanallar)
+> **ESKİ ÇİZİM TARZI, KULLANILMAZ (30 Ara 2026).** Yerine KURALLAR.md "İMZA TARZ: ÇİZGİ ROMAN". Buradan yalnız çizimle ilgisi olmayan bilgi alınır.
 - Tarihî kişiler `donemKadrosu` ile dönem kıyafetiyle çizilir (Taş Devri, Sümer, Mısır, Roma, Bizans, Selçuklu, Moğol, Viking, Haçlı, Yeniçeri, Osmanlı...); herkesin yüzü/boyu/kilosu farklı.
 - Ten rengi açık–buğday; koyu kahve yok.
 - Haritalar gerçek dünya verisiyle (`Harita.tsx`): devlet alanları, adım adım çizilen sefer okları, savaş yeri yıldızı.
@@ -331,6 +337,7 @@ Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
 - Kullanıcı eksik gördüklerini söyleyecek, o zaman eklenecek.
 
 ## Facebook görsel tarzı (18 Ara 2026, kullanıcı kararı)
+> **ESKİ ÇİZİM TARZI, KULLANILMAZ (30 Ara 2026).** Yerine KURALLAR.md "İMZA TARZ: ÇİZGİ ROMAN". Buradan yalnız çizimle ilgisi olmayan bilgi alınır.
 - Facebook profilinde boyalı/gerçekçi çizim tarzındaki Reels'ler çok daha fazla izlendi (İlk Köy 60K, İlk Tapınak 58K, Güvercin 54K, İlk Sürü 30K); YouTube'da bu fark yok.
 - **29 Ara: `KURALLAR.md` Facebook için de aynen geçerli (Türkçe ve İngilizce).**
 - Facebook videoları (Türkçe + İngilizce, günde 2, savaş tarihi + "Who Did It First?") bu boyalı, gerçekçi tarzda yapılacak: tablo gibi sahneler + yavaş kamera hareketi, üstüne Halit'in sakin sesi, sarı halkadaki Halit (`HalitHalka`), altyazı, gerçek harita/oklar kodla.
@@ -338,6 +345,7 @@ Video uzunluğu değişikliğinden 1 hafta sonra karşılaştır.
 - Kapak: sabit kalıp yok (27 Ara, KAPAK VE BAŞLIK TEKRARI YASAK).
 
 ## Gerçekçi arka plan (18 Ara 2026, kullanıcı kararı — bütün oturumlar)
+> **ESKİ ÇİZİM TARZI, KULLANILMAZ (30 Ara 2026).** Yerine KURALLAR.md "İMZA TARZ: ÇİZGİ ROMAN". Buradan yalnız çizimle ilgisi olmayan bilgi alınır.
 - Kodla çizilen bütün videolarda arka planlar yapılabilecek en gerçekçi şekilde: dokulu gök ve bulut, puslu uzak plan, dokulu duvar/zemin/ahşap/taş, sahne ışığı ve gölge, pencere ışığı, toz/duman, renk derecelendirme (animasyon-uret skill → Atmosfer.tsx). Leo'nun sade tarzı hariç.
 - (18 Ara 2026, flaş/titreme testi) Videolar HER ZAMAN `--concurrency=1` ile render edilir; dokulu arka planlar önce PNG'ye çevrilip videoda resim olarak kullanılır. `--concurrency=2` ekranı 5 şeride bölüp yanıp söndürüyordu (kullanıcının "flaş" dediği hata).
 
