@@ -6,6 +6,8 @@ You don't get to think about it. Your arm is tired. You hold it out, and somebod
 
 That's how it was for a very long time. We could keep a fire. We couldn't make one. Lightning started it, we carried it, and if the last person fell asleep, that was it. Cold food, and eyes in the dark.
 
+So somebody had to sit up. Every night. Feed it a little, but not too much, because tomorrow you need wood too. If you've ever been the one lying awake while everybody else snores, you know exactly what they thought about the others.
+
 ### 2. Before the stick
 
 What did we have before that? Rocks. In Kenya, somebody was hitting one stone against another three point three million years ago. Whoever it was, it wasn't us. People like us didn't exist yet. The idea was simple. The stone breaks, and the broken side cuts.
@@ -28,9 +30,9 @@ So now you can make it again. But it's wet out, and it's windy, and making it is
 
 With a fire to come back to, you go after bigger things. In Germany they found wooden spears, about two hundred thousand years old, lying among the bones of horses. These weren't sharp sticks. Somebody chose the tree, turned it around, and made the tip from the hard end.
 
-Then you want a stone tip on it. You tie it on. It slides off. You tie it tighter. It slides off in front of everybody.
+Then you want a stone tip on it. You tie it on. It slides off. You tie it tighter. It slides off in front of everybody. And there's always one guy who says, I told you.
 
-Somebody bakes birch bark in the ashes, and black goo comes out. Touch it, and you're wearing it. Let it cool, and it's like rock. Glue. Neanderthals were making it around two hundred thousand years ago. The people we use as an insult were doing chemistry at a campfire.
+Somebody bakes birch bark in the ashes, and black goo comes out. Touch it, and you're wearing it. Let it cool, and it's like rock. Glue. Neanderthals were making it around two hundred thousand years ago. The people we use as an insult were doing chemistry at a campfire. And it isn't easy. Too hot, and the bark just burns. Too cool, and nothing comes out. Somebody ruined a lot of bark before the first drop.
 
 ### 5. Not everything is dinner
 
@@ -40,7 +42,7 @@ What did she hang it on? Somebody had to twist a string. Take the soft part unde
 
 Put that string on a bent branch, and you have a bow. In South Africa there are small stone points that look a lot like arrowheads, more than sixty thousand years old. For the first time, dinner doesn't see your face.
 
-Others tied logs together. We think. We never found the raft. We only found people in Australia, and you can't walk to Australia.
+Others tied logs together. We think. We never found the raft. We only found people in Australia, and you can't walk to Australia. Even with the sea lower than it is now, one stretch of open water was close to a hundred kilometers. Somebody stood on a beach and said, we're going. I'd really like to know what the others said.
 
 ### 6. The hand
 
@@ -48,13 +50,13 @@ On the way there, on an island in Indonesia, somebody stops in a cave. The fire 
 
 He takes the hand away. The hand stays.
 
-It's at least sixty-seven thousand, eight hundred years old. It's the oldest cave art we know of. He didn't leave a name, or a date, or a reason. If you ask me, it says the same thing we still scratch on school desks. I was here.
+It's at least sixty-seven thousand, eight hundred years old. It's the oldest cave art we know of. He didn't leave a name, or a date, or a reason. If you ask me, it says the same thing we still scratch on school desks. I was here. Please don't try it on the living room wall.
 
 ### 7. Cold
 
 Then you walk north, and it gets cold. A fur on your shoulders is fine until the wind finds the gap. You hold it closed with one hand. Now you have one hand.
 
-In Siberia somebody takes a bird bone, thins it down, and makes a hole in one end. A needle. Forty thousand years old, some say fifty. Suddenly there are sleeves. A hood. Trousers. One small hole in a bone, and we could live in places where we had no business living.
+In Siberia somebody takes a bird bone, thins it down, and makes a hole in one end. A needle. Forty thousand years old, some say fifty. Suddenly there are sleeves. A hood. Trousers. One small hole in a bone, and we could live in places where we had no business living. Think how many of them snapped before one didn't. You spend two evenings on it, you push it through the leather, and crack. You sit there with half a needle. Then you pick up another bone.
 
 The nights are long, so people sit. In Germany somebody spends weeks cutting a mammoth tusk into a person with the head of a lion. Nobody had ever seen one of those. It wasn't in the world. It was only in somebody's head, and now it's standing by the fire.
 
@@ -62,7 +64,7 @@ In another cave in those same hills, somebody blows into a vulture bone, and it 
 
 ### 8. Somebody carried them
 
-Far south, in Borneo, a child has lost a foot. It wasn't an animal. It was cut, clean, on purpose, thirty-one thousand years ago. No hospital. No soap. You'd think you know how this ends.
+Far south, in Borneo, a child has lost a foot. It wasn't an animal. It was cut, clean, on purpose, thirty-one thousand years ago. No hospital. No soap. You'd think you know how this ends. Somebody had to hold that child still. Nobody ever writes about that person.
 
 The bone healed. That child lived another six to nine years, in a country that is all cliffs. Think about that. Somebody came back with food. Every day. For years.
 
@@ -74,7 +76,7 @@ It died young. They buried it with two people. You don't do that for a tool.
 
 ### 9. Somebody ruins dinner
 
-In China, about twenty thousand years ago, clay goes into the fire soft and comes out hard. A pot. For the first time you can walk away from the food and it cooks by itself. Soup is a big deal when half the camp has no teeth.
+In China, about twenty thousand years ago, clay goes into the fire soft and comes out hard. A pot. For the first time you can walk away from the food and it cooks by itself. Soup is a big deal when half the camp has no teeth. Somebody dropped the first one, of course. I can't prove it. I'm still sure of it.
 
 In Jordan, somebody crushes wild seeds, adds water, slaps it on a hot stone, and starts talking to a friend. Burnt. They throw it in the fire. And because it burned, it lasted. Fourteen thousand four hundred years later, we dug it up. The oldest bread anybody has found is one somebody ruined.
 
@@ -90,7 +92,7 @@ The goats used to be over there. Now they're in here. At one old village in Turk
 
 Grain brings mice. Mice bring a cat. On Cyprus, nine and a half thousand years ago, a person was buried with a cat lying next to them. There were no wild cats on Cyprus. Somebody brought it over the sea. Think about that trip. Think about the cat.
 
-And yes, there were boats. The oldest one we have is a log somebody scraped hollow, ten thousand years ago. It isn't pretty. It floats.
+And yes, there were boats. The oldest one we have is a log somebody scraped hollow, about ten thousand years ago. It isn't pretty. It floats.
 
 All that grain is hard on your teeth. In Pakistan, some nine thousand years ago, somebody has a bad one. A neighbor picks up the little drill they use for beads, looks at the tooth, and says open. The hole is still there. So are the marks of chewing after it. The patient survived the dentist.
 
@@ -100,7 +102,7 @@ They're weaving now. Plants, pulled into thread, crossed over and under. Up in G
 
 And look where the fire is. It's inside.
 
-In a town called Catalhoyuk, the houses don't have doors. You climb in through the roof, and right under that hole there's an oven. The smoke goes out where you come in. The wind can't get to it. The rain can't get to it.
+In a town called Catalhoyuk, the houses don't have doors. You climb in through the roof, and right under that hole there's an oven. The smoke goes out where you come in. The wind can't get to it. The rain can't get to it. Your neighbor's roof is your street, so you hear people walking on your ceiling. And when somebody in the family dies, they're buried under the floor, right where you sleep. They don't go far. Nobody does, anymore.
 
 Remember that stick? Somebody out in the rain, with a tired arm, looking for the next hand.
 

@@ -11,8 +11,10 @@
 
 **28 Ara 01:15:** Kullanıcı tarzı onayladı ("iyi böyle"). 0–112,9 sn bitti ve gönderildi (`bolum1-uretim/parca_0-113sn.mp4`; ses p1.mp3'ün 112,85. saniyesine kadar). SIRADAKİ: p1'in kalanı (112,9–150,9: mızrak, taş uç, huş katranı), sonra p2 ve p3. Sahneler `sahneler2.py`, pozlar `plan2.py`; gündüz ovası `gunduz=1`, gerçek harita `harita()` (npm world-atlas, /tmp/wa). Karakter çekimini `dizi.sh` ile klip klip çalıştır (cekim2 bellek sızdırıyor). İçeride 2 dk'lık ek metin de yazılacak (hedef ~11 dk). Avustralya geçişi ve Pesse kayığı kaynağından bakılmadı.
 
-## 30 Ara 2026: 1. bolum cizgi romana geciyor
-- Eski cizim (0-113 sn) kullanilmayacak; bolum bastan cizgi roman tarziyla cizilir. Ilk sahne: `animasyon-2b/imza/film_ates1.py` (YON=yatay, konu klasoru `ates1`, dosyalar `bolum1-uretim/cizgi-roman/`). Kare Halit'e gonderildi, ONAY BEKLIYOR; onaydan once devami cizilmez.
-- KADRO'ya eklendi: tasiyan, yagmur, atesdede, cirak, siyahsac (`ilkel=1`: tek omuz post, ciplak ayak).
-- motor.py: `dil='en'` iken altyazida noktali I cikmiyor.
-- Onaydan sonra: ~2 dk ek metin, sesin etiketsiz sakin yeniden okunmasi, sahne listesi, yeni kapak. Pesse kanosu ve Avustralya gecisi kaynaktan dogrulanacak.
+## 30 Ara 2026: 1. bolum cizgi roman (Halit kareyi gordu, "devam" dedi)
+- Metin tamamlandi (bolum1.md, 1846 kelime). Pesse kanosu ve Avustralya gecisi kaynaktan dogrulandi.
+- Ses: ilk uc bolum tek cekim, etiketsiz: `bolum1-uretim/cizgi-roman/ses_p1.mp3` (130,6 sn), kelimeler `kelime_tam.json`. Sonraki bolumler henuz okutulmadi.
+- 1. PARCA (0-82 sn, "Nobody asked for an update"a kadar): `film_ates1.py` 37 sahne, `ses_ates1.py`, kapak "WHO TAKES IT?". Siradaki parca: "One night somebody does fall asleep" (82. sn).
+- Hizli yontem: `taban.py` ile Halit'siz film cizilir, kontrol edilir, bozuk sahne yeniden cizilir, Halit en sonda `birlestir_ates1.py` ile ustune konur.
+- Yeni parcalar film_ates1.py'de: otur(), yat(), ocak(), alev(), mesale(), balta(), tas(), bel() (yakin plan el), ilkin(), f_mag, f_bozkir, f_dere, f_safak, f_oda; topo.py gercek harita.
+- Bolum tek video olarak yayinlanir; parcalar yayinlanmaz.
