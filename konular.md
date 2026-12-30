@@ -79,7 +79,7 @@ Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış ku
 - 30 Ara 2026 (sözsüz, 21:00, Halit yükler): İlk paraşüt atlayışı, Garnerin, Paris 22 Ekim 1797. HAZIR (18 sn). Kaynak: Smithsonian Air & Space, Guinness, History.com. Arşiv: sozsuz/ilk-parasut (İPTAL)
 - 31 Ara 2026 (sözsüz, 21:00, Halit yükler): Bambudan havai fişeğe (Çin MÖ 200, 850, 1100, 2027). HAZIR (24 sn). Kaynak: TIME, NPR, Smithsonian, History.com. Arşiv: sozsuz/bambu-fisek (İPTAL)
 
-- YENİ DÜZEN: Mikrodalga nasıl bulundu — 30 Ara 17:45 TR (YouTube, Instagram, TikTok), 1 Oca 01:00 EN / İnsan çalar saat (knocker-upper, Mary Smith, Londra 1931, sözsüz) — 30 Ara 21:00, Halit yükler. Kaynak: BBC, Atlas Obscura, JSTOR Daily
+- YENİ DÜZEN: Mikrodalga nasıl bulundu — 30 Ara 17:45 TR (YouTube, Instagram, TikTok), 1 Oca 01:00 EN / İnsan çalar saat (knocker-upper, Mary Smith, Londra 1931, sözsüz) — 30 Ara 21:00, Claude zamanladı. Kaynak: BBC, Atlas Obscura, JSTOR Daily
 - 30 Ara 2026 ÖRNEKLER (imza tarz çizgi roman, Halit'e gönderildi, YAYINLANMADI, konu tekrar edilmez): Roma'da çişle çamaşır (Vespasianus, 41 sn; Wikipedia Pecunia non olet, World History Encyclopedia) (yavru köpek İPTAL: Halit 30 Ara, "defalarca yaptın")
 
 ## Eylül-Kasım 2026'da yayınlananlar (YouTube'dan çıkarıldı, hepsi YAPILDI)
