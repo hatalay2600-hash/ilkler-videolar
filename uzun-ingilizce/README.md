@@ -14,7 +14,7 @@
 ## 30 Ara 2026: 1. bolum cizgi roman (Halit kareyi gordu, "devam" dedi)
 - Metin tamamlandi (bolum1.md, 1846 kelime). Pesse kanosu ve Avustralya gecisi kaynaktan dogrulandi.
 - Ses: ilk uc bolum tek cekim, etiketsiz: `bolum1-uretim/cizgi-roman/ses_p1.mp3` (130,6 sn), kelimeler `kelime_tam.json`. Sonraki bolumler henuz okutulmadi.
-- 1. PARCA (0-82 sn, "Nobody asked for an update"a kadar): `film_ates1.py` 37 sahne, `ses_ates1.py`, kapak "WHO TAKES IT?". Siradaki parca: "One night somebody does fall asleep" (82. sn).
+- 1. PARCA BITTI, Halit'e gonderildi 30 Ara (0-82 sn, "Nobody asked for an update"a kadar): `film_ates1.py` 37 sahne, `ses_ates1.py`, kapak "WHO TAKES IT?". Siradaki parca: "One night somebody does fall asleep" (82. sn).
 - Hizli yontem: `taban.py` ile Halit'siz film cizilir, kontrol edilir, bozuk sahne yeniden cizilir, Halit en sonda `birlestir_ates1.py` ile ustune konur.
 - Yeni parcalar film_ates1.py'de: otur(), yat(), ocak(), alev(), mesale(), balta(), tas(), bel() (yakin plan el), ilkin(), f_mag, f_bozkir, f_dere, f_safak, f_oda; topo.py gercek harita.
 - Bolum tek video olarak yayinlanir; parcalar yayinlanmaz.
