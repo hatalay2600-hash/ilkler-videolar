@@ -1,0 +1,319 @@
+[
+{
+"kim": "L",
+"metin": "Biscuit, look! A big farm!",
+"bosluk": 0.05
+},
+{
+"kim": "H",
+"dosya": "halit_ac.wav",
+"metin": "Hi friends, it's Halit. Today Leo and Biscuit are visiting a farm, and every animal here has its own song. But who took Biscuit's red ball?",
+"bosluk": 0.3
+},
+{
+"kim": "L",
+"metin": "Hello, farm! Hello, sun!",
+"sarki": 1,
+"mod": "song"
+},
+{
+"kim": "C",
+"metin": "Moo, baa, oink! Let's have fun!",
+"sarki": 1
+},
+{
+"kim": "L",
+"metin": "Who lives here? Come and see!",
+"sarki": 1
+},
+{
+"kim": "C",
+"metin": "Sing your song with Leo and me!",
+"sarki": 1,
+"modSon": "bed",
+"bosluk": 0.5
+},
+{
+"kim": "iN",
+"metin": "Moo! Hello, Leo! I am a cow."
+},
+{
+"kim": "L",
+"metin": "Hello, cow! What do you do?"
+},
+{
+"kim": "iN",
+"metin": "I eat green grass all day long, and I give you milk!",
+"bosluk": 0.2
+},
+{
+"kim": "iN",
+"metin": "Moo, moo, munch and chew,",
+"sarki": 1,
+"mod": "song"
+},
+{
+"kim": "C",
+"metin": "Fresh white milk for me and you!",
+"sarki": 1,
+"bosluk": 0
+},
+{
+"kim": "iN",
+"metin": "Grass is green and sky is blue,",
+"sarki": 1
+},
+{
+"kim": "C",
+"metin": "Moo means hello, I love you!",
+"sarki": 1,
+"modSon": "bed",
+"bosluk": 0.5
+},
+{
+"kim": "L",
+"metin": "Biscuit, your ball is not here.",
+"bosluk": 1.6
+},
+{
+"kim": "tV",
+"metin": "Buk-buk! I am a hen. Look, I laid an egg!"
+},
+{
+"kim": "L",
+"metin": "Wow! And who are they?"
+},
+{
+"kim": "tV",
+"metin": "My baby chicks! Peep, peep, peep!",
+"bosluk": 0.2
+},
+{
+"kim": "tV",
+"metin": "Cluck, cluck, one, two, three,",
+"sarki": 1,
+"mod": "song"
+},
+{
+"kim": "C",
+"metin": "Little chicks, come follow me!",
+"sarki": 1,
+"bosluk": 0
+},
+{
+"kim": "tV",
+"metin": "Four, five, six, run around,",
+"sarki": 1
+},
+{
+"kim": "C",
+"metin": "Peep, peep, peep, the happy sound!",
+"sarki": 1,
+"modSon": "bed",
+"bosluk": 0.5
+},
+{
+"kim": "L",
+"metin": "Is your ball in the hen house, Biscuit? No!",
+"bosluk": 1.6
+},
+{
+"kim": "oR",
+"metin": "Quack, quack! I am a duck. I live by the pond."
+},
+{
+"kim": "L",
+"metin": "Can you swim, duck?"
+},
+{
+"kim": "oR",
+"metin": "Yes! My feet are like paddles. Watch me!",
+"bosluk": 0.2
+},
+{
+"kim": "oR",
+"metin": "Quack, quack, paddle and swim,",
+"sarki": 1,
+"mod": "song"
+},
+{
+"kim": "C",
+"metin": "Splashing water, jump right in!",
+"sarki": 1,
+"modSon": "bed",
+"bosluk": 0.5
+},
+{
+"kim": "L",
+"metin": "Biscuit, the ball is not in the pond. Come on!",
+"bosluk": 1.6
+},
+{
+"kim": "kY",
+"metin": "Baa! I am a sheep. Touch my soft wool!"
+},
+{
+"kim": "L",
+"metin": "So fluffy! Like a cloud!"
+},
+{
+"kim": "kY",
+"metin": "My wool can make a warm sweater for you.",
+"bosluk": 0.2
+},
+{
+"kim": "kY",
+"metin": "Baa, baa, fluffy and white,",
+"sarki": 1,
+"mod": "song"
+},
+{
+"kim": "C",
+"metin": "Warm and cozy every night!",
+"sarki": 1,
+"modSon": "bed",
+"bosluk": 0.5
+},
+{
+"kim": "dO",
+"metin": "Oink, oink! I am a pig, and I love mud!"
+},
+{
+"kim": "L",
+"metin": "Mud? Why, pig?"
+},
+{
+"kim": "dO",
+"metin": "Pigs can't sweat like you. The mud keeps me cool!",
+"bosluk": 0.2
+},
+{
+"kim": "dO",
+"metin": "Splish, splash, roll around,",
+"sarki": 1,
+"mod": "song"
+},
+{
+"kim": "C",
+"metin": "Muddy fun all over the ground!",
+"sarki": 1,
+"modSon": "bed",
+"bosluk": 0.6
+},
+{
+"kim": "dO",
+"metin": "Come on, Biscuit! Jump in!",
+"bosluk": 0.6
+},
+{
+"kim": "L",
+"metin": "Oh no, Biscuit! You are all muddy!",
+"bosluk": 0.8
+},
+{
+"kim": "aT",
+"metin": "Neigh! I am a horse. I can run very fast!"
+},
+{
+"kim": "L",
+"metin": "Can I ride with you?"
+},
+{
+"kim": "aT",
+"metin": "Hop on! And here is a secret. I can sleep standing up!",
+"bosluk": 0.2
+},
+{
+"kim": "aT",
+"metin": "Clip, clop, trot along,",
+"sarki": 1,
+"mod": "song"
+},
+{
+"kim": "C",
+"metin": "Gallop, gallop, sing our song!",
+"sarki": 1,
+"bosluk": 0
+},
+{
+"kim": "aT",
+"metin": "Up the hill and down we go,",
+"sarki": 1
+},
+{
+"kim": "C",
+"metin": "Riding fast and riding slow!",
+"sarki": 1,
+"modSon": "bed",
+"bosluk": 0.5
+},
+{
+"kim": "L",
+"metin": "Thank you, farm friends! Let's dance!",
+"bosluk": 0.2
+},
+{
+"kim": "C",
+"metin": "Moo, buk-buk, baa, oink, neigh!",
+"sarki": 1,
+"mod": "dance"
+},
+{
+"kim": "L",
+"metin": "We love the farm, hooray, hooray!",
+"sarki": 1
+},
+{
+"kim": "C",
+"metin": "Clap your hands and stomp your feet,",
+"sarki": 1
+},
+{
+"kim": "C",
+"metin": "Farm friends dancing, what a treat!",
+"sarki": 1,
+"bosluk": 0
+},
+{
+"kim": "L",
+"metin": "Spin around and jump up high,",
+"sarki": 1
+},
+{
+"kim": "C",
+"metin": "Farm friends dancing, touch the sky!",
+"sarki": 1,
+"modSon": "bed",
+"bosluk": 0.8
+},
+{
+"kim": "L",
+"metin": "But wait... where is Biscuit's ball?",
+"bosluk": 0.6
+},
+{
+"kim": "kZ",
+"metin": "Here it is! Baa! I am the little lamb. I was playing with it!"
+},
+{
+"kim": "L",
+"metin": "A little lamb! Biscuit, you have a new friend!",
+"bosluk": 0.5
+},
+{
+"kim": "L",
+"metin": "Bye bye, farm!",
+"bosluk": 0.2
+},
+{
+"kim": "C",
+"metin": "Bye bye, Leo! Bye bye, Biscuit!",
+"bosluk": 0.5
+},
+{
+"kim": "H",
+"dosya": "halit_kapa.wav",
+"metin": "What a happy day on the farm. Which animal was your favorite, friends? See you next time.",
+"bosluk": 0.3
+}
+]
