@@ -23,6 +23,12 @@ def halit(k,t):
     i=min(int(t*12),len(L)-1)
     if i not in A.h: A.h.clear(); q=cv2.imread(L[i],-1); A.h[i]=skia.Image.fromarray(cv2.cvtColor(q,cv2.COLOR_BGRA2RGBA),colorType=skia.kRGBA_8888_ColorType,alphaType=skia.kUnpremul_AlphaType)
     c=k.c; z=.42 if YATAY else .52; c.save(); c.translate((190 if YATAY else 205)-750*z,PH-1300*z+14); c.scale(z,z); c.drawImage(A.h[i],0,0,skia.SamplingOptions(skia.FilterMode.kLinear,skia.MipmapMode.kLinear)); c.restore()
+def baslik(k,satirlar,y=360,ac=-2,cx=540,genis=740,enb=190,ara=.98):
+    '''KAPAK YAZISI: satirlar=[(yazi,renk),...]. Her satir kendiliginden sigar: kontur dahil x 150-930, ortali. kapak.json icin yazi_kutu dondurur.'''
+    X0,X1,Y0,Y1=9e9,-9e9,9e9,-9e9; f=lambda s,b:skia.Font(Kagit._kalin,b).measureText(s); en(' ',10); yy=None
+    for s,c in satirlar:
+        b=min(enb,genis*100/f(s,100)); w=f(s,b); kn=b*.21; ust=.17*b*any(q in s for q in'İÖÜĞ'); alt=.17*b*any(q in s for q in'ÇŞ,'); yy=y+ust*.6 if yy is None else yy+b*ara*.5+ust; k.yaz(s,cx,yy,b,c,kn,ac=ac); r=math.radians(abs(ac)); h=b*.40+kn/2; gw=(w/2+kn/2)*math.cos(r)+h*math.sin(r); gh=h+(w/2)*math.sin(r); X0,X1,Y0,Y1=min(X0,cx-gw),max(X1,cx+gw),min(Y0,yy-gh-ust),max(Y1,yy+gh+alt); yy+=b*ara*.5+10+alt
+    return [round(X0),round(Y0),round(X1),round(Y1)]
 def en(s,b):
     if not hasattr(Kagit,'_kalin'): Kagit(1).yaz('A',0,0,10)
     return skia.Font(Kagit._kalin,b).measureText(s)

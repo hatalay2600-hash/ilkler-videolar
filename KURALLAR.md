@@ -49,6 +49,12 @@ Her cümle için yaz: **ne görünüyor, kim ne yapıyor**. "Kişi durur, el sal
 - Soruyla açılmaz. 7–10. saniyede bir merak sorusu, cevabı sonda, ipucu verilmez. Halit'in ağzından, sade.
 - Kapak, başlık, süre ve bitiş önceki videolara benzemez.
 
+## 6b. Kapak: yazı sığar, Instagram ve TikTok'ta kapak videonun başında — BÜTÜN SOHBETLER, BÜTÜN KANALLAR (Halit, 30 Ara 2026: "insta ve tiktok için kapaklar sorun oluyor, başa koy kapağı; kapak yazıları ekrana sığmıyor, biraz daha ortalat; tüm sohbetlere ekle, bundan sonrakiler öyle gelsin")
+- **Yazı:** kapak yazısı konturuyla birlikte x 140–940 arasında, tam ortada (merkez 540), y 250–1670 içinde. Dar telefonlar 9:16'nın yanlarını kırpar. Yazıyı elle yerleştirme: `motor.py` `baslik(k,[(yazı,renk),...],y)` kendisi sığdırır, dönen kutuyu kapak.json'a `yazi_kutu` diye koy. Etiket, pul gibi okunacak küçük yazılar ve yüz de x 140–940 içinde kalır.
+- **Kontrol:** `kontrol/kapak_kontrol.py` kutu yoksa ya da taşıyorsa DÜZELT der; yazdığı `/tmp/kapak_onizleme.jpg` (solda dar telefon, sağda profil ızgarası) açılıp BAKILIR.
+- **Instagram + TikTok (Reels, drama, kitap sayfası dahil):** video `python3 animasyon-2b/imza/kapak_basa.py video.mp4 kapak.png Ad_IG_TikTok.mp4` ile hazırlanır; kapak videonun ilk 2 karesine girer, süre ve ses değişmez. Bu iki yere YALNIZ bu dosya yüklenir.
+- **YouTube:** kapaksız asıl video + ayrı kapak görseli. Halit'e elle yükleyeceği iş gidiyorsa iki dosya da adıyla gönderilir.
+
 ## 7. Teslim
 1. Saniyede bir kare çıkar, telefonda bakar gibi izle, 1–5'i tek tek karşılaştır. Kusur varsa gönderme, düzelt.
 2. `kontrol/sablon_kontrol.py` ve `kontrol/kapak_kontrol.py` "UYGUN" demeli.
