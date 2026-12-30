@@ -315,5 +315,405 @@
   "kalip": "G",
   "bitis": "dongu",
   "metin": "The first bicycle drawing is said to be by Leonardo da Vinci. It's even in books. That drawing is most likely fake. So why did the man who built the first bicycle give up on horses? Most experts think the sketch, revealed in 1974, was added much later. The real story is Germany, 1817. Karl Drais builds a wooden, two-wheeled machine with no pedals. You push it along with your feet. On June 12 he leaves Mannheim and rides about fourteen kilometers there and back in an hour. But as more riders crash into people on the sidewalks, the city bans it from sidewalks that same year. If it were up to me, Drais would get the first fine. Now, the horses. Two years earlier, Mount Tambora erupts in Indonesia. In 1816, summer never comes to Europe. No crops, expensive oats, hungry horses. According to his biographer Lessing, Drais wanted a ride that eats nothing. So it wasn't Leonardo who started the bicycle. It was a volcano."
+ },
+ {
+  "kanal": "facebook",
+  "tarih": "2026-12-30",
+  "baslik": "Roma'nın En Soğuk Sınırı: Hadrian Duvarı",
+  "sure": 48.7,
+  "kalip": "F",
+  "bitis": "cevap",
+  "metin": "Milattan sonra 122. Roma İmparatoru Hadrianus, Britanya'nın kuzeyinde kıyıdan kıyıya bir duvar ördürüyor. Yüz on yedi kilometre. Peki bu soğuk sınırda askerlere evden ne gönderiyorlardı? Sabah sis kalkmadan nöbet başlıyor. Rüzgâr hiç durmuyor, yağmur yandan vuruyor. Askerlerin çoğu Belçika'dan, Hollanda'dan, hatta Suriye'den gelmiş. Kapılarda gelen geçeni kontrol ediyorlar. Büyük ihtimal duvar savaştan çok, sınırı denetlemek için. Duvarın hemen güneyinde Vindolanda kalesi var. 1973'te orada çamurun içinden ince tahta mektuplar çıktı. İlk okunanda şöyle yazıyor: sana çoraplar, iki çift sandalet ve iki külot gönderdim. O soğukta ben de önce çorabı açardım.",
+  "usta": {
+   "mekan": "Blender Cycles ile tepelerden denize uzanan taş duvar, sisli sabah, yağmurlu nöbet, kapı kulesi, Vindolanda kalesi, kazı çukuru, ocaklı kışla; ışık ve gölge gerçek",
+   "esya": "duvar taşları tek tek, iskele, harç teknesi, sepet, amforalı araba, ipli paket, ince tahta mektup, yün çorap ve sandaletler gerçek biçimde",
+   "kisi": "miğferli Romalı askerler ve yolcular sahnenin içinde iş yaparken: taş taşıyor, devriye geziyor, sepet arıyor, gülüyor; bozuk kare yok",
+   "cekim": "dron (yarım duvar, duvar boyunca, kale avlusu), geniş (sis, kapı), yakın (paket, kazı, çorap), tam ekran harita",
+   "kadraj": "halka sol altta, asıl iş halkanın ve altyazının üstünde, kartlar üstte",
+   "bilgi": "MS 122, 117 km, Tungri/Batavi/Hamyalı birlikler, 1973 Vindolanda tableti 346 metni kaynaktan bakıldı"
+  },
+  "sahneler": [
+   {
+    "cumle": "MS 122, Hadrianus duvar ördürüyor",
+    "olay": "dron yarım duvarın üstünden geçiyor: askerler taş taşıyor, diziyor, harç karıştırıyor",
+    "arka": "insa",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Yüz on yedi kilometre",
+    "olay": "duvar tepelerin üstünden denize kadar uzanıyor, üstünde nöbetçiler yürüyor",
+    "arka": "insa",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Evden ne gönderiyorlardı?",
+    "olay": "kale kapısında ulak nöbetçiye ipli paketi uzatıyor",
+    "arka": "kale",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Sabah sis kalkmadan nöbet",
+    "olay": "sisli sabahta devriye duvarın üstünde yürüyor, biri siperden eğilip ufku gözlüyor",
+    "arka": "duvar",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Rüzgâr durmuyor, yağmur yandan vuruyor",
+    "olay": "yağmurda askerler duvarın üstünde birbirine sokulmuş üşüyor, devriye yürümeye devam ediyor",
+    "arka": "duvar",
+    "kisi": "kenarda"
+   },
+   {
+    "cumle": "Askerler Belçika, Hollanda, Suriye'den",
+    "olay": "tam ekran gerçek harita: oklar boyunca yürüyen asker kolları Britanya'ya ulaşıyor",
+    "arka": "harita",
+    "kisi": "yok"
+   },
+   {
+    "cumle": "Kapılarda gelen geçeni kontrol ediyorlar",
+    "olay": "kapıda yolcu kuyruğu, asker eğilip sepeti karıştırıyor, bir yolcu kapıdan geçiyor",
+    "arka": "kapi",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Savaştan çok denetim",
+    "olay": "tüccarın amforalı arabası durdurulmuş, asker işaretle sayım yapıyor",
+    "arka": "kapi",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Vindolanda kalesi",
+    "olay": "dron kale avlusuna iniyor: kışlalar, çadırlar, ateş başında oturan askerler",
+    "arka": "kale",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "1973'te çamurdan tahta mektuplar",
+    "olay": "kazı çukurunda diz çöken arkeolog fırçayla ince tahtayı çamurdan çıkarıyor",
+    "arka": "kazi",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Sana çoraplar, sandalet, külot gönderdim",
+    "olay": "kışlada asker paketten çıkanları sırayla havaya kaldırıp gösteriyor, arkadaşları gülüyor",
+    "arka": "kisla",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "O soğukta önce çorabı açardım",
+    "olay": "asker çorabı giymiş, ayağını ocağa uzatıp ısınıyor",
+    "arka": "kisla",
+    "kisi": "boydan"
+   }
+  ]
+ },
+ {
+  "kanal": "facebook-en",
+  "tarih": "2026-12-30",
+  "baslik": "Rome's Coldest Frontier: Hadrian's Wall",
+  "sure": 49.9,
+  "kalip": "F",
+  "bitis": "cevap",
+  "metin": "AD 122. The Roman emperor Hadrian orders a wall built across northern Britain, from coast to coast. A hundred and seventeen kilometers. So what did families send to soldiers on this cold frontier? The watch starts before the fog lifts. The wind never stops, and the rain comes in sideways. Most of the soldiers came from Belgium, the Netherlands, even Syria. At the gates, they check everyone who passes. The wall was most likely more about controlling the border than fighting. Just south of it stands the fort of Vindolanda. In 1973, thin wooden letters came out of the mud there. The first one read says: I've sent you socks, two pairs of sandals and two pairs of underpants. In that cold, I'd open the socks first too.",
+  "usta": {
+   "mekan": "Blender Cycles ile tepelerden denize uzanan taş duvar, sisli sabah, yağmurlu nöbet, kapı kulesi, Vindolanda kalesi, kazı çukuru, ocaklı kışla; ışık ve gölge gerçek",
+   "esya": "duvar taşları tek tek, iskele, harç teknesi, sepet, amforalı araba, ipli paket, ince tahta mektup, yün çorap ve sandaletler gerçek biçimde",
+   "kisi": "miğferli Romalı askerler ve yolcular sahnenin içinde iş yaparken: taş taşıyor, devriye geziyor, sepet arıyor, gülüyor; bozuk kare yok",
+   "cekim": "dron (yarım duvar, duvar boyunca, kale avlusu), geniş (sis, kapı), yakın (paket, kazı, çorap), tam ekran harita",
+   "kadraj": "halka sol altta, asıl iş halkanın ve altyazının üstünde, kartlar üstte",
+   "bilgi": "MS 122, 117 km, Tungri/Batavi/Hamyalı birlikler, 1973 Vindolanda tableti 346 metni kaynaktan bakıldı"
+  },
+  "sahneler": [
+   {
+    "cumle": "MS 122, Hadrianus duvar ördürüyor",
+    "olay": "dron yarım duvarın üstünden geçiyor: askerler taş taşıyor, diziyor, harç karıştırıyor",
+    "arka": "insa",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Yüz on yedi kilometre",
+    "olay": "duvar tepelerin üstünden denize kadar uzanıyor, üstünde nöbetçiler yürüyor",
+    "arka": "insa",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Evden ne gönderiyorlardı?",
+    "olay": "kale kapısında ulak nöbetçiye ipli paketi uzatıyor",
+    "arka": "kale",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Sabah sis kalkmadan nöbet",
+    "olay": "sisli sabahta devriye duvarın üstünde yürüyor, biri siperden eğilip ufku gözlüyor",
+    "arka": "duvar",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Rüzgâr durmuyor, yağmur yandan vuruyor",
+    "olay": "yağmurda askerler duvarın üstünde birbirine sokulmuş üşüyor, devriye yürümeye devam ediyor",
+    "arka": "duvar",
+    "kisi": "kenarda"
+   },
+   {
+    "cumle": "Askerler Belçika, Hollanda, Suriye'den",
+    "olay": "tam ekran gerçek harita: oklar boyunca yürüyen asker kolları Britanya'ya ulaşıyor",
+    "arka": "harita",
+    "kisi": "yok"
+   },
+   {
+    "cumle": "Kapılarda gelen geçeni kontrol ediyorlar",
+    "olay": "kapıda yolcu kuyruğu, asker eğilip sepeti karıştırıyor, bir yolcu kapıdan geçiyor",
+    "arka": "kapi",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Savaştan çok denetim",
+    "olay": "tüccarın amforalı arabası durdurulmuş, asker işaretle sayım yapıyor",
+    "arka": "kapi",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Vindolanda kalesi",
+    "olay": "dron kale avlusuna iniyor: kışlalar, çadırlar, ateş başında oturan askerler",
+    "arka": "kale",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "1973'te çamurdan tahta mektuplar",
+    "olay": "kazı çukurunda diz çöken arkeolog fırçayla ince tahtayı çamurdan çıkarıyor",
+    "arka": "kazi",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Sana çoraplar, sandalet, külot gönderdim",
+    "olay": "kışlada asker paketten çıkanları sırayla havaya kaldırıp gösteriyor, arkadaşları gülüyor",
+    "arka": "kisla",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "O soğukta önce çorabı açardım",
+    "olay": "asker çorabı giymiş, ayağını ocağa uzatıp ısınıyor",
+    "arka": "kisla",
+    "kisi": "boydan"
+   }
+  ]
+ },
+ {
+  "kanal": "facebook",
+  "tarih": "2026-12-30",
+  "baslik": "Keops'un Taşlarını Taşıyan Adam",
+  "sure": 43.4,
+  "kalip": "E",
+  "bitis": "soru",
+  "metin": "Bu taş, Keops Piramidi'nin dış kaplamasına gidecek. Nil'in doğu kıyısında, Tura'daki ocaktan çıkıyor. Bembeyaz kireçtaşı. Peki bu taşları taşıyan adamın adını bugün nereden biliyoruz? Taş bakır keskiyle kesiliyor, kızağa yükleniyor. Nil taşınca kanallar doluyor, taş tekneye biniyor ve karşıya, Giza'ya geçiyor. Ekip kırk kişi. Maaşları ekmek ve bira. Mezarları da piramidin yanında, yani köle değil işçiler. Bira maaşı olsa sabah kimse işe geç kalmazdı herhalde. Ekibin başında Merer adında bir müfettiş var. Her gününü papirüse yazmış. 2013'te Kızıldeniz kıyısında bulunan bu defter, bilinen en eski yazılı papirüs. Sen olsan o deftere ne yazardın?",
+  "usta": {
+   "mekan": "Blender Cycles ile basamaklı Tura ocağı, Nil kıyısı ve palmiyeler, fırın evleri, işçi mezarlığı, inşaat halindeki basamaklı piramit; güneş gölgeleri, uzak pus",
+   "esya": "kireçtaşı bloklar bevelli, ahşap kızak ve ip, bakır keski ve tokmak, kürekli tekneler, ekmek ve testiler, papirüs ve kırmızı boya yazı gerçek biçimde",
+   "kisi": "peştamallı Mısırlı işçiler sahnenin içinde iş yaparken: çekiyor, vuruyor, kürek çekiyor, yiyor; gölgeleri yere düşüyor, bozuk kare yok",
+   "cekim": "dron (ocak, Nil'de tekneler), geniş (40 kişi, piramit tepesi), yakın (toz silme, boya yazı, keski), tam ekran harita",
+   "kadraj": "halka sol altta, kişiler ve iş halkanın ve altyazının üstünde, kartlar üstte gökyüzünde",
+   "bilgi": "Tura doğu kıyı, 40 kişilik ekip, ekmek ve bira, işçi mezarları, Merer, Vadi el-Cerf 2013 kaynaktan bakıldı"
+  },
+  "sahneler": [
+   {
+    "cumle": "Bu taş Keops'un dış kaplamasına gidecek",
+    "olay": "kırk işçi beyaz taşı kızakla iple çekiyor, biri kızağın önüne su döküyor",
+    "arka": "tas",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Tura ocağı, Nil'in doğu kıyısı",
+    "olay": "basamaklı kireçtaşı ocağında onlarca işçi kaya yüzünü keskiyle oyuyor, alttakiler kızak çekiyor",
+    "arka": "ocak",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Bembeyaz kireçtaşı",
+    "olay": "diz çökmüş işçi eliyle taşın tozunu siliyor, altından beyaz taş çıkıyor",
+    "arka": "blok",
+    "kisi": "kenarda"
+   },
+   {
+    "cumle": "Adını nereden biliyoruz?",
+    "olay": "işçi fırçayla taşın yüzüne kırmızı boyayla ekip adını yazıyor",
+    "arka": "blok",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Bakır keskiyle kesiliyor",
+    "olay": "üç işçi sırayla tokmakla keskiye vuruyor, kıymıklar uçuyor",
+    "arka": "kesk",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Kızağa yükleniyor",
+    "olay": "dört işçi manivelayla bloğu kızağa itiyor, ipçiler ileride çekiyor",
+    "arka": "kesk",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Nil taşınca tekneyle Giza'ya",
+    "olay": "taş yüklü teknelerde kürekçiler kürek çekiyor, kıyıda kalabalık bekliyor",
+    "arka": "tekne",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Ekip kırk kişi",
+    "olay": "kırk işçi piramidin önünde ipe sarılmış yan yana sıralanıyor, ustabaşı yön gösteriyor",
+    "arka": "insaat",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Maaşları ekmek ve bira",
+    "olay": "fırının önünde kuyruk, iki kişi ekmek ve testi dağıtıyor, işçiler oturup yiyip içiyor",
+    "arka": "kamp",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Mezarları piramidin yanında",
+    "olay": "küçük mezarın önünde diz çöken adam testiyi bırakıyor, ailesi yanında bekliyor",
+    "arka": "mezar",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Bira maaşı olsa kimse geç kalmazdı",
+    "olay": "sabah fırının önünde işçiler sıraya girmiş, oturanlar testiden içiyor",
+    "arka": "kamp",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Ekibin başında müfettiş Merer",
+    "olay": "teknede diz çökmüş Merer papirüse yazıyor, arkasında kürekçiler kürek çekiyor",
+    "arka": "tekne",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "2013'te Kızıldeniz kıyısında bulundu",
+    "olay": "tam ekran gerçek harita: Giza'dan Vadi el-Cerf'e ok çiziliyor",
+    "arka": "harita",
+    "kisi": "yok"
+   },
+   {
+    "cumle": "Bilinen en eski yazılı papirüs",
+    "olay": "mağarada diz çöken arkeolog serili papirüsü açıp inceliyor",
+    "arka": "magara",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Sen olsan ne yazardın?",
+    "olay": "piramidin tepesinde taş yerine konmuş, ekip kollarını kaldırıp seviniyor, kamera uzaklaşıyor",
+    "arka": "insaat",
+    "kisi": "boydan"
+   }
+  ]
+ },
+ {
+  "kanal": "facebook-en",
+  "tarih": "2026-12-30",
+  "baslik": "The Man Who Moved Khufu's Stones",
+  "sure": 44.9,
+  "kalip": "E",
+  "bitis": "soru",
+  "metin": "This stone is headed for the outer casing of the Great Pyramid of Khufu. It comes from the Tura quarry, on the east bank of the Nile. Bright white limestone. So how do we know the name of the man who moved these stones? It's cut with copper chisels and loaded onto a sledge. When the Nile floods, the canals fill up, and the stone rides a boat across to Giza. The crew is forty men. Their pay is bread and beer. Their tombs are right next to the pyramid, so they were workers, not slaves. With beer for wages, I doubt anyone was late for work. The crew is led by an inspector named Merer. He wrote down his days on papyrus. Found in 2013 on the Red Sea coast, his logbook is the oldest known papyrus with writing on it. What would you have written in it?",
+  "usta": {
+   "mekan": "Blender Cycles ile basamaklı Tura ocağı, Nil kıyısı ve palmiyeler, fırın evleri, işçi mezarlığı, inşaat halindeki basamaklı piramit; güneş gölgeleri, uzak pus",
+   "esya": "kireçtaşı bloklar bevelli, ahşap kızak ve ip, bakır keski ve tokmak, kürekli tekneler, ekmek ve testiler, papirüs ve kırmızı boya yazı gerçek biçimde",
+   "kisi": "peştamallı Mısırlı işçiler sahnenin içinde iş yaparken: çekiyor, vuruyor, kürek çekiyor, yiyor; gölgeleri yere düşüyor, bozuk kare yok",
+   "cekim": "dron (ocak, Nil'de tekneler), geniş (40 kişi, piramit tepesi), yakın (toz silme, boya yazı, keski), tam ekran harita",
+   "kadraj": "halka sol altta, kişiler ve iş halkanın ve altyazının üstünde, kartlar üstte gökyüzünde",
+   "bilgi": "Tura doğu kıyı, 40 kişilik ekip, ekmek ve bira, işçi mezarları, Merer, Vadi el-Cerf 2013 kaynaktan bakıldı"
+  },
+  "sahneler": [
+   {
+    "cumle": "Bu taş Keops'un dış kaplamasına gidecek",
+    "olay": "kırk işçi beyaz taşı kızakla iple çekiyor, biri kızağın önüne su döküyor",
+    "arka": "tas",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Tura ocağı, Nil'in doğu kıyısı",
+    "olay": "basamaklı kireçtaşı ocağında onlarca işçi kaya yüzünü keskiyle oyuyor, alttakiler kızak çekiyor",
+    "arka": "ocak",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Bembeyaz kireçtaşı",
+    "olay": "diz çökmüş işçi eliyle taşın tozunu siliyor, altından beyaz taş çıkıyor",
+    "arka": "blok",
+    "kisi": "kenarda"
+   },
+   {
+    "cumle": "Adını nereden biliyoruz?",
+    "olay": "işçi fırçayla taşın yüzüne kırmızı boyayla ekip adını yazıyor",
+    "arka": "blok",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Bakır keskiyle kesiliyor",
+    "olay": "üç işçi sırayla tokmakla keskiye vuruyor, kıymıklar uçuyor",
+    "arka": "kesk",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Kızağa yükleniyor",
+    "olay": "dört işçi manivelayla bloğu kızağa itiyor, ipçiler ileride çekiyor",
+    "arka": "kesk",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Nil taşınca tekneyle Giza'ya",
+    "olay": "taş yüklü teknelerde kürekçiler kürek çekiyor, kıyıda kalabalık bekliyor",
+    "arka": "tekne",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Ekip kırk kişi",
+    "olay": "kırk işçi piramidin önünde ipe sarılmış yan yana sıralanıyor, ustabaşı yön gösteriyor",
+    "arka": "insaat",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Maaşları ekmek ve bira",
+    "olay": "fırının önünde kuyruk, iki kişi ekmek ve testi dağıtıyor, işçiler oturup yiyip içiyor",
+    "arka": "kamp",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Mezarları piramidin yanında",
+    "olay": "küçük mezarın önünde diz çöken adam testiyi bırakıyor, ailesi yanında bekliyor",
+    "arka": "mezar",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Bira maaşı olsa kimse geç kalmazdı",
+    "olay": "sabah fırının önünde işçiler sıraya girmiş, oturanlar testiden içiyor",
+    "arka": "kamp",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Ekibin başında müfettiş Merer",
+    "olay": "teknede diz çökmüş Merer papirüse yazıyor, arkasında kürekçiler kürek çekiyor",
+    "arka": "tekne",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "2013'te Kızıldeniz kıyısında bulundu",
+    "olay": "tam ekran gerçek harita: Giza'dan Vadi el-Cerf'e ok çiziliyor",
+    "arka": "harita",
+    "kisi": "yok"
+   },
+   {
+    "cumle": "Bilinen en eski yazılı papirüs",
+    "olay": "mağarada diz çöken arkeolog serili papirüsü açıp inceliyor",
+    "arka": "magara",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Sen olsan ne yazardın?",
+    "olay": "piramidin tepesinde taş yerine konmuş, ekip kollarını kaldırıp seviniyor, kamera uzaklaşıyor",
+    "arka": "insaat",
+    "kisi": "boydan"
+   }
+  ]
  }
 ]

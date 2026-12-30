@@ -43,6 +43,30 @@ def poz(k,ad,f=0.,sol=1):
         _egil(P,-4); _bacak(P,'L',-6,4); _bacak(P,'R',4,3); [_hiza(k,P,q,w(1.9*g,10.4,4.6),(g,-.8,-.3),(-.5*g,0,1),.5) for q,g in(('L',1),('R',-1))]
     elif ad=='karistir': # one egilip iki eliyle arar
         _egil(P,30); _bacak(P,'L',-12,12); _bacak(P,'R',6,6); P['head']=[('x',10)]; [_hiza(k,P,q,w(1.1*g,9.6+.6*s*g,6.2),(g,-.5,-.2),(-.2*g,-.7,.8),.45) for q,g in(('L',1),('R',-1))]
+    elif ad=='vur': # tokmakla keskiye vurur (iki el birlikte)
+        _egil(P,26); _bacak(P,'L',-16,14); _bacak(P,'R',8,8); P['head']=[('x',14)]; h=w(0,9.8+3.2*max(0,s),6.0+1.2*max(0,s)); [_hiza(k,P,q,h+np.array([.35*g,0,0]),(g,-.6,-.2),(0,.2,1),1.) for q,g in(('L',1),('R',-1))]
+    elif ad=='kaldir': # iki kolu havaya kaldirir, sevinir
+        _egil(P,-6); _bacak(P,'L',-5,4); _bacak(P,'R',5,4); P['head']=[('x',-12)]; [_hiza(k,P,q,w(2.6*g,19.0+.6*s*g,1.2),(g,.2,-.3),(0,1,.1),.3) for q,g in(('L',1),('R',-1))]
+    elif ad=='ye': # ekmegi agzina goturur
+        _egil(P,4); _bacak(P,'L',-4,3); _bacak(P,'R',4,3); _hiza(k,P,'R',w(-.5,14.6-.6*max(0,s),1.9),(-1,-.5,-.6),(0,.4,1),.6); _hiza(k,P,'L',w(1.2,11.6,2.4),(1,-.6,-.4),(-.4,.2,1),.6)
+    elif ad=='yaz': # one egilmis, sol el tahtayi tutar, sag el yazar
+        _egil(P,34); _bacak(P,'L',-30,40); _bacak(P,'R',-10,30); P['head']=[('x',18)]; _hiza(k,P,'L',w(1.6,9.0,5.6),(1,-.6,-.2),(-.3,-.2,1),.6); _hiza(k,P,'R',w(-.4+.5*s,9.4,6.2),(-1,-.5,-.2),(.3,-.5,1),[.2,.1,1,1,1])
+    elif ad=='kurek': # oturmus kurek ceker
+        _egil(P,8+22*c); _bacak(P,'L',-82,96); _bacak(P,'R',-82,96); P['head']=[('x',-10-8*c)]; [_hiza(k,P,q,w(1.6*g,10.6-2.2*c,3.4+2.6*c),(g,-.5,-.6),(0,.3,1),1.) for q,g in(('L',1),('R',-1))]
+    elif ad=='otur': # yere oturmus, ekmek yer / testiden icer
+        _egil(P,10); _bacak(P,'L',-84,70); _bacak(P,'R',-78,94); P['head']=[('x',-6*max(0,s))]; _hiza(k,P,'R',w(-.5,15.0-1.4*max(0,-s),2.0+1.2*max(0,-s)),(-1,-.5,-.6),(0,.4,1),.6); _hiza(k,P,'L',w(1.8,10.2,3.6),(1,-.6,-.4),(-.4,.2,1),.6)
+    elif ad=='diz': # diz cokmus, onundeki seye uzanir (yazar / birakir / siler)
+        _egil(P,30); _bacak(P,'L',-70,110); _bacak(P,'R',10,120); P['head']=[('x',20)]; _hiza(k,P,'R',w(-.8+.8*s,7.0,6.4),(-1,-.5,-.2),(.3,-.6,1),[.2,.1,1,1,1]); _hiza(k,P,'L',w(1.6,7.4,5.8),(1,-.6,-.2),(-.3,-.4,1),.5)
+    elif ad=='dur': # ayakta bekler, hafif agirlik degistirir
+        _egil(P,2+1.5*s,1.5*c); _bacak(P,'L',-3-2*s,3); _bacak(P,'R',3+2*s,3); P['head']=[('y',8*c),('x',-4)]; [_hiza(k,P,q,w(2.7*g,7.6,1.3+.15*s),(g,-.2,-.9),(0,-1,.3),.45) for q,g in(('L',1),('R',-1))]
+    elif ad=='uzat': # bir seyi (ekmek, testi, paket) one uzatir
+        _egil(P,8); _bacak(P,'L',-6,5); _bacak(P,'R',5,4); P['head']=[('x',8)]; [_hiza(k,P,q,w(1.3*g,11.6+.4*s,5.6+.6*s),(g,-.7,-.3),(-.3*g,.1,1),.55) for q,g in(('L',1),('R',-1))]
+    elif ad=='gul': # kahkaha: geriye yaslanir, eller karinda
+        _egil(P,-8+7*s); _bacak(P,'L',-4,3); _bacak(P,'R',4,3); P['head']=[('x',-18+8*s)]; [_hiza(k,P,q,w(1.6*g,10.2+.3*s,2.4),(g,-.6,-.5),(-.4*g,-.6,.7),.5) for q,g in(('L',1),('R',-1))]
+    elif ad=='ayak': # sirada oturur, bir ayagini ileri (atese) uzatir, elleri dizinde
+        _egil(P,-6+2*s); _bacak(P,'L',-84,84); _bacak(P,'R',-70,8); P['head']=[('x',-6)]; _hiza(k,P,'L',w(1.6,9.0,3.6),(1,-.5,-.4),(0,-.6,.8),.5); _hiza(k,P,'R',w(-1.4,8.8,4.0),(-1,-.5,-.4),(0,-.6,.8),.5)
+    elif ad=='gosterir': # oturur, iki eliyle bir seyi havaya kaldirip gosterir
+        _egil(P,0); _bacak(P,'L',-84,84); _bacak(P,'R',-84,84); P['head']=[('x',-12)]; [_hiza(k,P,q,w(2.4*g,12.6+.5*s,4.2),(g,-.6,-.3),(-.4*g,.2,1),.6) for q,g in(('L',1),('R',-1))]
     return P
 def _mal(ad,c,ru=.8,me=0,puruz=.25,ol=40):
     m=bpy.data.materials.new(ad); m.use_nodes=True; t=m.node_tree; n=t.nodes; b=n['Principled BSDF']; b.inputs['Base Color'].default_value=(*c,1); b.inputs['Roughness'].default_value=ru; b.inputs['Metallic'].default_value=me
