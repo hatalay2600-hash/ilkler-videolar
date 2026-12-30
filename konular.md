@@ -1,6 +1,7 @@
 # İlkler — işlenmiş konular (tekrar yapma!)
 
-Yeni bölüm seçmeden önce bu listeye bak; yayın sonrası buraya ekle.
+Yeni konu seçmeden önce `python3 kontrol/konu_kontrol.py kelime1 kelime2 ...` çalıştır (konunun nesnesi, kişisi, yeri; Türkçe). Eşleşme çıkarsa konu YAPILMAZ. Yayın sonrası buraya ekle, satır silme.
+30 Ara 2026: 14-23 Aralık satırları bir birleştirmede silinmişti, hasta köpek bu yüzden ikinci kez yapılıyordu. Liste YouTube kanalından baştan kuruldu.
 Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış kuralları).
 
 ## Shorts (YouTube'da yayınlanan)
@@ -35,6 +36,19 @@ Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış ku
 - İlk gülen surat (Karkamış testisi, Gaziantep) — 11 Ara 20:00
 - İlk dünya haritası (Babil, Imago Mundi) — 12 Ara 13:00
 - İlk CV (Leonardo'nun Sforza mektubu) — 12 Ara 20:00
+- İlk gazete (Relation, Carolus 1605) — 14 Ara 17:45
+- İlk reklam (Jinan Liu iğne dükkânı, beyaz tavşan) — 15 Ara
+- İlk elbise (Tarkhan elbisesi) — 16 Ara
+- İlk protez (Kahire tahta ayak parmağı) — 17 Ara
+- Bakılan hasta köpek (Bonn-Oberkassel, 14.000 yıl) — 18 Ara
+- Göbeklitepe — 3 Kas ve 19 Ara
+- Theon'un küs çocuk mektubu — 20 Ara
+- Onfim, 800 yıllık ödev, şövalye çizimi — 21 Ara
+- Demir tasmalı kediler (Berenike) — 22 Ara 13:15
+- İlk biberon (Bavyera, hayvan şekilli) — 22 Ara 17:45
+- İlk hız cezası (Walter Arnold, bisikletli polis) — 23 Ara 13:15
+- Bertha Benz, arabayla ilk uzun yol — 23 Ara 17:45
+- Pompei'de duvarda aşk kavgası — 24 Ara 13:15
 - İlk çorap (V&A, Mısır, iki parmaklı) — 24 Ara 17:45
 - İlk gözlük (Pisa 1286, Alessandro della Spina, Treviso freski 1352) — 25 Ara 13:15
 - Lego'nun yangını (Godtfred 1924, patent 1958) — 25 Ara 17:45
@@ -50,7 +64,6 @@ Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış ku
 - En uzun yıl, 445 gün (Sezar, MÖ 46) — 30 Ara 17:45
 - Babil'de yılbaşı, krala tokat (Akitu) — 31 Ara 13:15
 - İlk yılbaşı topu (New York 1907, Jacob Starr) — 31 Ara 17:45
-- Sıradaki planlanan: İlk gazete (Acta Diurna / Relation 1605) — doğrula
 - Eski dönem (vidIQ öncesi, elle yüklenen): ilk bira, ilk tekerlek, ilk at binme, ilk taş alet, el baltası, ilk mumya, ilk altın
 
 ## Yatay / uzun
@@ -66,4 +79,20 @@ Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış ku
 - 30 Ara 2026 (sözsüz, 21:00, Halit yükler): İlk paraşüt atlayışı, Garnerin, Paris 22 Ekim 1797. HAZIR (18 sn). Kaynak: Smithsonian Air & Space, Guinness, History.com. Arşiv: sozsuz/ilk-parasut
 - 31 Ara 2026 (sözsüz, 21:00, Halit yükler): Bambudan havai fişeğe (Çin MÖ 200, 850, 1100, 2027). HAZIR (24 sn). Kaynak: TIME, NPR, Smithsonian, History.com. Arşiv: sozsuz/bambu-fisek
 
-- 30 Ara 2026 ÖRNEKLER (imza tarz çizgi roman, Halit'e gönderildi, YAYINLANMADI, konu tekrar edilmez): Mikrodalga nasıl bulundu (Percy Spencer, 48 sn) / Roma'da çişle çamaşır (Vespasianus, 41 sn; Wikipedia Pecunia non olet, World History Encyclopedia) / 14.000 yıl önce bakılan hasta yavru köpek (Bonn-Oberkassel, 44 sn; National Geographic, Smithsonian, Leiden Üniv.)
+- 30 Ara 2026 ÖRNEKLER (imza tarz çizgi roman, Halit'e gönderildi, YAYINLANMADI, konu tekrar edilmez): Mikrodalga nasıl bulundu (Percy Spencer, 48 sn) / Roma'da çişle çamaşır (Vespasianus, 41 sn; Wikipedia Pecunia non olet, World History Encyclopedia) (yavru köpek İPTAL: Halit 30 Ara, "defalarca yaptın")
+
+## Eylül-Kasım 2026'da yayınlananlar (YouTube'dan çıkarıldı, hepsi YAPILDI)
+- Eylül: ampul (Edison), akımlar savaşı (Tesla), telefon (Bell, Gray), uçuş (Wright), fotoğraf (Daguerre), bilgisayar (Babbage, Ada), aşı (Jenner), para (Lidya), yazı (Sümer), saat (güneş, su saati), harita (Eratosthenes), müzik aleti (kemik flüt), oyun (Senet), araba (Karl Benz), robot (El Cezeri), internet (ARPANET), uzay yolculuğu (Gagarin), antibiyotik (penisilin), buhar makinesi, dondurma, gözlük, kitap (Gutenberg), pusula, pil (Volta)
+- Ekim 1-18: sinema filmi, çikolata, saat kulesi (Prag), köprü, çatal bıçak, sabun, ayna, şemsiye, paratoner, telgraf, radyo, televizyon, uydu, uzaya giden köpek (Layka), uzay yürüyüşü, Ay'a ilk adım, Mars'tan ilk kareler, yapay zekâ, mikroçip, cep telefonu, e-posta, web sitesi, röntgen, anestezi, kan nakli, organ nakli, tüp bebek, klonlama, DNA, gen düzenleme, insan genomu, protein tahmini, yapay hücre, kök hücre, kalp nakli, kalp pili, yapay kalp
+- Ekim 19-31: beyin çipi, sürücüsüz araba, roket inişi, kara delik, yerçekim dalgası, dış gezegen, uzay teleskobu, Webb, büyük patlama, evren haritası, karanlık madde, karanlık enerji, kozmik şişme, taş alet, el baltası, ateş, mızrak, yapıştırıcı, kıyafet, takı, ok ve yay, deniz yolculuğu, mağara resmi, dikiş iğnesi, müzik aleti
+- Kasım: heykel, evcil köpek, çanak çömlek, ekmek, Göbeklitepe, tarım, evcilleştirilen sürü, Çatalhöyük, ayna, dokuma kumaş, metal (bakır), sulama kanalı, tekerlek, şehir, yazı, tunç, para (ağırlık), piramit, papirüs, takvim (Mısır yılbaşı), ip (Neandertal), bira, kütük kayık, dişe delik (9.000 yıl), şarap, peynir, yelken, mumya (Chinchorro), altın (Varna), at binme, saban, cam boncuk, okul, makyaj
+- Kasım hayvanlar: güvercin taş yer, ahtapot, baykuş, kurbağa, zürafa, arı kovanı, kedi düşüşü, deve hörgücü, yunus uykusu, su ayısı, bal, wombat, flamingo, denizatı
+
+## Facebook'ta yapılanlar (1-9. gün)
+- Edison ve Swan, ataların dişleri, Fatih'in karadan gemileri, Truva atı, Pelusium kedileri, Mezopotamya yemeği, Zanzibar 1896, Lidya sikkesi, Kamikaze, Meucci ve telefon, Viking baskını (Lindisfarne), Göbeklitepe, Roma'nın çöküşü (476), Arap rakamları, Halkın Haçlı Seferi, Marconi ve Tesla, Rum ateşi, Farnsworth televizyon
+
+## Birden çok kez yapılmış olanlar (bir daha ASLA)
+- köpek (1 Kas, 18 Ara, 27 Ara uzun video, 30 Ara deneme iptal), Göbeklitepe, Çatalhöyük, tekerlek, papirüs, piramit, okul, kütük kayık, para, ayna, gözlük, flüt
+
+## Hazır örnekler, YAYINLANMADI (tekrar üretme)
+- Çölde buz (TR, EN), ilk hesap makinesi (sözsüz), mikrodalga, Roma'da çişle çamaşır

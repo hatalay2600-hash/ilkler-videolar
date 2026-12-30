@@ -11,7 +11,7 @@ Bu bölüm aşağıdaki ve strateji.md'deki BÜTÜN çizim tarzı kurallarının
 
 ## 0. "devam" gelince (Halit, 29 Ara 2026: "devam dediğimde gelecek konulardaki videolar da bu şekilde olacak")
 Bütün kanallar, bütün yeni konular (Leo'nun sade tarzı hariç). Sıra değişmez:
-1. `git pull`, bu sayfa, sonra konu. 2. Metin. 3. Sahne listesi: her cümlenin karşısında ekrandaki iş. 4. `kalabalik.py` + `mekan.py` ile o konuya özel sahne; eksik kıyafet, poz ya da eşya varsa önce onu ekle, varmış gibi geçme. 5. İlk sahneden bir kareyi Halit'e göster. 6. Tamam deyince kalanı, kontrol, teslim.
+1. `git pull`, bu sayfa, sonra konu: `kontrol/konu_kontrol.py` temiz demeden konu seçilmez, vidIQ `vidiq_user_videos` başlık aramasıyla da bakılır (Halit, 30 Ara: "eski konuları yapıp duruyorsun"). 2. Metin. 3. Sahne listesi: her cümlenin karşısında ekrandaki iş. 4. `kalabalik.py` + `mekan.py` ile o konuya özel sahne; eksik kıyafet, poz ya da eşya varsa önce onu ekle, varmış gibi geçme. 5. İlk sahneden bir kareyi Halit'e göster. 6. Tamam deyince kalanı, kontrol, teslim.
 Örnek görünüm: `animasyon-3d/ornek/kalabalik.jpg`. Örnek sahne listesi: `facebook/YENIDEN-roma-duvari-ve-piramit.md`.
 
 ## 1. Önce sahne listesi (çizimden önce, zorunlu)
