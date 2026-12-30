@@ -6,6 +6,7 @@ class M: pass
 A=M()
 def ayar(klasor,sari,dil='tr',halit=True):
     A.d=klasor; A.KW=json.load(open(f'{klasor}/kelime.json')); A.SURE=A.KW[-1][2]+(.35 if klasor!='yavru' else .8); A.sari=set(sari); A.FON={}; A.h={}; A.halit=halit; A.FIL=['Halit ATALAY','ABONE OL','TAKİP ET'] if dil=='tr' else ['Halit ATALAY','SUBSCRIBE','FOLLOW']; A.HT=.56; A.HX=1600 if YATAY else 270
+def sozsuz(sure): 'konusmasiz film: Halit yok, altyazi yok, yalniz silik ad'; A.d='.'; A.KW=[]; A.SURE=sure; A.sari=set(); A.FON={}; A.h={}; A.halit=False; A.FIL=['Halit ATALAY']*3; A.HT=9; A.HX=0
 def bs(s,n=0): KW=A.KW; return [KW[i][1] for i in range(len(KW)) if ' '.join(q[0] for q in KW[i:i+len(s.split())])==s][n]
 def fon(k,ad,f,*a,dx=0):
     if ad not in A.FON: q=Kagit(1.5 if YATAY else 2); f(q,*a); A.FON[ad]=q.y.makeImageSnapshot()

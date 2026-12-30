@@ -3,7 +3,7 @@ Bu sayfa ile `strateji.md` çelişirse **BU SAYFA geçerli**. `strateji.md` yaln
 
 ## İMZA TARZ: ÇİZGİ ROMAN — KESİN, DEĞİŞMEZ (Halit, 30 Ara 2026: "bizim imzamız bu artık, değişmeyecek bir daha", "bunu tüm sohbetlere aktar")
 Bu bölüm aşağıdaki, strateji.md'deki, beceri ve hafızadaki BÜTÜN eski çizim tarzlarının yerine geçer (3D, gölgeli Insan, gerçekçi ışık-doku, yağlı boya, halka). Halit kendisi istemeden başka tarz önerilmez, denenmez.
-- **Kapsam:** İlkler (dikey, yatay uzun, İngilizce, sözsüz), Facebook TR+EN, Kitap Sahnesi (Gazali), Tales in Ink (Dracula), Drama (7 Günde Bir Hayat), 7 Gün Sonra ve yeni açılacak her kanal. Leo & Biscuit kendi sade tarzında kalır (Halit'e soruldu, cevabı gelince buraya yaz). Lego yapım videoları gerçek parçaları gösterdiği için kapsam dışı.
+- **Kapsam:** İlkler (dikey, yatay uzun, İngilizce, sözsüz), Facebook TR+EN, Kitap Sahnesi (Gazali), Tales in Ink (Dracula), Drama (7 Günde Bir Hayat), 7 Gün Sonra ve yeni açılacak her kanal. **Leo & Biscuit: aynı çizgi romanın ÇOCUK sürümü** (Halit, 30 Ara 2026: "leoda çizgi romanın çocuk stilinde versiyonu olsun, böyle daha dikkat çekici"): büyük kafa, iri göz, yuvarlak hat, parlak pastel, yumuşak ses yazıları; motor `animasyon-2b/imza/leo_minik.py`, örnek `film_leo_deneme.py`. Sam, Hana, Daisy, Max henüz çizilmedi, bölümde gerekince eklenir. Leo'da filigran, abone çağrısı ve köşe Halit yok; sesler ve bölüm düzeni aynı. Lego yapım videoları gerçek parçaları gösterdiği için kapsam dışı.
 - **Kur, tek komut:** `git clone --depth 1 --filter=blob:none --sparse https://github.com/hatalay2600-hash/ilkler-videolar /home/claude/ilkler-videolar`, içinde `git sparse-checkout set animasyon-2b animasyon-3d kontrol facebook`, sonra `bash animasyon-2b/imza/kur.sh`. Ardından `animasyon-2b/imza/README.md` oku.
 - Görünüm: mürekkep çizgi, düz renk, noktalı gölge, "BUM!" yazıları, çizgi roman geçişi. Eski 3D karakter, sahne ya da filtre KARIŞTIRILMAZ. Eski videolar yeniden yapılmaz.
 - Devam eden dizilerde kişi aynı kişi kalır (saç, sakal, kıyafet, yaş), yalnız çizimi yeni tarza geçer. Ünlü kişi gerçeğine benzer.
@@ -13,7 +13,7 @@ Bu bölüm aşağıdaki, strateji.md'deki, beceri ve hafızadaki BÜTÜN eski ç
 - Teslimden önce bak: elde dirsek havaya fırlıyor mu, yazı kenardan taşıyor ya da başın arkasında kalıyor mu, ayak/masa çakışması, ters yazı (yon=-1).
 
 ## 0. "devam" gelince (Halit, 29 Ara 2026: "devam dediğimde gelecek konulardaki videolar da bu şekilde olacak")
-Bütün kanallar, bütün yeni konular (Leo'nun sade tarzı hariç). Sıra değişmez:
+Bütün kanallar, bütün yeni konular (Leo'da çizgi romanın çocuk sürümü). Sıra değişmez:
 1. `git pull`, bu sayfa, sonra konu: `kontrol/konu_kontrol.py` temiz demeden konu seçilmez, vidIQ `vidiq_user_videos` başlık aramasıyla da bakılır (Halit, 30 Ara: "eski konuları yapıp duruyorsun"). 2. Metin. 3. Sahne listesi: her cümlenin karşısında ekrandaki iş. 4. İmza motoruyla o konuya özel sahne; eksik kıyafet, poz ya da eşya varsa önce onu ekle, varmış gibi geçme. 5. İlk sahneden bir kareyi Halit'e göster. 6. Tamam deyince kalanı, kontrol, teslim.
 Örnek sahne listesi: `facebook/YENIDEN-roma-duvari-ve-piramit.md`.
 
@@ -53,11 +53,12 @@ Her cümle için yaz: **ne görünüyor, kim ne yapıyor**. "Kişi durur, el sal
 2. `kontrol/sablon_kontrol.py` ve `kontrol/kapak_kontrol.py` "UYGUN" demeli.
 3. Halit'in istediğinin tersini yapma; emin değilsen çizimden önce tek kare göster.
 
-## 8. İlkler YouTube yayın düzeni (Halit, 29 Ara 2026; 1 Ocak 2027'den itibaren, hedef Avrupa ve Amerika)
+## 8. İlkler YouTube yayın düzeni (Halit, 29 Ara 2026; **30 Aralık 2026'da BAŞLADI**, hedef Avrupa ve Amerika)
 - Günde 3 Shorts, şimdiki kanalda: **17:45 Türkçe** (Claude zamanlar), **21:00 sözsüz** (Halit yükler), **gece 01:00 İngilizce** (Claude zamanlar). 13:15 ve 19:00'da video yok.
 - 01:00 nedeni (Halit): Türkiye uyurken yüklensin, Amerika'da iş çıkışı. Gece 01:00 = ertesi takvim günü, zamanlarken tarihe dikkat.
-- İngilizce video (Claude'un önerisi): bir önceki günün Türkçe videosunun İngilizcesi; çizim aynı, ses "halit" İngilizce, ekran yazıları, başlık, açıklama ve kapak İngilizce ve farklı. İlki 2 Ocak'ı 3 Ocak'a bağlayan gece. YouTube'da video dili ve başlık dili İngilizce seçilir.
+- İngilizce video (Claude'un önerisi): bir önceki günün Türkçe videosunun İngilizcesi; çizim aynı, ses "halit" İngilizce, ekran yazıları, başlık, açıklama ve kapak İngilizce ve farklı. İlki 31 Aralık'ı 1 Ocak'a bağlayan gece (Mikrodalga). YouTube'da video dili ve başlık dili İngilizce seçilir.
 - 2 hafta denenir. Ölçü: İngilizce videoların ülke dağılımı (Türkiye payı) ve izlenme yüzdesi. Türkiye payı hâlâ yarıdan çoksa Halit'e ayrı kanal sorulur.
+- Başlangıçta zamanlanmış eski videolar iptal edildi (Halit, 30 Ara: "önceki videoları iptal et, yeni konu ile giriş yapalım"): Sezar 445 gün, Babil yılbaşı, yılbaşı topu gizli duruyor, silinmedi; paraşüt ve bambu fişek yüklenmeyecek.
 - Yaz saatinde ABD 14 Mart, Avrupa 28 Mart 2027'de bizim saatle 1 saat erkene gelir; Halit'e sorulur.
 
 

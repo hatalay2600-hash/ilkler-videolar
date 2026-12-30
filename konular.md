@@ -61,9 +61,9 @@ Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış ku
 - İlk otomat (Heron, kutsal su makinesi) — 29 Ara 13:15
 - Alfabeyle ilk cümle (Lakiş tarağı, bit) — 29 Ara 17:45
 - Samoa'nın hiç yaşamadığı gün (30 Aralık 2011) — 30 Ara 13:15
-- En uzun yıl, 445 gün (Sezar, MÖ 46) — 30 Ara 17:45
-- Babil'de yılbaşı, krala tokat (Akitu) — 31 Ara 13:15
-- İlk yılbaşı topu (New York 1907, Jacob Starr) — 31 Ara 17:45
+- En uzun yıl, 445 gün (Sezar, MÖ 46) — 30 Ara 17:45 (İPTAL 30 Ara, gizli; konu yine tekrar edilmez)
+- Babil'de yılbaşı, krala tokat (Akitu) — 31 Ara 13:15 (İPTAL 30 Ara, gizli; konu yine tekrar edilmez)
+- İlk yılbaşı topu (New York 1907, Jacob Starr) — 31 Ara 17:45 (İPTAL 30 Ara, gizli; konu yine tekrar edilmez)
 - Eski dönem (vidIQ öncesi, elle yüklenen): ilk bira, ilk tekerlek, ilk at binme, ilk taş alet, el baltası, ilk mumya, ilk altın
 
 ## Yatay / uzun
@@ -76,10 +76,11 @@ Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış ku
 - Kemikten paten, SÖZSÜZ deneme (Finlandiya, en az 4.000 yıl) — 27 Ara 21:00, kullanıcı yükler
 - Kütükten kayık, SÖZSÜZ (Pesse, ~10.000 yıl) — 28 Ara 21:00, kullanıcı yükler
 - 29 Ara 2026 (sözsüz, 21:00, Halit yükler): İlk trafik lambası, Londra 1868. HAZIR. Kaynak: Smithsonian, BBC, TfL. Arşiv: sozsuz/trafik-lambasi
-- 30 Ara 2026 (sözsüz, 21:00, Halit yükler): İlk paraşüt atlayışı, Garnerin, Paris 22 Ekim 1797. HAZIR (18 sn). Kaynak: Smithsonian Air & Space, Guinness, History.com. Arşiv: sozsuz/ilk-parasut
-- 31 Ara 2026 (sözsüz, 21:00, Halit yükler): Bambudan havai fişeğe (Çin MÖ 200, 850, 1100, 2027). HAZIR (24 sn). Kaynak: TIME, NPR, Smithsonian, History.com. Arşiv: sozsuz/bambu-fisek
+- 30 Ara 2026 (sözsüz, 21:00, Halit yükler): İlk paraşüt atlayışı, Garnerin, Paris 22 Ekim 1797. HAZIR (18 sn). Kaynak: Smithsonian Air & Space, Guinness, History.com. Arşiv: sozsuz/ilk-parasut (İPTAL)
+- 31 Ara 2026 (sözsüz, 21:00, Halit yükler): Bambudan havai fişeğe (Çin MÖ 200, 850, 1100, 2027). HAZIR (24 sn). Kaynak: TIME, NPR, Smithsonian, History.com. Arşiv: sozsuz/bambu-fisek (İPTAL)
 
-- 30 Ara 2026 ÖRNEKLER (imza tarz çizgi roman, Halit'e gönderildi, YAYINLANMADI, konu tekrar edilmez): Mikrodalga nasıl bulundu (Percy Spencer, 48 sn) / Roma'da çişle çamaşır (Vespasianus, 41 sn; Wikipedia Pecunia non olet, World History Encyclopedia) (yavru köpek İPTAL: Halit 30 Ara, "defalarca yaptın")
+- YENİ DÜZEN: Mikrodalga nasıl bulundu — 30 Ara 17:45 TR (YouTube, Instagram, TikTok), 1 Oca 01:00 EN / İnsan çalar saat (knocker-upper, Mary Smith, Londra 1931, sözsüz) — 30 Ara 21:00, Halit yükler. Kaynak: BBC, Atlas Obscura, JSTOR Daily
+- 30 Ara 2026 ÖRNEKLER (imza tarz çizgi roman, Halit'e gönderildi, YAYINLANMADI, konu tekrar edilmez): Roma'da çişle çamaşır (Vespasianus, 41 sn; Wikipedia Pecunia non olet, World History Encyclopedia) (yavru köpek İPTAL: Halit 30 Ara, "defalarca yaptın")
 
 ## Eylül-Kasım 2026'da yayınlananlar (YouTube'dan çıkarıldı, hepsi YAPILDI)
 - Eylül: ampul (Edison), akımlar savaşı (Tesla), telefon (Bell, Gray), uçuş (Wright), fotoğraf (Daguerre), bilgisayar (Babbage, Ada), aşı (Jenner), para (Lidya), yazı (Sümer), saat (güneş, su saati), harita (Eratosthenes), müzik aleti (kemik flüt), oyun (Senet), araba (Karl Benz), robot (El Cezeri), internet (ARPANET), uzay yolculuğu (Gagarin), antibiyotik (penisilin), buhar makinesi, dondurma, gözlük, kitap (Gutenberg), pusula, pil (Volta)
@@ -95,4 +96,4 @@ Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış ku
 - köpek (1 Kas, 18 Ara, 27 Ara uzun video, 30 Ara deneme iptal), Göbeklitepe, Çatalhöyük, tekerlek, papirüs, piramit, okul, kütük kayık, para, ayna, gözlük, flüt
 
 ## Hazır örnekler, YAYINLANMADI (tekrar üretme)
-- Çölde buz (TR, EN), ilk hesap makinesi (sözsüz), mikrodalga, Roma'da çişle çamaşır
+- Çölde buz (TR, EN), ilk hesap makinesi (sözsüz), Roma'da çişle çamaşır
