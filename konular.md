@@ -99,3 +99,5 @@ Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış ku
 ## Hazır örnekler, YAYINLANMADI (tekrar üretme)
 - Çölde buz (TR, EN), ilk hesap makinesi (sözsüz)
 - 1 Oca 2027: Küp şeker, Jakob Christoph Rad ve Juliana, Dačice 1841 (SÖZSÜZ, 17:45, YouTube+Instagram+TikTok; Goethe-Institut, DPMA, Wikipedia) / İngiltere pencere vergisi, tuğlalı pencereler 1696-1851 (EN, 21:00; UK Parliament, National Archives, Hansard) / 2 Oca 01:00 eski banyo duvarındaki jiletler, Gillette 1903 (EN; Apartment Therapy, Hunker, MEL Magazine). Sıradaki gün: 2 Ocak 17:45
+
+- 31 Aralık 2026: 1 Ocak 01:00, 17:45, 21:00 ve 2 Ocak 01:00 videoları kapağı BAŞTA olan hâlleriyle değiştirildi (8Eq9URp1MVw, 3_pQPTjVk8I, KbhD8uYiNbc, mT-DTtujQAU). Kapaksız eskiler gizli, "ESKİ KAPAKSIZ" adıyla duruyor, yayınlanmaz.
