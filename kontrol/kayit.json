@@ -1734,5 +1734,189 @@
     "kisi": ""
    }
   ]
+ },
+ {
+  "kanal": "facebook",
+  "tarih": "2027-01-01",
+  "baslik": "Dalında 10 Lira Olan Mandalina Markette Neden 50",
+  "sure": 27.6,
+  "kalip": "A",
+  "bitis": "espri",
+  "metin": "Dalında on lira olan mandalina, markette elli lira. Bakan Şimşek bile dayanamadı, dünyada böyle fahiş kâr yok dedi. Peki aradaki kırk lirayı kim cebe atıyor? Halci diyor ki, toplama var, nakliye var, kasa var, fire var. Market diyor ki, kira var, elektrik var, maaş var. Çiftçi ise malını zararına satıyor. Herkesin bir masrafı var, herkes haklı. Bir tek senin masrafını hesaplayan yok, o kırk lirayı da sen ödüyorsun.",
+  "usta": {
+   "mekan": "çizgi roman imza tarzı, her sahnede ayrıntılı mekân",
+   "kisi": "sıradan vatandaşlar, lider yüzü yok, iş yaparken",
+   "esya": "fiyat etiketleri, banknot, kasa, grafik",
+   "cekim": "geniş, yakın, gerçek kıyı haritası",
+   "kadraj": "Halit sol alt köşede halkasız, ana olay x>380",
+   "bilgi": "resmi veriler"
+  },
+  "sahneler": [
+   {
+    "cumle": "Dalında on lira olan mandalina",
+    "olay": "bahçede çiftçi dalından mandalina topluyor, kasada 10 ₺ etiketi",
+    "arka": "bahce",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "markette elli lira",
+    "olay": "markette kadın elindeki mandalinaya bakıp şaşırıyor, rafta 50 ₺ etiketi",
+    "arka": "market",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Bakan Şimşek bile dayanamadı",
+    "olay": "kahvehanede adamlar televizyondaki son dakika haberini gösteriyor, çay içiyor",
+    "arka": "kahve",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Peki aradaki kırk lirayı kim cebe atıyor?",
+    "olay": "halci ile marketçi 40 liralık banknotu çekiştiriyor",
+    "arka": "isin",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Halci diyor ki, toplama var",
+    "olay": "halde halci mandalina kasası taşıyor, TOPLAMA etiketi çıkıyor",
+    "arka": "hal",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "nakliye var",
+    "olay": "kamyon mandalina kasalarıyla yolda ilerliyor",
+    "arka": "yol",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "kasa var, fire var",
+    "olay": "halci kasa taşıyor, yanında çürük mandalinalı kasa",
+    "arka": "hal2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Market diyor ki, kira var, elektrik var, maaş var",
+    "olay": "marketçi masrafları gösteriyor, kasiyer ürün okutuyor",
+    "arka": "kasa",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Çiftçi ise malını zararına satıyor",
+    "olay": "çiftçi kasayı halciye veriyor, halci az para uzatıyor, HALDE 2-5 ₺",
+    "arka": "bahce2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Herkesin bir masrafı var, herkes haklı",
+    "olay": "çiftçi, halci ve marketçi ellerindeki fişleri sallayarak tartışıyor",
+    "arka": "isin2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Bir tek senin masrafını hesaplayan yok",
+    "olay": "kasada uzayan fiş müşteriye doğru akıyor, müşteri başını tutuyor",
+    "arka": "kasa2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "o kırk lirayı da sen ödüyorsun",
+    "olay": "müşteri kasiyere 40 lirayı uzatıyor",
+    "arka": "kasa3",
+    "kisi": "boydan"
+   }
+  ],
+  "hassas_aciklama": "güncel ekonomi tartışması, iki taraf da resmi rakamla, tavsiye yok"
+ },
+ {
+  "kanal": "facebook-en",
+  "tarih": "2027-01-01",
+  "baslik": "Red States or Blue States: Where Does the Money Go",
+  "sure": 33.4,
+  "kalip": "A",
+  "bitis": "espri",
+  "metin": "Blue states say they carry America. Red states say blue states waste every dollar. Your uncle has argued this at Thanksgiving. So who really pays the bills? In 2023, only two states sent Washington more than they got back: New Jersey and Massachusetts. Even New York came out ahead. Kentucky and West Virginia get far more than they pay in. But here's the part nobody wants to hear. Almost every state is a taker, because Washington spends money it doesn't have. Red or blue, you're both fighting over a check paid with borrowed money.",
+  "usta": {
+   "mekan": "çizgi roman imza tarzı, her sahnede ayrıntılı mekân",
+   "kisi": "sıradan vatandaşlar, lider yüzü yok, iş yaparken",
+   "esya": "fiyat etiketleri, banknot, kasa, grafik",
+   "cekim": "geniş, yakın, gerçek kıyı haritası",
+   "kadraj": "Halit sol alt köşede halkasız, ana olay x>380",
+   "bilgi": "resmi veriler"
+  },
+  "sahneler": [
+   {
+    "cumle": "Blue states say they carry America",
+    "olay": "city man holds a WE PAY sign",
+    "arka": "sehir",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Red states say blue states waste every dollar",
+    "olay": "farmer in a red cap points angrily at the camera",
+    "arka": "kirsal",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Your uncle has argued this at Thanksgiving",
+    "olay": "family argues across the Thanksgiving turkey",
+    "arka": "sofra",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "So who really pays the bills?",
+    "olay": "red and blue men pull a dollar bill between them",
+    "arka": "isin",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "In 2023, only two states",
+    "olay": "real coastline map marks New Jersey and Massachusetts",
+    "arka": "harita",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "sent Washington more than they got back",
+    "olay": "dollar bills fly from both states to Washington on the map",
+    "arka": "harita2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Even New York came out ahead",
+    "olay": "money flows from Washington to New York",
+    "arka": "harita3",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Kentucky and West Virginia get far more",
+    "olay": "money flows from Washington to Kentucky and West Virginia",
+    "arka": "harita4",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "But here's the part nobody wants to hear",
+    "olay": "Thanksgiving family freezes in shock",
+    "arka": "sofra2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Almost every state is a taker",
+    "olay": "senator at the Capitol swipes a credit card, bills rain down",
+    "arka": "dc",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "because Washington spends money it doesn't have",
+    "olay": "national debt counter runs past 40.8 trillion",
+    "arka": "borc",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "you're both fighting over a check paid with borrowed money",
+    "olay": "red and blue men tug a giant BORROWED check",
+    "arka": "isin2",
+    "kisi": "boydan"
+   }
+  ],
+  "hassas_aciklama": "güncel ekonomi tartışması, iki taraf da resmi rakamla, tavsiye yok"
  }
 ]
