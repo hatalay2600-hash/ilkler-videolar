@@ -66,15 +66,6 @@ KADRO=dict(
  yagmur=dict(sac='dalga',srenk='#6b3418',isik='#d08048',kadin=1,ust='kurk',ilkel=1,uzunluk=1,renk=('#c79a62','#8f6838'),pant='#000000',ten=('#fbd0b2','#e6a07e','#c4735c')),
  atesdede=dict(sac='uzun',srenk='#a9a49c',isik='#ffffff',sakal=2,ust='kurk',ilkel=1,uzunluk=1,renk=('#7d766c','#524c44'),pant='#000000',ten=('#f4c6a2','#d99470','#b0664e')),
  cirak=dict(sac='dagin',srenk='#a8501e',isik='#f0a050',cil=1,genc=1,ust='kurk',ilkel=1,renk=('#b98a50','#7f5a30'),pant='#000000',ten=('#fbd0ae','#e39c78','#c0705a'),boy=.74,basb=1.16),
- neander=dict(sac='dagin',srenk='#a8481c',isik='#f09040',sakal=2,ust='kurk',ilkel=1,renk=('#6f5a48','#4a3a30'),pant='#000000',ten=('#f6c8a0','#d9946a','#b0664a'),sis=1.24),
- neanderk=dict(sac='dalga',srenk='#b8642a',isik='#f4a860',kadin=1,ust='kurk',ilkel=1,uzunluk=1,renk=('#a07a50','#74553a'),pant='#000000',ten=('#fbd0ae','#e39c78','#c0705a')),
- kolyeci=dict(sac='orgu',srenk='#3a1e14',isik='#a86038',kadin=1,ust='kurk',ilkel=1,uzunluk=1,renk=('#d8a860','#a87a3c'),pant='#000000',ten=('#f7c9a0','#dc946c','#b5654a')),
- koylu=dict(sac='kivir',srenk='#2e1c14',isik='#8a5a38',sakal=1,ust='tunik',renk=('#d8b87a','#a8854a'),pant='#000000',ten=('#f0ba8e','#d08a60','#a86044')),
- koylu2=dict(sac='kisa',srenk='#5a3218',isik='#b87a45',biyik=1,ust='tunik',renk=('#b8604a','#8a4030'),pant='#000000',ten=('#f2c096','#d38e64','#ab6246')),
- koylukadin=dict(sac='topuz',srenk='#3a1e14',isik='#a86038',kadin=1,ust='tunik',uzunluk=1,renk=('#c9704a','#9a4c30'),pant='#000000',ten=('#fbd0b2','#e6a07e','#c4735c')),
- koylukadin2=dict(sac='orgu',srenk='#1c1418',isik='#5b6b98',kadin=1,ust='tunik',uzunluk=1,renk=('#5f8fa8','#3f687f'),pant='#000000',ten=('#f7c9a2','#dc946c','#b5654a')),
- koyludede=dict(sac='kel',srenk='#d8d2c8',isik='#ffffff',sakal=2,ust='tunik',uzunluk=1,renk=('#a89a80','#7a6e58'),pant='#000000',ten=('#f4c6a2','#d99470','#b0664e')),
- koyluoglan=dict(sac='dagin',srenk='#5a3218',isik='#c98350',cil=1,genc=1,ust='tunik',renk=('#8fae6a','#648046'),pant='#000000',ten=('#fbd0ae','#e39c78','#c0705a'),boy=.72,basb=1.16),
  ilkusta=dict(sac='kabarik',srenk='#5a2c18',isik='#b8683a',sakal=1,ust='kurk',ilkel=1,renk=('#8f7a5a','#64523a'),pant='#000000',ten=('#f2c096','#d38e64','#ab6246'),sis=1.06),
  siyahsac=dict(sac='dalga',srenk='#1c1418',isik='#5b6b98',kadin=1,ust='kurk',ilkel=1,uzunluk=1,renk=('#8a5a3a','#5c3a22'),pant='#000000',ten=('#f7c9a2','#dc946c','#b5654a')),
  may=dict(ufak=1,sac='orgu',srenk='#d9a03a',isik='#fff0a0',cil=1,genc=1,ust='onluk',palto=('#d9433a','#9a2620'),kravat=None,pant='#e6dccb',pabuc='#4a2a1c',ten=('#fbd0ae','#e39c78','#c0705a'),boy=.60,basb=1.42),
@@ -267,6 +258,9 @@ def sapka(k,tip,yaw,P,D={}):
         V=[(292,610),(560,540),(828,610),(830,668),(560,604),(290,668)]; k.dol(V,'#b5852e'); k.cizgi(V,14,kapali=True)
         for a in(-1,1): Y=[(560+a*250,640),(560+a*262,820),(560+a*190,880),(560+a*170,700)]; k.dol(Y,'#c9963a'); k.cizgi(Y,13,kapali=True)
         T=[(470,330),(500,170),(560,120),(660,150),(720,250),(650,320)]; k.dol(T,P.get('tuy','#c9281e')); k.cizgi(T,14,kapali=True); [k.cizgi([(520+i*40,300),(560+i*30,170)],7,.6,.6) for i in range(4)]
+    elif tip=='ucgen':
+        r1,r2=D.get('ucgenr',('#2a2530','#15121a')); A=[(366,560),(380,400),(470,320),(570,300),(680,320),(760,400),(772,560)]; k.dol(A,r1); k.cizgi(A,14,kapali=True)
+        V=[(210,560),(250,430),(380,470),(562,540),(744,470),(880,430),(920,560),(820,610),(562,664),(310,610)]; k.dol(V,r1); k.kes(V); k.dol([(600,400),(960,380),(960,700),(560,700),(700,600)],r2); k.bit(); k.cizgi(V,16,kapali=True); k.cizgi([(236,540),(262,462),(380,498),(562,566),(744,498),(868,462),(894,540)],11,.6,.6,c='#f2c14a')
     elif tip=='silindir':
         A=[(330,600),(350,120),(774,120),(794,600)]; k.dol(A,'#1c1820'); k.kes(A); k.dol([(640,100),(820,100),(820,620),(680,620)],'#0e0c12'); k.bit(); k.cizgi(A+[A[0]],16,.9,.9,ham=True); R_=[(338,470),(786,470),(790,540),(334,540)]; k.dol(R_,'#7d1f3a',ham=True); k.cizgi(R_+[R_[0]],12,.9,.9,ham=True)
         V=[(230,600),(560,560),(894,600),(880,660),(560,620),(244,660)]; k.dol(V,'#1c1820'); k.cizgi(V,15,kapali=True)

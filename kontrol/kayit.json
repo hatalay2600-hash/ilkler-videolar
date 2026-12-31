@@ -1379,5 +1379,360 @@
     "kisi": "boydan"
    }
   ]
+ },
+ {
+  "kanal": "ilkler",
+  "tarih": "2027-01-01",
+  "baslik": "Tea Used to Come With a Hammer 🍬 #shorts",
+  "sure": 29.5,
+  "kalip": "C",
+  "bitis": "espri",
+  "metin": "",
+  "halit": "yok",
+  "halit_neden": "sözsüz",
+  "sahneler": [
+   {
+    "cumle": "",
+    "olay": "kadın dev şeker külahına çekiçle vurur",
+    "arka": "mutfak",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "",
+    "olay": "şeker kayası adamın çayına düşer, çay sıçrar",
+    "arka": "mutfak",
+    "kisi": "kenarda"
+   },
+   {
+    "cumle": "",
+    "olay": "çekiç parmağına vurur",
+    "arka": "sarı ışın",
+    "kisi": "yok"
+   },
+   {
+    "cumle": "",
+    "olay": "kadın çığlık atıp parmağını kaldırır, adam sargılı eli tutar ve sallar",
+    "arka": "kırmızı",
+    "kisi": "kenarda"
+   },
+   {
+    "cumle": "",
+    "olay": "adam düşünür, külahtan küpe geçişi bulur",
+    "arka": "mor",
+    "kisi": "kenarda"
+   },
+   {
+    "cumle": "",
+    "olay": "külahı tokmakla kırıp toz yapar",
+    "arka": "atölye",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "",
+    "olay": "tozu kalıba doldurur, su damlatır",
+    "arka": "yeşil",
+    "kisi": "yok"
+   },
+   {
+    "cumle": "",
+    "olay": "vidalı presi çevirip sıkıştırır",
+    "arka": "atölye",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "",
+    "olay": "kalıp kalkar, küpler fırlar",
+    "arka": "pembe",
+    "kisi": "yok"
+   },
+   {
+    "cumle": "",
+    "olay": "kutuyu verir, kadın açıp sevinir",
+    "arka": "mutfak",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "",
+    "olay": "tek küpü çaya bırakır",
+    "arka": "mavi",
+    "kisi": "yok"
+   },
+   {
+    "cumle": "",
+    "olay": "üç kişi çayına küp atar",
+    "arka": "kafe",
+    "kisi": "kenarda"
+   },
+   {
+    "cumle": "",
+    "olay": "çocuk kule dizer, karıncalar küpü taşır",
+    "arka": "oda",
+    "kisi": "boydan"
+   }
+  ],
+  "usta": {
+   "mekan": "mutfak, atölye, kafe, oda dolu",
+   "esya": "külah, kalıp, pres, fincan net",
+   "kisi": "dönem kıyafeti, ayak basıyor",
+   "cekim": "geniş mutfak ve atölye, yakın yüz (çığlık, fikir), detay (parmak, kalıp, fincan) var",
+   "kadraj": "yazı taşmıyor",
+   "bilgi": "Rad 1841 Dačice"
+  }
+ },
+ {
+  "kanal": "ilkler",
+  "tarih": "2027-01-01",
+  "baslik": "England Taxed Daylight, So People Grabbed Bricks 🧱 #shorts",
+  "sure": 41.7,
+  "kalip": "B",
+  "bitis": "espri",
+  "metin": "This Englishman is bricking up his own bedroom window. It isn't broken. It's expensive. England taxed windows. So how long did people sit in the dark? In 1747, nine windows were cheap. Open a tenth, and you paid for all ten. So a man walked around your house and counted. People grabbed bricks. Goodbye, bedroom. Goodbye, stairs. Even new houses were built with fewer windows. Rooms got dark, damp and stuffy, and doctors said it was making people sick. It still took a hundred and fifty-five years. The tax died in 1851. That same summer, London was showing off a palace made of glass. Some of those bricks never came out. Go count your neighbour's windows.",
+  "sahneler": [
+   {
+    "cumle": "",
+    "olay": "yatak odasinda pencereyi orer",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "cam saglam: tin; sonra fiyat etiketi",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "kral damgalar: TAX",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "karanlikta gozler, sonra mum",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "dokuz pencere ucuz",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "onuncu acilir: hepsi oder",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "memur evin etrafinda sayar",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "sokakta herkes tugla kapar",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "yatak odasi penceresi orulur, kadin el sallar",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "merdiven karanlikta: duser",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "yeni ev: tek minik pencere",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "karanlik, rutubetli, havasiz",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "doktor ve hasta",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "yillar akar 1696->1851, sarmasik sarar",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "vergi olur: tuglalar disari firlar",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "Crystal Palace, kalabalik",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "bugunku sokak, orulu pencereler",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "citin ustunden durbunle sayar; komsu bakar",
+    "arka": "",
+    "kisi": ""
+   }
+  ]
+ },
+ {
+  "kanal": "ilkler",
+  "tarih": "2027-01-02",
+  "baslik": "The Bathroom Slot That Swallowed 1,500 Razor Blades 🪒 #shorts",
+  "sure": 40.1,
+  "kalip": "F",
+  "bitis": "cevap",
+  "metin": "You swing a hammer at an old bathroom wall, and hundreds of razor blades pour out. Nobody lost them. They were put there on purpose. So what was the plan? In 1903, Gillette started selling blades you could throw away. Great. But throw them where? Think of the kids, the dog, and the garbage man's fingers. So bathroom cabinets came with a tiny slot in the back. Dull blade? In it goes. There was no box behind it. Just the inside of your wall. One blade a week is fifty a year. Thirty years, fifteen hundred blades. Nobody ever emptied it. The plan was to let the next guy deal with it. If your house was built before 1970, congratulations. You're the next guy.",
+  "sahneler": [
+   {
+    "cumle": "",
+    "olay": "balyoz duvara",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "jiletler dokulur",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "kayip esya kutusu degil",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "1950ler adami gulerek iter",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "plan neydi",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "1903 dukkan",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "great: omzundan atar",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "nereye atsin",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "uc kare: cocuk, kopek, copcu",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "dolap ve yarik",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "kor jilet: yuzu yanar",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "yarik yakin: iceri",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "arkasinda kutu yok",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "ev kesiti: aile habersiz",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "haftada bir -> yilda elli",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "otuz yil, 1500",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "kimse bosaltmadi: orumcek, adam dis fircalar",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "anahtar yeni sahibe",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "1970 oncesi ev tabelasi",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "tebrikler: konfeti ve jilet kupasi",
+    "arka": "",
+    "kisi": ""
+   },
+   {
+    "cumle": "",
+    "olay": "siradaki sensin: duvar sisli, balyoz uzatir",
+    "arka": "",
+    "kisi": ""
+   }
+  ]
  }
 ]
