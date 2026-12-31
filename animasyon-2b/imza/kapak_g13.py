@@ -30,7 +30,7 @@ def asgari():
     insan(k,'kahve1',300,1430,.62,dict(yaw=.5,I=dict(kizgin=.9,agiz=.7),sag=(280,-120),sol=(-130,200)))
     insan(k,'kahve2',790,1430,.62,dict(yon=-1,yaw=-.5,I=dict(kizgin=.9,agiz=.7),sag=(280,-120),sol=(-130,200)))
     etiket(k,300,1050,'TÜİK',None,74,1,-6,'#bfe3f2'); etiket(k,790,1050,'ENAG',None,74,1,6,'#ffd0e0')
-    kb=yazi(k,[('36.521 LİRA','#ffde3a'),('YETİYOR MU?','#ffffff')],330,'archivo'); rozet(k,'ASGARİ ÜCRET 2027','#ffffff'); kaydet(k,'asgari',kb)
+    kb=yazi(k,[('36.521 TL','#ffde3a'),('YETİYOR MU?','#ffffff')],330,'archivo'); rozet(k,'ASGARİ ÜCRET 2027','#ffffff'); kaydet(k,'asgari',kb)
 def redblue():
     k=Kagit(2); R(k,0,0,W/2,H,'#2f5fb8'); R(k,W/2,0,W,H,'#c9281e'); k.nokta((0,0,W/2,H),22,lambda x,y:.25,'#1f4590',.8); k.nokta((W/2,0,W,H),22,lambda x,y:.25,'#8a1a14',.8)
     k.cizgi([(W/2,0),(W/2,H)],14,.9,.9)

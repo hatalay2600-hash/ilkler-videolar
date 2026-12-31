@@ -83,8 +83,9 @@ def kontrol(y,kayit,video=None):
     t=bas_tipi(y['baslik'])
     if t!='serbest' and any(bas_tipi(k['baslik'])==t for k in onc[-3:]): H.append(f'başlık kalıbı son 3 videoda var: {t}')
     if any(k.get('kalip')==y['kalip'] for k in onc[-3:]): H.append(f"iskelet {y['kalip']} son 3 videoda kullanıldı")
-    if any(k.get('bitis')==y['bitis'] for k in onc[-1:]): H.append(f"bitiş bir önceki videoyla aynı: {y['bitis']}")
-    if y['bitis']=='soru' and sum(k.get('bitis')=='soru' for k in onc[-4:])>=2: H.append('son 4 videonun en az 2si soruyla bitti, başka bitiş seç')
+    fb_soru=y['kanal'].startswith('facebook') and y['bitis']=='soru'   # Halit 31 Ara 2026: Facebook kapisma videolari hep yorum sorusuyla biter (facebook/KAPISMA.md)
+    if not fb_soru and any(k.get('bitis')==y['bitis'] for k in onc[-1:]): H.append(f"bitiş bir önceki videoyla aynı: {y['bitis']}")
+    if not fb_soru and y['bitis']=='soru' and sum(k.get('bitis')=='soru' for k in onc[-4:])>=2: H.append('son 4 videonun en az 2si soruyla bitti, başka bitiş seç')
     m=kucuk(y.get('metin',''))
     for q in YASAK:
         if q in m: H.append(f'kalıp cümle: "{q}"')

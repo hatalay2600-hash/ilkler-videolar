@@ -68,5 +68,11 @@ def s12(k,t,L):
     golge(k,300,1440,150); insan(k,'mavi',300+v*.3,1440,.5,dict(yaw=.5,I=dict(kizgin=.8,kas=.8),sag=(300,-80),sol=(-130,200)))
     golge(k,790,1440,150); insan(k,'kirmizi',790+v*.3,1440,.5,dict(yon=-1,yaw=-.5,I=dict(kizgin=.8,kas=.8),sag=(300,-80),sol=(-130,200)))
     cek(k,545+v*.3,1100,.8,'BORROWED',ac=v*.1)
-SB=[(s1,0),(s2,B('Red')),(s3,B('Your')),(s4,B('So')),(s5,B('In')),(s6,B('sent')),(s7,B('Even')),(s8,B('Kentucky')),(s9,B('But')),(s10,B('Almost')),(s11,B('because')),(s12,B('Red',1))]
+def s13(k,t,L):
+    kam(k,1.0+.06*t/L,cx=540,cy=1000); R(k,0,0,W/2,H,'#2f5fb8'); R(k,W/2,0,W,H,'#c9281e'); k.nokta((0,0,W,H),22,lambda x,y:.22,'#1c1c28',.4); k.cizgi([(W/2,0),(W/2,H)],14,.9,.9)
+    q=math.sin(t*4)
+    golge(k,300,1440,150); insan(k,'mavi',300,1440,.52,dict(yaw=.5,I=dict(kizgin=.4,agiz=.3+.3*q),sag=(260,-220+40*q),sol=(-130,200)))
+    golge(k,790,1440,150); insan(k,'kirmizi',790,1440,.52,dict(yon=-1,yaw=-.5,I=dict(kizgin=.4,agiz=.3-.3*q),sag=(260,-220-40*q),sol=(-130,200)))
+    dolar(k,545,800,1.1,ac=8*math.sin(t*3)); efekt(k,'?',545,420,170,'#ffffff',t,4)
+SB=[(s1,0),(s2,B('Red')),(s3,B('Your')),(s4,B('So')),(s5,B('In')),(s6,B('sent')),(s7,B('Even')),(s8,B('Kentucky')),(s9,B('But')),(s10,B('Almost')),(s11,B('because')),(s12,B('Red',1)),(s13,B('Red',2))]
 if __name__=='__main__': calis(SB)

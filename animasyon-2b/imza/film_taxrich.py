@@ -31,26 +31,26 @@ def s2(k,t,L):
     golge(k,600,1440,170); insan(k,'takimli',600,1440,.56,dict(yaw=.4,I=dict(kizgin=.4,agiz=.4),sag=(220,-150),sol=(-130,200)),on=elde(el_form))
     efekt(k,'WE ALREADY PAY!',540,560,90,'#ffde3a',t,-4)
 def s3(k,t,L):
-    kam(k,1); fon(k,'isin',lambda q:isin(q,W/2,760,'#7a3a8a','#9a5aaa',26,'#e0b0f0',950))
+    kam(k,1.0+.07*t/L,cx=540,cy=1000); fon(k,'isin',lambda q:isin(q,W/2,760,'#7a3a8a','#9a5aaa',26,'#e0b0f0',950))
     q=math.sin(t*6)
-    golge(k,300,1440,150); insan(k,'protestocu',300,1440,.5,dict(yaw=.5,I=dict(kizgin=.6,agiz=.3+.3*q),sag=(260,-200),sol=(-130,200)),on=elde(el_tabela('3.3%','#bfd8ff')))
-    golge(k,800,1440,150); insan(k,'takimli',800,1440,.5,dict(yon=-1,yaw=-.5,I=dict(kizgin=.6,agiz=.3-.3*q),sag=(260,-200),sol=(-130,200)),on=elde(el_tabela('38.4%','#ffd0d0',True)))
+    golge(k,300,1440,150); insan(k,'protestocu',300,1440,.5,dict(yaw=.5,I=dict(kizgin=.6,agiz=.3+.3*q),sag=(260,-200+50*math.sin(t*4)),sol=(-130,200)),on=elde(el_tabela('3.3%','#bfd8ff')))
+    golge(k,800,1440,150); insan(k,'takimli',800,1440,.5,dict(yon=-1,yaw=-.5,I=dict(kizgin=.6,agiz=.3-.3*q),sag=(260,-200+50*math.sin(t*4)),sol=(-130,200)),on=elde(el_tabela('38.4%','#ffd0d0',True)))
 def s4(k,t,L):
-    kam(k,1); fon(k,'isin2',lambda q:isin(q,W/2,760,'#ff8f1f','#ffab4a',28,'#ffe0a0',950))
+    kam(k,1.0+.07*t/L,cx=540,cy=1000); fon(k,'isin2',lambda q:isin(q,W/2,760,'#ff8f1f','#ffab4a',28,'#ffe0a0',950))
     e=10*math.sin(t*2.5); k.c.save(); k.c.translate(540,900); k.c.rotate(e); k.cizgi([(-360,0),(360,0)],18,.9,.9)
     for sx,lab,c in((-300,'RICH','#3f62a8'),(300,'EVERYONE','#c9281e')): k.cizgi([(sx,0),(sx,160)],8,.9,.9); kutu(k,sx-150,160,sx+150,260,c,None,10); k.yaz(lab,sx,232,52,'#ffffff',16)
     k.c.restore(); k.dol([(510,900),(570,900),(600,1300),(480,1300)],'#8a6a45'); k.cizgi([(510,900),(570,900),(600,1300),(480,1300),(510,900)],10,.9,.9)
     efekt(k,'?',540,420,180,'#ffffff',t,4)
 def s5(k,t,L):
-    kam(k,1); tahta(k); u=min(1,t/.8); bar(k,280,1150,200,206*2.0*u,'#3f62a8','20.6%','INCOME'); etiket(k,430,250,'TOP 1% · 2023',None,64)
-    golge(k,920,1440,150); insan(k,'takimli',920,1440,.48,dict(yon=-1,yaw=-.4,I=dict(gul=.4),sag=(260,-220),sol=(-130,200)))
+    kam(k,1.0+.06*t/L,cx=560,cy=900); tahta(k); u=min(1,t/.8); bar(k,280,1150,200,206*2.0*u,'#3f62a8','20.6%','INCOME'); etiket(k,430,250,'TOP 1% · 2023',None,64)
+    golge(k,920,1440,150); insan(k,'takimli',920,1440,.48,dict(yon=-1,yaw=-.4,I=dict(gul=.4),sag=(260,-220+40*math.sin(t*4)),sol=(-130,200)))
 def s6(k,t,L):
-    kam(k,1); tahta(k); bar(k,280,1150,200,206*2.0,'#3f62a8','20.6%','INCOME'); u=min(1,t/.8); bar(k,580,1150,200,384*2.0*u,'#c9281e','38.4%','TAXES'); etiket(k,430,250,'TOP 1% · 2023',None,64)
-    golge(k,920,1440,150); insan(k,'takimli',920,1440,.48,dict(yon=-1,yaw=-.4,I=dict(gul=.8,agiz=.4),sag=(260,-300),sol=(-130,200)))
+    kam(k,1.0+.06*t/L,cx=560,cy=900); tahta(k); bar(k,280,1150,200,206*2.0,'#3f62a8','20.6%','INCOME'); u=min(1,t/.8); bar(k,580,1150,200,384*2.0*u,'#c9281e','38.4%','TAXES'); etiket(k,430,250,'TOP 1% · 2023',None,64)
+    golge(k,920,1440,150); insan(k,'takimli',920,1440,.48,dict(yon=-1,yaw=-.4,I=dict(gul=.8,agiz=.4),sag=(260,-300+40*math.sin(t*4)),sol=(-130,200)))
 def s7(k,t,L):
-    kam(k,1); tahta(k); u=min(1,t/.6); bar(k,280,1150,200,123*2.0,'#5fd06a','12.3%','INCOME'); bar(k,580,1150,200,33*2.0*u,'#c9281e','3.3%','TAXES'); etiket(k,430,250,'BOTTOM 50%',None,64)
-    golge(k,920,1440,150); insan(k,'iscien',920,1440,.48,dict(yon=-1,yaw=-.4,I=dict(gul=.4),sag=(150,40),sol=(-130,200)))
-def s8(k,t,L): kam(k,1); fon(k,'skor',lambda q:isin(q,W/2,760,'#1f3a6b','#2b4f8a',26,'#8fb0e0',950)); skor(k,1,0); golge(k,540,1440,150); insan(k,'takimli',540,1440,.52,dict(yaw=.3,I=dict(gul=1,agiz=.5),sag=(200,-330),sol=(-200,-330)))
+    kam(k,1.0+.06*t/L,cx=560,cy=900); tahta(k); u=min(1,t/.6); bar(k,280,1150,200,123*2.0,'#5fd06a','12.3%','INCOME'); bar(k,580,1150,200,33*2.0*u,'#c9281e','3.3%','TAXES'); etiket(k,430,250,'BOTTOM 50%',None,64)
+    golge(k,920,1440,150); insan(k,'iscien',920,1440,.48,dict(yon=-1,yaw=-.4,I=dict(gul=.4),sag=(170,-40+60*math.sin(t*3)),sol=(-130,200)))
+def s8(k,t,L): kam(k,1.0+.07*t/L,cx=540,cy=1000); fon(k,'skor',lambda q:isin(q,W/2,760,'#1f3a6b','#2b4f8a',26,'#8fb0e0',950)); skor(k,1,0); golge(k,540,1440,150); insan(k,'takimli',540,1440,.52,dict(yaw=.3,I=dict(gul=1,agiz=.5),sag=(200,-330),sol=(-200,-330)))
 def s9(k,t,L):
     kam(k,1.06-.05*t/L,cx=560,cy=1000); fon(k,'liman',f_liman)
     golge(k,600,1440,170); insan(k,'milyarder',600,1440,.56,dict(yaw=.4,I=dict(gul=.9),sag=(200,-60),sol=(-130,200)))
@@ -61,10 +61,10 @@ def s10(k,t,L):
     etiket(k,540,250,'~1,500 RETURNS',None,64); fiyat(k,540,420,'$78M+ EACH',b=74,ac=-3)
     for i in range(4): v=((t*.8+i/4)%1); kese(k,820+20*math.sin(i+v*3),760+v*500,.5)
 def s11(k,t,L):
-    kam(k,1); tahta(k); u=min(1,t/.8); bar(k,280,1150,200,263*2.4,'#3f62a8','26.3%','TOP 1%'); bar(k,580,1150,200,236*2.4*u,'#ffb03a','23.6%','TOP .001%')
+    kam(k,1.0+.06*t/L,cx=560,cy=900); tahta(k); u=min(1,t/.8); bar(k,280,1150,200,263*2.4,'#3f62a8','26.3%','TOP 1%'); bar(k,580,1150,200,236*2.4*u,'#ffb03a','23.6%','TOP .001%')
     etiket(k,430,250,'AVERAGE TAX RATE',None,60)
-    golge(k,920,1440,150); insan(k,'protestocu',920,1440,.48,dict(yon=-1,yaw=-.4,I=dict(sok=.8,agiz=.5),sag=(260,-220),sol=(-130,200)))
-def s12(k,t,L): kam(k,1); fon(k,'skor',lambda q:isin(q,W/2,760,'#1f3a6b','#2b4f8a',26,'#8fb0e0',950)); skor(k,1,1); golge(k,540,1440,150); insan(k,'protestocu',540,1440,.52,dict(yaw=.3,I=dict(gul=1,agiz=.5),sag=(200,-330),sol=(-200,-330)))
+    golge(k,920,1440,150); insan(k,'protestocu',920,1440,.48,dict(yon=-1,yaw=-.4,I=dict(sok=.8,agiz=.5),sag=(260,-220+40*math.sin(t*4)),sol=(-130,200)))
+def s12(k,t,L): kam(k,1.0+.07*t/L,cx=540,cy=1000); fon(k,'skor',lambda q:isin(q,W/2,760,'#1f3a6b','#2b4f8a',26,'#8fb0e0',950)); skor(k,1,1); golge(k,540,1440,150); insan(k,'protestocu',540,1440,.52,dict(yaw=.3,I=dict(gul=1,agiz=.5),sag=(200,-330),sol=(-200,-330)))
 def s13(k,t,L):
     kam(k,1); fon(k,'cati',f_cati); v=math.sin(t*4)*20
     golge(k,330,1440,150); insan(k,'doktor',330+v*.3,1440,.5,dict(yaw=.5,I=dict(kizgin=.8,kas=.8),sag=(300,-80),sol=(-130,200)))
@@ -80,5 +80,5 @@ def s14(k,t,L):
     golge(k,330,1440,140); insan(k,'protestocu',330,1440,.48,dict(yaw=.4,I=dict(kizgin=.5,agiz=.3+.3*q),sag=(200,-200),sol=(-130,200)),on=elde(el_tabela('23.6%','#ffe0a0')))
     golge(k,790,1440,140); insan(k,'takimli',790,1440,.48,dict(yon=-1,yaw=-.4,I=dict(kizgin=.5,agiz=.3-.3*q),sag=(200,-200),sol=(-130,200)),on=elde(el_tabela('38.4%','#ffd0d0',True)))
     masa_on(k)
-SB=[(s1,0),(s2,B('They')),(s3,B('Both')),(s4,B('So')),(s5,B('In')),(s6,B('and',1)),(s7,B('The')),(s8,B('Point')),(s9,B('But')),(s10,B('About')),(s11,B('paid',2)),(s12,B('Point',1)),(s13,B('If')),(s13b,B("It's"))]
+SB=[(s1,0),(s2,B('They')),(s3,B('Both')),(s4,B('So')),(s5,B('In')),(s6,B('and',1)),(s7,B('The')),(s8,B('Point')),(s9,B('But')),(s10,B('About')),(s11,B('paid',2)),(s12,B('Point',1)),(s13,B('If')),(s13b,B("It's")),(s14,B('So',1))]
 if __name__=='__main__': calis(SB)

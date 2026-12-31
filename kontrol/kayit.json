@@ -1739,10 +1739,10 @@
   "kanal": "facebook",
   "tarih": "2027-01-01",
   "baslik": "Dalında 10 Lira Olan Mandalina Markette Neden 50",
-  "sure": 27.6,
+  "sure": 30.7,
   "kalip": "A",
-  "bitis": "espri",
-  "metin": "Dalında on lira olan mandalina, markette elli lira. Bakan Şimşek bile dayanamadı, dünyada böyle fahiş kâr yok dedi. Peki aradaki kırk lirayı kim cebe atıyor? Halci diyor ki, toplama var, nakliye var, kasa var, fire var. Market diyor ki, kira var, elektrik var, maaş var. Çiftçi ise malını zararına satıyor. Herkesin bir masrafı var, herkes haklı. Bir tek senin masrafını hesaplayan yok, o kırk lirayı da sen ödüyorsun.",
+  "bitis": "soru",
+  "metin": "Dalında on lira olan mandalina, markette elli lira. Bakan Şimşek bile dayanamadı, dünyada böyle fahiş kâr yok dedi. Peki aradaki kırk lirayı kim cebe atıyor? Halci diyor ki, toplama var, nakliye var, kasa var, fire var. Market diyor ki, kira var, elektrik var, maaş var. Çiftçi ise malını zararına satıyor. Herkesin bir masrafı var, herkes haklı. Bir tek senin masrafını hesaplayan yok, o kırk lirayı da sen ödüyorsun. Sence o kırk lira kimin cebine gidiyor?",
   "usta": {
    "mekan": "çizgi roman imza tarzı, her sahnede ayrıntılı mekân",
    "kisi": "sıradan vatandaşlar, lider yüzü yok, iş yaparken",
@@ -1823,6 +1823,12 @@
     "olay": "müşteri kasiyere 40 lirayı uzatıyor",
     "arka": "kasa3",
     "kisi": "boydan"
+   },
+   {
+    "cumle": "Sence o kırk lira kimin cebine gidiyor?",
+    "olay": "çiftçi, halci ve marketçi ortadaki 40 lirayı birbirine gösteriyor",
+    "arka": "isin3",
+    "kisi": "boydan"
    }
   ],
   "hassas_aciklama": "güncel ekonomi tartışması, iki taraf da resmi rakamla, tavsiye yok"
@@ -1831,10 +1837,10 @@
   "kanal": "facebook-en",
   "tarih": "2027-01-01",
   "baslik": "Red States or Blue States: Where Does the Money Go",
-  "sure": 33.4,
+  "sure": 33.9,
   "kalip": "A",
-  "bitis": "espri",
-  "metin": "Blue states say they carry America. Red states say blue states waste every dollar. Your uncle has argued this at Thanksgiving. So who really pays the bills? In 2023, only two states sent Washington more than they got back: New Jersey and Massachusetts. Even New York came out ahead. Kentucky and West Virginia get far more than they pay in. But here's the part nobody wants to hear. Almost every state is a taker, because Washington spends money it doesn't have. Red or blue, you're both fighting over a check paid with borrowed money.",
+  "bitis": "soru",
+  "metin": "Blue states say they carry America. Red states say blue states waste every dollar. Your uncle has argued this at Thanksgiving. So who really pays the bills? In 2023, only two states sent Washington more than they got back: New Jersey and Massachusetts. Even New York came out ahead. Kentucky and West Virginia get far more than they pay in. But here's the part nobody wants to hear. Almost every state is a taker, because Washington spends money it doesn't have. Red or blue, you're both fighting over a check paid with borrowed money. Red or blue, who do you think pays more than their share?",
   "usta": {
    "mekan": "çizgi roman imza tarzı, her sahnede ayrıntılı mekân",
    "kisi": "sıradan vatandaşlar, lider yüzü yok, iş yaparken",
@@ -1914,6 +1920,238 @@
     "cumle": "you're both fighting over a check paid with borrowed money",
     "olay": "red and blue men tug a giant BORROWED check",
     "arka": "isin2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Red or blue, who do you think pays more than their share?",
+    "olay": "blue and red men point at a spinning dollar on a split background",
+    "arka": "split",
+    "kisi": "boydan"
+   }
+  ],
+  "hassas_aciklama": "güncel ekonomi tartışması, iki taraf da resmi rakamla, tavsiye yok"
+ },
+ {
+  "kanal": "facebook",
+  "tarih": "2027-01-01",
+  "baslik": "Yeni Asgari Ücret Mutfağa Yetiyor mu",
+  "sure": 45.9,
+  "kalip": "B",
+  "bitis": "soru",
+  "metin": "Yarından itibaren asgari ücret 36 bin 521 lira. Biri diyor ki, yüzde otuz zam aldık Öteki masaya vuruyor, hangi zam kardeşim! Peki bu zam gerçekten yetiyor mu? TÜİK'e göre yıllık enflasyon yüzde otuz. Yani zam tam enflasyon kadar, ne kâr var ne zarar. ENAG'a göre ise enflasyon yüzde kırk dört buçuk. O zaman cebindeki para her ay biraz daha eriyor. Bir de şu var: TÜRK-İŞ'e göre kasımda dört kişilik bir ailenin sadece mutfak masrafı 39 bin 508 lira. Yani yeni asgari ücret daha cebe girmeden mutfağın gerisinde kalıyor. Biri TÜİK'e yemin ediyor, öteki ENAG'a. Ben pazara çıkınca ikisini de unutuyorum. Sen hangisine göre alışveriş yapıyorsun?",
+  "usta": {
+   "mekan": "çizgi roman imza tarzı, her sahnede ayrıntılı mekân",
+   "kisi": "sıradan vatandaşlar, lider yüzü yok, iş yaparken",
+   "esya": "fiyat etiketleri, banknot, kasa, grafik",
+   "cekim": "geniş, yakın, gerçek kıyı haritası",
+   "kadraj": "Halit sol alt köşede halkasız, ana olay x>380",
+   "bilgi": "resmi veriler"
+  },
+  "sahneler": [
+   {
+    "cumle": "Yarından itibaren asgari ücret",
+    "olay": "fabrikada işçi takvimde 1 Ocak'ı gösteriyor",
+    "arka": "fabrika",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "36 bin 521 lira",
+    "olay": "işçi elindeki bordroyu sevinçle kaldırıyor",
+    "arka": "fabrika2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Biri diyor ki, yüzde otuz zam aldık",
+    "olay": "kahvehanede adam çay içerek %30 zam diyor",
+    "arka": "kahve",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Öteki masaya vuruyor, hangi zam kardeşim!",
+    "olay": "öteki adam yumruğuyla masaya vuruyor, bardaklar zıplıyor",
+    "arka": "kahve2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Peki bu zam gerçekten yetiyor mu?",
+    "olay": "maaş ile fiyat kefeli terazide sallanıyor",
+    "arka": "isin",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "TÜİK'e göre yıllık enflasyon yüzde otuz",
+    "olay": "istatistikçi grafikte zam ve TÜİK çubuklarını gösteriyor",
+    "arka": "grafik",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Yani zam tam enflasyon kadar",
+    "olay": "işçi eşit çubukların yanında omuz silkiyor",
+    "arka": "grafik2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "ENAG'a göre ise enflasyon yüzde kırk dört buçuk",
+    "olay": "ekonomist kadın yükselen ENAG çubuğunu gösteriyor",
+    "arka": "grafik3",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "O zaman cebindeki para her ay biraz daha eriyor",
+    "olay": "işçi cüzdanını açıyor, paralar küçülerek düşüyor",
+    "arka": "fabrika3",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "TÜRK-İŞ'e göre kasımda dört kişilik bir ailenin",
+    "olay": "mutfakta baba parayı sayıyor, anne pazar poşetiyle geliyor",
+    "arka": "mutfak",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "sadece mutfak masrafı 39 bin 508 lira",
+    "olay": "baba duvardaki 39.508 ₺ mutfak fişini gösteriyor, anne pazar poşetini taşıyor",
+    "arka": "mutfak2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Yani yeni asgari ücret daha cebe girmeden mutfağın gerisinde kalıyor",
+    "olay": "maaş ve mutfak çubukları yarışıyor, maaş geride kalıyor",
+    "arka": "isin2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Biri TÜİK'e yemin ediyor, öteki ENAG'a",
+    "olay": "kahvehanede iki adam karşı karşıya tartışıyor",
+    "arka": "kahve3",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Ben pazara çıkınca ikisini de unutuyorum",
+    "olay": "pazarda adam poşetiyle fiyat etiketlerine bakıp şaşırıyor, pazarcı fiyat gösteriyor",
+    "arka": "pazar",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Ben pazara çıkınca ikisini de unutuyorum",
+    "olay": "pazarda kadın poşetini kaldırıp fiyat etiketlerine şaşırıyor",
+    "arka": "pazar2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Sen hangisine göre alışveriş yapıyorsun?",
+    "olay": "iki adam TÜİK %30 ve ENAG %44,5 tabelalarını sallıyor",
+    "arka": "isin3",
+    "kisi": "boydan"
+   }
+  ],
+  "hassas_aciklama": "güncel ekonomi tartışması, iki taraf da resmi rakamla, tavsiye yok"
+ },
+ {
+  "kanal": "facebook-en",
+  "tarih": "2027-01-01",
+  "baslik": "Tax the Rich: Both Numbers Are Real",
+  "sure": 47.2,
+  "kalip": "B",
+  "bitis": "soru",
+  "metin": "Tax the rich, says one side. They already pay for everything, says the other. Both sides have a number, and both numbers are real. So who's right? In 2023, the top one percent earned about a fifth of all income, and paid thirty-eight percent of all federal income taxes. The bottom half paid just over three percent. Point for the right. But look at the very top. About fifteen hundred tax returns, each reporting more than seventy-eight million dollars, paid a lower average rate than the rest of the top one percent. Point for the left. If you ask me, the real fight isn't rich against poor. It's rich against really rich. So which number do you bring to the argument?",
+  "usta": {
+   "mekan": "çizgi roman imza tarzı, her sahnede ayrıntılı mekân",
+   "kisi": "sıradan vatandaşlar, lider yüzü yok, iş yaparken",
+   "esya": "fiyat etiketleri, banknot, kasa, grafik",
+   "cekim": "geniş, yakın, gerçek kıyı haritası",
+   "kadraj": "Halit sol alt köşede halkasız, ana olay x>380",
+   "bilgi": "resmi veriler"
+  },
+  "sahneler": [
+   {
+    "cumle": "Tax the rich, says one side",
+    "olay": "protester holds a TAX THE RICH sign on a city street, young man cheers",
+    "arka": "sehir",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "They already pay for everything, says the other",
+    "olay": "businessman on a rooftop waves his tax form",
+    "arka": "cati",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Both sides have a number",
+    "olay": "protester and businessman hold up 3.3% and 38.4% signs",
+    "arka": "isin",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "So who's right?",
+    "olay": "a balance scale with RICH and EVERYONE sways",
+    "arka": "isin2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "the top one percent earned about a fifth of all income",
+    "olay": "bar chart income share 20.6% rises, businessman points",
+    "arka": "grafik",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "and paid thirty-eight percent",
+    "olay": "taxes bar rises to 38.4%",
+    "arka": "grafik2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "The bottom half paid just over three percent",
+    "olay": "bottom half bars 12.3% and 3.3%, worker looks",
+    "arka": "grafik3",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Point for the right",
+    "olay": "scoreboard RIGHT 1 LEFT 0, businessman cheers",
+    "arka": "skor",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "But look at the very top",
+    "olay": "billionaire stands by a yacht and mansion",
+    "arka": "liman",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "About fifteen hundred tax returns",
+    "olay": "money bags fall beside the billionaire, $78M+ EACH",
+    "arka": "liman2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "paid a lower average rate",
+    "olay": "rate bars 26.3% vs 23.6%, protester stares",
+    "arka": "grafik4",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Point for the left",
+    "olay": "scoreboard 1 1, protester cheers",
+    "arka": "skor2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "the real fight isn't rich against poor",
+    "olay": "doctor and billionaire tug a money bag on a rooftop",
+    "arka": "cati2",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "It's rich against really rich",
+    "olay": "doctor and billionaire pull the money bag harder, billionaire laughs",
+    "arka": "cati3",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "So which number do you bring to the argument?",
+    "olay": "two people at dinner hold up 23.6% and 38.4% signs",
+    "arka": "sofra",
     "kisi": "boydan"
    }
   ],

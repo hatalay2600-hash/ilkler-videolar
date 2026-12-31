@@ -164,7 +164,12 @@ def s11(k,t,L):  # 40 lirayi sen oduyorsun
     golge(k,500,1440,140); insan(k,'kasiyer',500,1440,.46,dict(yaw=.3,I=dict(gul=.7),sag=(250,-20),sol=(-130,200)))
     golge(k,860,1440,160); insan(k,'musteri',860,1440,.52,dict(yon=-1,yaw=-.4,I=dict(kir=.6),sag=(290,-40),sol=(-130,200)),on=elde(el_para_a))
     fiyat(k,660,820,'-40 ₺',b=110,ac=-6)
+def s12(k,t,L):  # sence 40 lira kimin cebine
+    kam(k,1.0+.06*t/L,cx=540,cy=1000); fon(k,'isin3',lambda q:isin(q,W/2,760,'#2f6f3a','#3f8a4a',26,'#c8f0c0',950))
+    for i,(x,ad) in enumerate(((470,'ciftci'),(700,'halci'),(930,'marketci'))):
+        q=math.sin(t*4+i*2); golge(k,x,1440,110); insan(k,ad,x,1440,.38,dict(yaw=(.4,0,-.4)[i],yon=(1,1,-1)[i],I=dict(sok=.6,agiz=.3),sag=(240,-160+40*q),sol=(-130,200)))
+    tl40(k,W/2,720+20*math.sin(t*3),1.1,ac=6*math.sin(t*2)); efekt(k,'?',W/2,400,170,'#ffffff',t,4)
 def s5a(k,t,L): s5(k,t,L,B('Halci'))
 def s5b(k,t,L): s5(k,t,L,B('kasa'))
-SB=[(s1,0),(s2,B('markette')),(s3,B('Bakan')),(s4,B('Peki')),(s5a,B('Halci')),(s6,B('nakliye')),(s5b,B('kasa')),(s7,B('Market')),(s8,B('Çiftçi')),(s9,B('Herkesin')),(s10,B('Bir')),(s11,B('kırk',1))]
+SB=[(s1,0),(s2,B('markette')),(s3,B('Bakan')),(s4,B('Peki')),(s5a,B('Halci')),(s6,B('nakliye')),(s5b,B('kasa')),(s7,B('Market')),(s8,B('Çiftçi')),(s9,B('Herkesin')),(s10,B('Bir')),(s11,B('kırk',1)),(s12,B('Sence'))]
 if __name__=='__main__': calis(SB)

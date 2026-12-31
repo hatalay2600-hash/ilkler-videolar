@@ -77,15 +77,15 @@ def grafik(k,t,T0,enag=False,cizgi_=False):
     if enag: v=min(1,max(0,(t+T0-B("ENAG'a"))/.8)); v>0 and bar(k,630,1150,150,772*v,'#e8401e','%44,5','ENAG')
     if cizgi_: k.cizgi([(120,1150-520),(500,1150-520)],8,.9,.9,c='#1c1c28')
 def s6(k,t,L):
-    kam(k,1); grafik(k,t,B("TÜİK'e"))
-    golge(k,910,1440,150); insan(k,'istatist',910,1440,.5,dict(yon=-1,yaw=-.4,I=dict(gul=.4,agiz=.3),sag=(250,-260),sol=(-130,200)))
+    kam(k,1.0+.06*t/L,cx=480,cy=900); grafik(k,t,B("TÜİK'e"))
+    golge(k,910,1440,150); insan(k,'istatist',910,1440,.5,dict(yon=-1,yaw=-.4,I=dict(gul=.4,agiz=.3),sag=(250,-260+40*math.sin(t*4)),sol=(-130,200)))
 def s7(k,t,L):
-    kam(k,1); grafik(k,t+1,B('Yani'),cizgi_=True)
+    kam(k,1.0+.06*t/L,cx=480,cy=900); grafik(k,t+1,B('Yani'),cizgi_=True)
     golge(k,910,1440,150); insan(k,'isci13',910,1440,.5,dict(yon=-1,yaw=-.4,I=dict(agiz=.2),sag=(220,-120),sol=(-220,-120)))
     efekt(k,'BAŞA BAŞ',540,270,96,'#1c1c28',t,-3)
 def s8(k,t,L):
-    kam(k,1); grafik(k,t+1,B("ENAG'a"),enag=True)
-    golge(k,910,1440,150); insan(k,'ekonomist',910,1440,.5,dict(yon=-1,yaw=-.4,I=dict(kizgin=.4,agiz=.5),sag=(260,-300),sol=(-130,200)))
+    kam(k,1.0+.06*t/L,cx=480,cy=900); grafik(k,t+1,B("ENAG'a"),enag=True)
+    golge(k,910,1440,150); insan(k,'ekonomist',910,1440,.5,dict(yon=-1,yaw=-.4,I=dict(kizgin=.4,agiz=.5),sag=(260,-300+40*math.sin(t*4)),sol=(-130,200)))
 def s9(k,t,L):  # cuzdan eriyor
     kam(k,1.08-.06*t/L,cx=620,cy=1000); fon(k,'fabrika',f_fabrika)
     golge(k,620,1440,170); insan(k,'isci13',620,1440,.58,dict(yaw=.4,I=dict(kir=1),sag=(190,-60),sol=(-130,200)),on=elde(el_cuzdan))
@@ -102,9 +102,10 @@ def s11(k,t,L):
     kam(k,1.06-.04*t/L,cx=640,cy=950); fon(k,'mutfak',f_mutfak); aile(k,t,False)
     kutu(k,440,300,880,760,'#fffdf5',None,10); k.yaz('MUTFAK',660,380,60,'#1c1c28',0); [k.cizgi([(490,440+j*45),(830,440+j*45)],6,.6,.6,c='#8a7a6a',ham=True) for j in range(4)]; k.yaz('39.508 ₺',660,720,80,'#c9281e',0)
 def s12(k,t,L):  # yaris
-    kam(k,1); fon(k,'isin2',lambda q:isin(q,W/2,820,'#1f3a6b','#2b4f8a',26,'#8fb0e0',950))
-    u=min(1,t/.9); bar(k,360,1150,220,560*u,'#5fd06a','36.521','MAAŞ'); bar(k,720,1150,220,606*u,'#e8401e','39.508','MUTFAK')
-    golge(k,900,1440,120); efekt(k,'-2.987 ₺',540,330,110,'#ffde3a',t,-4)
+    kam(k,1.0+.06*min(1,t/L),cx=540,cy=900); fon(k,'isin2',lambda q:isin(q,W/2,820,'#1f3a6b','#2b4f8a',26,'#8fb0e0',950))
+    u=min(1,t/.9); bar(k,340,1150,200,560*u,'#5fd06a','36.521','MAAŞ'); bar(k,660,1150,200,606*u,'#e8401e','39.508','MUTFAK')
+    q=math.sin(t*3.2); golge(k,900,1440,110); insan(k,'kahve1',900,1440,.38,dict(yon=-1,yaw=-.4,I=dict(kir=.6,agiz=.25+.15*q),sag=(-60+30*q,-330),sol=(-120,190+20*q)))
+    efekt(k,'-2.987 ₺',520,330+12*math.sin(t*2.5),110,'#ffde3a',t,-4)
 def s13(k,t,L): kam(k,1.02,cx=620,cy=900); fon(k,'kahve',f_kahve2); kahve(k,t,kavga=True); etiket(k,320,620,'TÜİK',None,70,1,-5,'#bfe3f2'); etiket(k,800,620,'ENAG',None,70,1,5,'#ffd0e0')
 def s14(k,t,L):  # pazar
     kam(k,1.04-.04*t/L,cx=620,cy=950); fon(k,'pazar',f_pazar)
@@ -113,6 +114,16 @@ def s14(k,t,L):  # pazar
 def s15(k,t,L):
     kam(k,1.08-.05*t/L,cx=620,cy=950); fon(k,'pazar',f_pazar)
     golge(k,620,1440,170); insan(k,'alici',620,1440,.56,dict(yaw=.4,I=dict(kizgin=.3,agiz=.3),sag=(200,-200),sol=(-130,200)),on=elde(el_poset))
-    efekt(k,'?',820,620,170,'#e8401e',t,4)
-SB=[(s1,0),(s2,B('36')),(s3,B('Biri')),(s4,B('Öteki')),(s5,B('Peki')),(s6,B("TÜİK'e")),(s7,B('Yani')),(s8,B("ENAG'a")),(s9,B('O')),(s10,B('Bir')),(s11,B('mutfak')),(s12,B('Yani',1)),(s13,B('Biri',1)),(s14,B('Ben')),(s15,B('Sen'))]
+    efekt(k,'NE?!',780,620,150,'#e8401e',t,4)
+def s16(k,t,L):
+    kam(k,1.0+.06*t/L,cx=540,cy=1000); fon(k,'isin3',lambda q:isin(q,W/2,760,'#6b2a1a','#8a3a22',26,'#e08a5a',950))
+    q=math.sin(t*4)
+    golge(k,360,1440,150); insan(k,'kahve1',360,1440,.5,dict(yaw=.5,I=dict(kizgin=.5,agiz=.3+.3*q),sag=(200,-200+40*q),sol=(-130,200)),on=elde(el_tabela_tr('TÜİK %30','#bfe3f2')))
+    golge(k,900,1440,150); insan(k,'kahve2',900,1440,.5,dict(yon=-1,yaw=-.5,I=dict(kizgin=.5,agiz=.3-.3*q),sag=(200,-200-40*q),sol=(-130,200)),on=elde(el_tabela_tr('ENAG %44,5','#ffd0e0',True)))
+    efekt(k,'?',W/2,400,170,'#ffffff',t,4)
+def el_tabela_tr(yazi,c,ayna=False):
+    def f(k):
+        ayna and k.c.scale(-1,1); w=max(170,len(yazi)*30); k.cizgi([(0,0),(0,-330)],16,.9,.9,c='#8a5a30'); kutu(k,-w,-560,w,-330,c,None,12); k.yaz(yazi,0,-415,66,'#c9281e',0)
+    return f
+SB=[(s1,0),(s2,B('36')),(s3,B('Biri')),(s4,B('Öteki')),(s5,B('Peki')),(s6,B("TÜİK'e")),(s7,B('Yani')),(s8,B("ENAG'a")),(s9,B('O')),(s10,B('Bir')),(s11,B('mutfak')),(s12,B('Yani',1)),(s13,B('Biri',1)),(s14,B('Ben')),(s15,B('ikisini')),(s16,B('Sen'))]
 if __name__=='__main__': calis(SB)
