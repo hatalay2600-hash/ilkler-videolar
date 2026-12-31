@@ -20,13 +20,13 @@ def _anahtar(L,j,gec=.40):
     return A+[(1e3,A[-1][1])]
 def sahne(sure,hareket='konus',kel=None,jest=None,tohum=0,taban=None):
     if not jest: jest={'selam':[[0,'sarkik','sarkik'],[.2,'selam','sarkik'],[max(1.2,sure-.6),'sarkik','sarkik']],'sasir':[[0,'sarkik','sarkik'],[.25,'saskin','saskin']],'gul':[[0,'sarkik','sarkik'],[.3,'gogus','sarkik']],'dur':[[0,'sarkik','sarkik']]}.get(hareket) or oto(sure,kel,tohum)
-    A={q:_anahtar(jest,j) for q,j in(('R',1),('L',2))}; za=[u[0] for u in jest[1:]]; b0=(taban or {}).get('bas',(0,0,0)); r=random.Random(tohum+7); yon=[r.uniform(-1,1) for _ in range(99)]
+    A={q:_anahtar(jest,j) for q,j in(('R',1),('L',2))}; za=[u[0] for u in jest[1:]]; b0=(taban or {}).get('bas',(0,0,0)); r=random.Random(tohum+7); y_=[r.uniform(-1,1) for _ in range(99)]; ek=[r.uniform(-1,1) for _ in range(3*len(za)+9)]; yon=lambda n,o: y_[n+o] if n<30 else ek[3*(n-30)+o//30] # uzun videoda 30'dan cok vurgu
     def ses(t): return max([0]+[math.sin(math.pi*min(1,max(0,(t-b)/max(.08,s-b)))) for _,b,s in kel or [] if b<=t<s])
     uz=sorted((s-b for _,b,s in kel or []),reverse=True); esik=uz[min(len(uz)-1,len(uz)//4)] if uz else 9
     def vurgu(t): return max([0]+[math.sin(math.pi*(t-b)/(s-b)) for _,b,s in kel or [] if s-b>=max(.4,esik) and b<=t<s])   # el yalniz uzun, vurgulu kelimede iner
     def govde(t): # jest baslarken bel bukulur, omuz ve bas sonra gelir
         x=1.6*math.sin(t*1.9+tohum); y=2.2*math.sin(t*.7+tohum); z=2.4*math.sin(t*.9+tohum*2)
-        for n,a in enumerate(za): q=t-a; e=math.exp(-1.7*max(0,q))*(1-math.exp(-9*max(0,q))) if q>0 else 0; x+=e*(9*yon[n]+4); z+=e*7*yon[n+30]; y+=e*10*yon[n+60]; x-=5*math.exp(-((q+.10)/.08)**2)
+        for n,a in enumerate(za): q=t-a; e=math.exp(-1.7*max(0,q))*(1-math.exp(-9*max(0,q))) if q>0 else 0; x+=e*(9*yon(n,0)+4); z+=e*7*yon(n,30); y+=e*10*yon(n,60); x-=5*math.exp(-((q+.10)/.08)**2)
         if hareket=='sasir': x-=13*min(1,max(0,(t-.2)/.18))
         if hareket=='gul': x+=5*abs(math.sin(t*13))+4
         return x,y,z

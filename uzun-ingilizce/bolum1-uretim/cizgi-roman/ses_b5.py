@@ -1,0 +1,4 @@
+from ses_yardim import *; import ses_yardim as Y, film_b5 as F
+baslat(F); T,D,b=Y.T,Y.D,Y.b
+ates(.25,'b1','b5','b6','b7','b8'); gece(.08,'b1','b2','b6','b7','b8'); nefes(T('b1')+.4,.5,.55); ruz(.8,'b2'); nefes(b('and the whole')+.1,.35,1.2); e_('MACHFan_FanOff_OS',T('b3')+.8,.18,1.1,0,1.,.3); ates(.2,'b3'); [tas_(T('b4')+.17+.07*i,.4,.6+.03*i) for i in range(9)]; e_('WOODImpt_LargeWoodDrop_OS',T('b4')+.95,.22,1.,0,.8,.2); ates(.25,'b4'); pat(b('and you stay.'),.25); tok(T('b5')+1.3,.6,.7); e_('WHSH_WhooshMedium_OS',T('b5')+1.35,.2,.7); kum(T('b5')+2.2,.3); nefes(T('b6')+.6,.4,.55); nefes(T('b6')+2.4,.35,.6); nefes(T('b7')+.7,.35,.58); ates(.45,'b9'); isil(T('b8')+1.2,.14); [e_('WATRLap_WaterLapping_LOOP',b("It's starting")+.2+.4*i,.0) for i in range(1)]; [e_('pop-small-in',b("It's starting")+.4+.45*i,.3,.8) for i in range(3)]
+bitir('b5')

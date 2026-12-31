@@ -1,11 +1,11 @@
 """HALIT ANLATICI: gercek yuz portresi (5 ifade + agiz sekilleri) + yeni govde, canli kol, bilek, parmak (oyun.py/canli.py).
 python3 halit3d.py plan.json cikti   plan: {"fps":24,"cekim":[{"id":"h","sure":8,"kelimeler":[["Bak",.2,.4]],"ifade":[[0,"duz"],[2,"saskin"]],"jest":[[0,"sarkik","sarkik"],[.4,"anlat","sarkik"]],
- "tisort":"#3f3a40"}]}   ifade: duz gulen saskin uzgun merakli. Cikti: cikti/<id>/0000.webp 1500x1300, seffaf, belden yukari. Kare atlama/TERS cekim.py gibi."""
+ "tisort":"#3f3a40"}]}   ifade: duz gulen saskin uzgun merakli. Cikti: cikti/<id>/0000.webp 1500x1300, seffaf, belden yukari (HIZLI=1: 750x650, 3 kat hizli, yatay kosede fark gorunmez). Kare atlama/TERS cekim.py gibi."""
 import sys,os,json,math; A=sys.argv[1:]; sys.argv=['x']
 from tip3 import *; from tip3 import _olcu; import canli,oyun,karakterler as KR; from PIL import Image
 import glob; Y=[q for q in [os.path.join(os.path.dirname(os.path.abspath(__file__)),'halit/')]+glob.glob('/root/.claude/skills/synced/*/animasyon-uret/sablon/video/public/halit/') if os.path.exists(q+'kafa_duz.png')][0]   # portreler becerinin icinden gelir, depoya konmaz
 oku=lambda f:cv2.imread(Y+f,-1).astype(np.float32)
-CENE=dict(duz=0,gulen=9,saskin=16,uzgun=0,merakli=0); W,H=1500,1300; BAS=1.20   # bas buyuklugu
+CENE=dict(duz=0,gulen=9,saskin=16,uzgun=0,merakli=0); W,H=(750,650) if os.environ.get('HIZLI') else (1500,1300); BAS=1.20   # bas buyuklugu
 def maske(ad,sh):
     d=CENE[ad]; P=np.array([(0,0),(700,0),(700,150),(610,330),(588,470),(541,474),(512,555),(484,600),(446,636),(405,664),(365,682),(330,681),(290,664),(258,636),(225,600),(198,555),(163,474),(118,470),(88,330),(0,150)],float); P[6:16,1]+=d*np.clip((P[6:16,1]-540)/120,0,1); m=np.zeros(sh[:2],np.float32); cv2.fillPoly(m,[np.int32(P)],1.,cv2.LINE_AA); return cv2.GaussianBlur(m,(0,0),1.2)
 YUZ={}
