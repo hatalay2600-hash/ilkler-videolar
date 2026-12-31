@@ -1,0 +1,23 @@
+from ortak_ses import *; import film_seker as F
+SB=kur(F,F.SB); T=SB; K=lambda a,t,g,*p,**q:koy(al(a,*p,**q),t,g)
+for i in(0,1,3,9): oda(SB,i,'FIREBurn_CampfireCrackles_LOOP' if Q.bul('FIREBurn_CampfireCrackles_LOOP') else 'AMBHome_RoomTone_LOOP',.24)
+for i in(2,4,6,8,10,12): oda(SB,i,'AMBHome_RoomTone_LOOP',.24)
+for i in(5,7): oda(SB,i,'MACHMisc_MachineHum_LOOP',.2,.7,700)
+oda(SB,11,'CRWDConv_Restaurant_LOOP',.34)
+[koy(al('SWSH_Swoosh_OS',i%4,1+.06*(i%3)),t-.06,.2) for i,t in enumerate(T[1:-1])]
+def vur(t,h=1.,g=.8): K('impact-light-firm',t,g,0,.6*h); K('CERMImpt_CeramicSmallImpact_OS',t,g*.55,0,.7*h); K('METLFric_ScratchCreepy_OS',t,.05,0,2,0,.1)
+for z in(.34,1.40): vur(z,1.); K('SWSH_Swoosh_OS',z-.16,.3,2,.8)
+K('TOONBoing_BounceCartoony_OS',.40,.3,0,1.2); K('TOONBoing_BounceCartoony_OS',1.46,.3,1,1.3); K('VOXEfrt_Female01Effort_OS' if Q.bul('VOXEfrt_Female01Effort_OS') else 'SWSH_Swoosh_OS',.12,.12)
+t=T[1]; vur(t,.9,.5); K('SWSH_Swoosh_OS',t+.35,.4,1,.6); K('props-splash',t+.95,.95,0,.9); K('WATRLap_WaterLapping_LOOP',t+1.0,.4,0,1.3,0,.6); K('UIAlert_WoodError_OS',t+1.45,.2)
+t=T[2]; K('SWSH_Swoosh_OS',t+.45,.4,3,.7); vur(t+.72,.8,.95); K('FGHTImpt_PunchRegular_OS',t+.72,.5); K('TOONBoing_BounceCartoony_OS',t+.8,.3,2,1.6)
+t=T[3]; K('VOXScrm_Female01Scream_OS' if Q.bul('VOXScrm_Female01Scream_OS') else 'VOXScrm_MaleScream_OS',t,.20,0,1.0 if Q.bul('VOXScrm_Female01Scream_OS') else 1.6,0,.9); K('CLOTHMvmt_ClothingMovement_OS',t+.98,.35); K('MUSCStngr_BanjoHumorous_OS',t+1.05,.10)
+t=T[4]; [sna(t+.8+.05*i,.26,1.+.07*i) for i in range(9)]; sna(t+.45); K('tone-ding-high',t+1.16,.5); K('shimmer-short-bright',t+1.18,.4); K('VOXLaff_Male02Laugh_OS',t+1.4,.08)
+t=T[5]; [ (vur(t+z,.7+.1*i,.8),K('foley-paper-touch',t+z+.03,.5,0,.7),K('VOXEfrt_Male02Effort_OS',t+z-.12,.1,0,1.+.1*i)) for i,z in enumerate((.42,1.,1.5))]; K('GORESqsh_BloodSquishSlimy_OS',t+1.5,.08,0,1.6,0,.2)
+t=T[6]; [K('foley-paper-touch',t+.15+.12*i,.3,0,1.4+.05*(i%4)) for i in range(10)]; [K('props-drip',t+1.62+.1*i,.55,0,1+.15*i) for i in range(3)]
+t=T[7]; K('WOODFric_CreaksCreepy_OS',t+.05,.45,0,1.1,0,1.1); K('mechanical-latch-heavy',t+1.15,.6,0,.7); K('VOXEfrt_Male01Effort_OS',t+.3,.12)
+t=T[8]; [K('pops-bubble' if Q.bul('pops-bubble') else 'click-snap-medium',t+.38+.05*i,.55,0,.8+.05*i) for i in range(12)]; K('shimmer-short-bright',t+.6,.5); K('UIMisc_BelltreeUp_OS',t+.7,.15)
+t=T[9]; K('foley-wood-touch',t+.68,.4); K('UIMisc_BelltreeUp_OS',t+.75,.22); K('VOXLaff_Female01Laugh_OS',t+1.0,.15,0,1.1,0,.8); K('MUSCStngr_AcousticGuitarPositive_OS',t+.75,.16)
+t=T[10]; K('props-drip',t+.62,.9,0,.7); K('WATRBubl_WaterBubbles_LOOP',t+.68,.3,0,1.3,0,.5); K('tone-ding-high',t+.8,.25,0,1.2); K('HMNBrth_MaleBreathing_OS',t+1.2,.15,0,1.4,0,.4)
+t=T[11]; [K('props-drip',t+.1+.3*i,.45,0,.9+.1*(i%3)) for i in range(6)]; [K('foley-glass-touch',t+.25+.42*i,.3,0,1.3+.1*i,0,.3) for i in range(5)]; K('VOXLaff_Male02Laugh_OS',t+.7,.08)
+t=T[12]; K('foley-wood-touch',t+.45,.5,0,1.4); K('MUSCStngr_VictoryOrchestral_OS',t+.42,.18,0,1.1,0,.6); K('VOXLaff_Female02Laugh_OS',t+.6,.16,0,1.5,0,.6); K('TOONBoing_BounceCartoony_OS',t+1.25,.35,1,1.3); [K('data-tick',t+1.2+.07*i,.3,0,1.5+.1*(i%3)) for i in range(20)]; K('UIAlert_CasualPopsError_OS',t+1.35,.2)
+Q.bitir('seker/son.wav',-15)
