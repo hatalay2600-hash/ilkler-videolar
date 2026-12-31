@@ -63,13 +63,23 @@ Her cümle için yaz: **ne görünüyor, kim ne yapıyor**. "Kişi durur, el sal
 3. Halit'in istediğinin tersini yapma; emin değilsen çizimden önce tek kare göster.
 
 ## 8. İlkler YouTube yayın düzeni (Halit, 29 Ara 2026; **30 Aralık 2026'da BAŞLADI**, hedef Avrupa ve Amerika)
-- Günde 3 Shorts, şimdiki kanalda: **17:45 Türkçe** (Claude zamanlar), **21:00 sözsüz** (Claude zamanlar, yalnız YouTube; Halit 30 Ara: "günde 3 hakkımız var, sen yüklersin", eski "Halit yükler" kuralının yerine geçer), **gece 01:00 İngilizce** (Claude zamanlar). 13:15 ve 19:00'da video yok.
+- **KANAL KOMPLE İNGİLİZCE (Halit, 31 Ara 2026: "Türkçe olanı da İngilizce yapalım, biz komple İngilizce yapacağız bu kanalı"; bu bölümdeki eski "17:45 Türkçe" kuralının yerine geçer):** YouTube'a Türkçe Shorts YÜKLENMEZ. Türkçe yalnız Halit'in kendi çektiği Lego/blok yapım videoları, onlarda ses yok. Başlık, açıklama, etiket, kapak yazısı tamamen İngilizce; açıklamaya "Türkçesi:" paragrafı konmaz.
+- Günde 3 Shorts, hepsini Claude zamanlar: **17:45 İngilizce sesli**, **21:00 sözsüz**, **gece 01:00 İngilizce sesli**. Üçü de ayrı konu. Instagram ve TikTok hesapları Türkçe hesap; onlar için Halit ayrıca karar verene kadar hazır Türkçe video varsa paylaşılır, yeni Türkçe video üretilmez.
 - 01:00 nedeni (Halit): Türkiye uyurken yüklensin, Amerika'da iş çıkışı. Gece 01:00 = ertesi takvim günü, zamanlarken tarihe dikkat.
 - **İngilizce video ÇEVİRİ DEĞİL, AYRI KONU** (Halit, 30 Ara 2026: "aynı videoyu İngilizce yapıp atmamız tekrar olacağı için İngilizce videoyu o coğrafyaya uygun konuşarak ilerleyelim"): konu Amerika, İngiltere ya da Avrupa'da geçer, oranın insanının bildiği yer, eşya ve âdetten seçilir; ölçüler onlarınki (pound, mile, foot, cent, $), espri onlara göre, mümkünse o günün tarihine denk gelir. Türkçe videoda işlenen konu İngilizcede, İngilizcede işlenen Türkçede kullanılmaz. Ses "halit" İngilizce, köşede Halit var. YouTube'da video dili ve başlık dili İngilizce seçilir. İlki 31 Aralık'ı 1 Ocak'a bağlayan gece: Idaho'dan postayla gönderilen kız (May Pierstorff, 1914; paket postası 1 Ocak 1913'te başladı).
 - 2 hafta denenir. Ölçü: İngilizce videoların ülke dağılımı (Türkiye payı) ve izlenme yüzdesi. Türkiye payı hâlâ yarıdan çoksa Halit'e ayrı kanal sorulur.
 - Başlangıçta zamanlanmış eski videolar iptal edildi (Halit, 30 Ara: "önceki videoları iptal et, yeni konu ile giriş yapalım"): Sezar 445 gün, Babil yılbaşı, yılbaşı topu gizli duruyor, silinmedi; paraşüt ve bambu fişek yüklenmeyecek.
 - Yaz saatinde ABD 14 Mart, Avrupa 28 Mart 2027'de bizim saatle 1 saat erkene gelir; Halit'e sorulur.
 
+
+### 8b. Avrupa ve Amerika'da ne tutuyor (vidIQ, 31 Ara 2026; konu seçmeden önce OKU)
+- **En güçlü kalıp: gözle görülen tuhaf bir ayrıntı + "neden böyle yapılmış".** Eski ev, duvar, pencere, tuğla, sokak, günlük eşya. Örnek kanallar küçük: Why Haus (2 bin abone) tuğla vergisi 5,9 mn; Pastifact (47 video, 119 mn) duvardaki jiletler 23 mn, Roma'nın en kötü dairesi 14 mn, New York pencere yasası 13 mn; Wild Clippings (10 bin abone) kale duvarının kalın dibi 10,9 mn; Wobble Works (1 bin abone, 11 video) saç altındaki gizli mektup 5,3 mn; QuickVids (12 abone) Roma'da idrarla çamaşır 318 bin.
+- İkinci: yanlışlıkla bulunan tanıdık eşya (küp şeker 2 mn, mikrodalga 709 bin, Levi's 565 bin). Üçüncü: tuvalet, temizlik, eski işler (domuzlu tuvalet 4,7 mn). "X'in tarihi" gibi genel anlatım zayıf.
+- **Kurgu:** 25-45 sn. İlk cümle olayın ortası ve somut resim ("jiletini banyo duvarına atıyorsun"), tarih ve isim sonra. Her cümle bir öncekinin sonucu. Tek nesne, tek mekân, izleyen adım adım nasıl çalıştığını görür. Son cümle ters köşe. Selam, "did you know", özet yok.
+- **Başlık:** Why / The + tanıdık şey + tuhaf ayrıntı, 4-8 kelime (ama kendi başlıklarımız birbirine benzemez, kapak_kontrol geçerli).
+- Rakibin metni, sahnesi, çizimi kopyalanmaz; konu bilgisi kaynaktan doğrulanır, kendi hikâyemiz ve esprimiz yazılır.
+- **Sıradaki konular (çizmeden önce bilgi doğrulanacak):** 1) İngiltere'de tuğla vergisi, tuğlalar niye büyüdü 2) tuğlayla örülmüş pencereler, pencere vergisi 3) Amsterdam evleri niye öne eğik (makara) 4) Amerikan evlerinin duvarındaki jiletler 5) İsveç evleri niye kırmızı (Falun madeni) 6) mantar biçimli taşların üstündeki ambar 7) baloncuklu naylon duvar kâğıdı olacaktı 8) oyun hamuru duvar temizleyicisiydi 9) Levi's perçinleri, Jacob Davis 10) küp şeker 11) kurşun kalem niye sarı 12) Romalıların ateşte yıkadığı peçete. Sözsüz için 3, 6, 7, 10 uygun.
+- **Ölçü günü 14 Ocak 2027:** İngilizce ve sözsüz videolarda Türkiye payı. Sözsüz kanoda izlenmenin %94'ü Türkiye'dendi (1.067'nin 1.004'ü); kanal hâlâ Türk izleyiciye tanıtılıyor.
 
 ## 9. İlkler konu düzeni (Halit, 29 Ara 2026: "tek kalıpta gitmeyelim, tarih kalıbında")
 - İlkler tarih kanalı değil, **yapım kanalı**: nasıl bulundu, nasıl yapıldı, içinde ne var. Halit ayrıca Lego videoları atacak.
