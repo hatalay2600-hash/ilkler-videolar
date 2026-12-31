@@ -1,3 +1,9 @@
+## DURUM (31 Ara 2026)
+- 1. bölümün ilk 1:20'si ayrı video olarak YAYINDA (30 Ara, "Don't Let the Fire Go Out").
+- Halit: "parça parça yapma", "o kısımdan başlama", "konuya direkt dal". Kalan kısım TEK PARÇA bitti: 9:03, yeni açılış (adam uyuyakalır, ateş söner) ve açılıştaki sorunun cevabı olan yeni bitiş. Başlık ve metin: bolum1-uretim/yayin.md. Halit'e dosya olarak verildi, yayınlanmadı.
+- Sonraki bölümler de böyle: tek seferde, tek dosya. Sahne araçları cizgi-roman/bol_ortak.py, ses ses_yardim.py, birleştirme birlestir_bolum.py (ates2:139- = kareden başla, yama_<kare>.mp4 = yenilenen yer). Köşedeki Halit: HIZLI=1 sh halit.sh.
+- 2. bölüm "terleyen yeşil taş"tan (bakır) devam eder.
+
 # İngilizce yatay projeler (27 Ara 2026) — TASLAK, kullanıcı onayı bekliyor, üretim yok
 1. **You Wake Up in a House With No Door** (~7 dk): `senaryo.md`. Doküman: https://claude.ai/artifact/VsrhDsjAM999Xrjm4BXJuz
 2. **Don't Let the Fire Go Out** (~63 dk, 12 bölüm, 170 hikâye: baştan bugüne bütün İlkler). Tam liste, açılış/final metni ve geçişler dokümanda: https://claude.ai/artifact/VtdJJ6o58UD3osj7Wueq28 ; süre hesabı `proje_sure.py`.

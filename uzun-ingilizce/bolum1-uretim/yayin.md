@@ -1,13 +1,31 @@
-# Yayın metni (video 11 dk'ya tamamlanınca; bölüm zamanları o zaman eklenir)
-Title: Don't Let the Fire Go Out
+# Yayın metni: 9 dakikalık tek parça (1:20'lik ilk kısım 30 Ara'da ayrı yüklendi, bu video onun bittiği yerden başlar)
+Title: The Nap That Cost a Stone Age Camp Everything
+Kapak: cizgi-roman/He_Fell_Asleep_cover.png
 Description:
-One stick is burning, it's the only fire for miles, and it's starting to rain. Your arm is tired. Somebody has to take it.
+He closed his eyes for a minute. When he opened them the fire was dead, and it was the only one for miles.
 
-I followed that fire from hand to hand, through the first stone tools, glue, string, a needle, a puppy somebody refused to give up on, burnt bread, and one very brave dental patient. Some of the dates are still argued about, so I say "at least" and "about" a lot.
+This is what people did after nights like that one: spears, glue, a shell on a string, a raft nobody has ever found, a puppy somebody refused to give up on, burnt bread, and one very brave dental patient.
 
-Every picture here is drawn with code. If I got something wrong, tell me in the comments and I'll fix it.
+Some of these dates are still argued about, so I say "at least" and "about" a lot. If I got something wrong, tell me in the comments and I'll fix it. Every picture here is drawn with code.
 
-Which one of these would you have given up on first?
+Which one would you have given up on first?
+
+0:00 He fell asleep
+0:17 The man nobody talks to
+1:00 Spears that fell apart
+1:54 A shell on a string
+2:41 A raft nobody has found
+3:01 The hand on the wall
+3:30 One needle
+4:11 The lion in somebody's head
+4:42 A child in Borneo
+5:12 Eyes near the firelight
+5:43 Soup, then burnt bread
+6:31 Why nobody could leave
+7:12 The cat that crossed the sea
+7:37 The dentist
+8:09 Houses with no doors
+8:36 Everybody sleeps
 
 Sources:
 Fire at Barnham (Natural History Museum): https://www.nhm.ac.uk/press-office/press-releases/groundbreaking-discovery-shows-humans-were-making-fire-350-000-y.html
@@ -21,4 +39,4 @@ Burnt bread, Jordan: https://pmc.ncbi.nlm.nih.gov/articles/PMC6077754
 Drilled teeth, Pakistan: https://www.nature.com/articles/440755a
 
 #stoneage #history #animation
-Tags: stone age, prehistory, history of fire, first fire, early humans, neanderthals, human evolution, stone tools, hand axe, cave art, ice age, ancient history, archaeology, history animation, animated history, how humans made fire
+Tags: stone age, prehistory, caveman, early humans, neanderthals, human evolution, stone age survival, stone tools, ice age, cave art, ancient history, archaeology, history animation, animated history, how humans survived, catalhoyuk, first dentist, oldest bread

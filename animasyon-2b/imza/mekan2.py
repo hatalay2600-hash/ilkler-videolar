@@ -101,6 +101,7 @@ def etiket(k,x,y,s1,s2=None,b=76,z=1.,ac=-2,c='#ffde60'):
     if z<=.03: return
     cv=k.c; cv.save(); cv.translate(x,y); cv.rotate(ac); cv.scale(z,z); hasattr(Kagit,'_kalin') or Kagit(1).yaz('A',0,0,10); en_=lambda q,z:skia.Font(Kagit._kalin,z).measureText(q); w=max(en_(s1,b),en_(s2 or '',b*.52))/2+40; h=b*.72+(b*.42 if s2 else 0); k.dol([(-w+12,-h+14),(w+12,-h+14),(w+12,h+14),(-w+12,h+14)],k.mur,ham=True); kutu(k,-w,-h,w,h,c,None,12); k.yaz(s1,0,-b*.30 if s2 else 0,b,k.mur); s2 and k.yaz(s2,0,b*.55,b*.52,'#7d1218'); cv.restore()
 def efekt(k,s,x,y,b,c,t,ac=-8):
+    if t<0: return  # zamani gelmeden cizgi gibi gorunmesin
     "ekrana tasmaz: gercek genislik olculur, gerekirse kuculur"
     if not hasattr(Kagit,'_kalin'): Kagit(1).yaz('A',0,0,10)
     w=skia.Font(Kagit._kalin,b).measureText(s)*1.12/2+b*.24; f=min(1,(W/2-24)/w); b*=f; w*=f; x=min(max(x,w+22),W-w-22); z=min(1.10,yay(t,0,3,7)); z>.05 and k.yaz(s,x,y,b*z,c,b*.2,ac=ac+1.2*math.sin(int(t*12)*2.3),egim=-.12)

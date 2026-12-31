@@ -1,3 +1,7 @@
+> 31 Ara: 9:03'lük videonun yeni açılışı: He fell asleep. That's all he did. And now the fire is dead, it was the only one for miles, and nobody alive knows how to make another one. So how long until a person can just close their eyes next to a fire? Tonight, not him. Nobody is even talking to him.
+>
+> Yeni bitişi: Remember the man who fell asleep? One bad night, and the whole camp went cold. You don't hold it in your hand anymore. You build a house around it, and you stay. A woman puts in one more piece of wood and lies down. For the first time in a very long time, everybody in the room is asleep, and nobody is in trouble for it. There's a green stone sitting too close to the heat. Nobody notices. It's starting to sweat.
+
 ### 1. The rain
 
 One stick is burning. It's the only fire for miles, and nobody here knows how to start another one. Rain is coming. Who do you give it to?

@@ -1,7 +1,7 @@
 """uzun bolum sesleri icin ortak yardimcilar: baslat(F) sonra T('c5') = sahne basi, D('c5') = sahne suresi"""
 import math; from ortak_ses import *; import ortak_ses as O
 def baslat(F):
-    global SB,AD,b; SB=kur(F,F.SB); AD=[f.__name__ for f,_ in F.SB]; b=F.bs; [koy(al('SWSH_Swoosh_OS',i%4,.9+.05*(i%3)),t-.06,.10) for i,t in enumerate(SB[1:-1])]
+    global SB,AD,b; SB=kur(F,F.SB); AD=[f.__name__ for f,_ in F.SB]; b=F.bs; koy(dongu('AMBForst_Night_LOOP',F.A.SURE),0,.05,.05,.05); koy(dongu('AMBHome_RoomTone_LOOP',F.A.SURE),0,.09,.05,.05); [koy(al('SWSH_Swoosh_OS',i%4,.9+.05*(i%3)),t-.06,.10) for i,t in enumerate(SB[1:-1])]
 T=lambda a:SB[AD.index(a)]
 D=lambda a:SB[AD.index(a)+1]-SB[AD.index(a)]
 def ort(ses,g,*ad,lp=0,h=1.):

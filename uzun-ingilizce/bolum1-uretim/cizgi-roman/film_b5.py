@@ -23,11 +23,11 @@ def b4(k,t,L): # cevresine ev kurulur
 def b5(k,t,L): # odun atar
     kam(k,1.10+.06*t/L,1500,1040); fon(k,'evn',f_ev,1); firin(k,1700,1335,1.15,t,1+.3*S(1.2,1.6,t)); u=S(.8,1.3,t); oturan(k,'koylukadin',1220,1392,1.1,1,'duz' if t<1.5 else 'mutlu',t,sag=(230+60*u,150+50*u),bak=(.9,.5),on={1:lambda k,uu:t<1.3 and dal(k,float(uu[0][0])-70,float(uu[0][1])+16,float(uu[0][0])+190,float(uu[0][1])-16,34)}); yat(k,'koyluoglan',800,1210,.72,1) if 0 else None; k.nokta((1000,700,2400,1500),25,lambda x,y:max(0,.36-.42*math.hypot(x-1700,y-1220)/620),'#ff9a3a',.6)
 def oda_uyku(k,t,z=0,kadin=1):
-    fon(k,'evn',f_ev,1); firin(k,1700,1335,1.15,t,1.); yat(k,'koyluoglan',760,1050,.72,1); yat(k,'koyludede',2380,1400,.80,-1); kadin and yat(k,'koylukadin',1120,1410,.95,1); [zz(k,x,y,t+i*.6,46) for i,(x,y) in enumerate(((1000,870),(1440,1160),(2230,1190)))]; k.nokta((1000,700,2400,1500),25,lambda x,y:max(0,.34-.42*math.hypot(x-1700,y-1220)/620),'#ff9a3a',.6)
-def b6(k,t,L): kam(k,1.03+.05*t/L,1450,980); oda_uyku(k,t); kedi(k,2010,1420,.55,-1,t,goz=0)
+    fon(k,'evn',f_ev,1); firin(k,1700,1335,1.15,t,1.); yat(k,'koyluoglan',760,1050,.72,1); yat(k,'koyludede',2245,1425,.70,-1); kadin and yat(k,'koylukadin',1120,1410,.95,1); [zz(k,x,y,t+i*.6,46) for i,(x,y) in enumerate(((1000,870),(1440,1160),(2230,1190)))]; k.nokta((1000,700,2400,1500),25,lambda x,y:max(0,.34-.42*math.hypot(x-1700,y-1220)/620),'#ff9a3a',.6)
+def b6(k,t,L): kam(k,1.03+.05*t/L,1450,980); oda_uyku(k,t); kedi(k,1960,1400,.52,-1,t,goz=0)
 def b7(k,t,L): # kimsenin basi dertte degil: ayni ates, uyuyan yuz
     mz(k,t/L,'#3a3270','#4a4088'); k.c.save(); k.c.translate(1450,930); k.c.rotate(-8); insan(k,'koylukadin',0,1540+6*q(t*1.6),2.15,dict(yaw=.12,I=dict(goz=-.6,kir=1,gul=.8,agiz=0))); k.c.restore(); zz(k,1900,620,t,90); alev(k,640,820,1.1,t) if 0 else None
-def b8(k,t,L): u=S(0,1,t/L); kam(k,1.25+.75*u,1560+240*u,1120+130*u); oda_uyku(k,t); yes(k,1960,1400,.55,t); u>.4 and parilti(k,1960,1380,90,t)
+def b8(k,t,L): u=S(0,1,t/L); kam(k,1.25+.75*u,1560+220*u,1120+110*u); oda_uyku(k,t); yes(k,1930,1350,.72,t); u>.4 and parilti(k,1930,1330,120,t)
 def b9(k,t,L): # kimse fark etmez; terler
     T=bs("It's starting")-bs('Nobody notices.'); mz(k,t/L,'#a83a1a','#c04c26',1450,950); [alev(k,x,1500,2.0,t+i*.4) for i,x in enumerate((620,2280))]; tas(k,1450,1450,520,'#6f6676','#4a4256',sd=8) if 0 else None; yes(k,1450,1000,3.1,t,1. if t>T-.2 else 0); t>T and k.nokta((0,190,W,1690),26,lambda x,y:.12*min(1,(t-T)*1.2)*max(0,math.hypot(x-1450,y-950)/900),'#ffe03a',.7)
 UY='tasiyan'
