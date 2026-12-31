@@ -18,3 +18,5 @@
 - Hizli yontem: `taban.py` ile Halit'siz film cizilir, kontrol edilir, bozuk sahne yeniden cizilir, Halit en sonda `birlestir_ates1.py` ile ustune konur.
 - Yeni parcalar film_ates1.py'de: otur(), yat(), ocak(), alev(), mesale(), balta(), tas(), bel() (yakin plan el), ilkin(), f_mag, f_bozkir, f_dere, f_safak, f_oda; topo.py gercek harita.
 - Bolum tek video olarak yayinlanir; parcalar yayinlanmaz.
+- 31 Ara: 1. parca yeni kol motoruyla yeniden cizildi, 2. PARCA BITTI (82-130 sn, `film_ates2.py`, klasor `ates2`, ses 81,6. saniyeden baslar). Ikisi tek video (2:11) olarak Halit'e gonderildi. Birlestirme: `birlestir_bolum.py Cikis.mp4 ates1:1958 ates2`.
+- SIRADAKI: 3. parca, bolum1.md 4. baslik (hus agaci zifti) ve sonrasi; ses henuz okutulmadi. Yeni parcada A.HT=9 (abone hatirlatmasi yalniz 1. parcada).
