@@ -2656,5 +2656,109 @@
    "kadraj": "Halit sol altta, yazı taşmıyor",
    "bilgi": "Levi Strauss Co arşivi, National Archives"
   }
+ },
+ {
+  "kanal": "facebook-en",
+  "tarih": "2027-01-02",
+  "baslik": "New Year's Eve Tariff on Canadian Cars",
+  "sure": 53.5,
+  "kalip": "C",
+  "bitis": "soru",
+  "halit": false,
+  "metin": "On New Year's Eve, while you were counting down, the White House raised a tax on your next car. Tariffs on cars and parts from Canada go from 25 to 35 percent, starting next week. So who actually ends up paying it? Start with what's built up there. Toyota and Honda make about three quarters of Canada's cars, including two of America's best sellers, the RAV4 and the CR-V. One side says good. Build it in Ohio and the tariff is zero. The other side says the importer pays first, and the importer passes the bill down the line, all the way to the dealer lot. Cars that follow the North American trade deal only pay on the parts that aren't American. Canada's prime minister calls it entirely unjustified and says about a million American workers are tied to this trade. The White House says Canada has been ripping us off for years. The right says it's protecting workers. The left says it's a tax with a flag on it. And both of them drive trucks full of Canadian parts. Would you pay more for a car built in America?",
+  "sahneler": [
+   {
+    "cumle": "On New Year's Eve the White House raised a tax on your next car",
+    "olay": "havai fişekler patlarken galerideki arabanın fiyat etiketi yükseliyor",
+    "arka": "gece-sehir",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Tariffs go from 25 to 35 percent",
+    "olay": "sınırdan geçen araba taşıyıcı tır, tabelada 25 üstü çizilip 35 çıkıyor",
+    "arka": "sinir",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Who actually ends up paying it",
+    "olay": "ithalatçı, bayi ve alıcı birbirini gösteriyor",
+    "arka": "bayi",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Start with what's built up there",
+    "olay": "Ontario fabrikasında bantta arabalar ilerliyor, işçiler çalışıyor",
+    "arka": "fabrika",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Toyota and Honda make three quarters",
+    "olay": "pasta grafiği dörtte üçe doluyor, RAV4 ve CR-V yan yana",
+    "arka": "grafik",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Build it in Ohio and the tariff is zero",
+    "olay": "kırmızı şapkalı adam BUILD HERE tabelası sallıyor, %0 etiketi çıkıyor",
+    "arka": "fabrika",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "The importer passes the bill down the line",
+    "olay": "fatura ithalatçıdan bayiye, bayiden alıcıya uçuyor",
+    "arka": "sinir",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Only pay on parts that aren't American",
+    "olay": "arabanın parçaları tek tek US ve NON-US etiketi alıyor",
+    "arka": "beyaz",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "About a million American workers",
+    "olay": "kalabalık işçi grubu, sayaç 1.000.000'a çıkıyor",
+    "arka": "sehir",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Canada has been ripping us off",
+    "olay": "Beyaz Saray'dan konuşma balonu çıkıyor",
+    "arka": "beyaz-saray",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "The right says protecting workers",
+    "olay": "kırmızı şapkalı PROTECT WORKERS tabelası, yanında işçi",
+    "arka": "kirmizi",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "The left says it's a tax with a flag on it",
+    "olay": "mavi gömlekli bayraklı TAX tabelası sallıyor, alıcı fiyat etiketini gösteriyor",
+    "arka": "mavi",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Both drive trucks full of Canadian parts",
+    "olay": "kırmızı ve mavi kamyonetler akçaağaç etiketli kasalarla yolda gidiyor",
+    "arka": "yol",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Would you pay more for a car built in America",
+    "olay": "alıcı MADE IN USA ve IMPORTED etiketli iki araba arasında düşünüyor",
+    "arka": "bayi",
+    "kisi": "boydan"
+   }
+  ],
+  "usta": {
+   "mekan": "gece şehir, sınır kapısı, Ontario fabrikası, bayi, Beyaz Saray ve yol ayrı çizildi; zemin her sahnede kendi yolu ya da zemini",
+   "esya": "tarife tabelası, araba taşıyıcı, pasta grafiği, fatura, parça etiketleri, bayraklı TAX tabelası, kamyonetler cümleyle aynı anda",
+   "kisi": "ithalatçı, bayi, kadın alıcı, işçiler, kırmızı şapkalı ve mavi gömlekli farklı yüzlerde; lider yüzü yok, dirsek ters dönmüyor",
+   "cekim": "geniş şehir ve sınır, orta çekim bayi sahneleri, pasta ve parça etiketlerinde yakın çekim",
+   "kadraj": "altyazı ortada zeminin üstünde, yüzleri ve rakamları kapatmıyor; köşede Halit yok",
+   "bilgi": "35% oranı Al Jazeera 1 Ocak 2027 ve Beyaz Saray bildirisi, Toyota-Honda yaklaşık %76 Reuters, Carney sözleri ve işçi sayıları Al Jazeera"
+  }
  }
 ]
