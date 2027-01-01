@@ -1,0 +1,6 @@
+from film_hamur import *
+import json
+k=Kagit(2); kagit(k,0,0,W,H,1.7); c=k.c; c.save(); p=skia.Path(); p.addRect(skia.Rect(-10,-10,W+10,H+10)); p.setFillType(skia.PathFillType.kEvenOdd); p.addRect(skia.Rect(-20,880,690,1290)); c.clipPath(p,True); R(k,0,0,W,H,skia.Color4f(.10,.085,.11,.86)); k.nokta((-500,-400,W+500,H+400),26,lambda x,y:.30,'#0e0c10',.7); c.restore(); [k.cizgi([(0,y),(690,y)],16,.9,.9,ham=True) for y in(880,1290)]
+hamur(k,690,1085,232,HK,.06,0,22); D=KADRO['ck1']; uzuv(k,(1180,1960),(1060,1690),(850,1400),[230,216,196,180,164],'#d99a2b','#a06a18'); c.save(); c.translate(850,1400); c.rotate(-35); kutu(k,-96,-28,96,34,'#a06a18',None,14); c.restore(); elcik(k,(826,1364),150,'acik',D,1,4.1); [piril(k,x,y,r_) for x,y,r_ in((180,1000,70),(330,1200,46),(420,960,40))]
+Kagit._kalin=skia.Typeface.MakeFromFile('font/luckiest.ttf'); z=baslik(k,[('NOT A','#ffffff'),('TOY... YET','#ff8fc0')],400,ac=-3,enb=230); k.kaydet('hamur/kapak.png')
+json.dump({"kanal":"ilkler","tarih":"2027-01-02","baslik":"Your Favorite Toy Started Out Scrubbing Soot 🎨 #shorts","yazi":"NOT A TOY... YET","duzen":"el-nesne-serit","font":"luckiest-guy","renk":"siyah-beyaz-pembe","halit":False,"yazi_kutu":z},open('hamur/kapak.json','w'),ensure_ascii=False); print(z)
