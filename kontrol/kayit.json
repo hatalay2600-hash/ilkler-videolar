@@ -2167,5 +2167,121 @@
   "metin": "Wake up, Biscuit! It's your birthday! Hi friends, it's Halit. Today is Biscuit's birthday, and Leo's letter blocks want to help. But what is inside the big blue gift box? Letters, letters, jump and play! Let's make a party word today! C! A! K! E! C-A-K-E, what does it make? Cake! A yummy birthday cake! Candles on top! One, two, three! H! A! T! H-A-T, a hat for you and me! Party hats for all, hooray! Oops! Biscuit's hat is on his nose! D! R! U! M! D-R-U-M, boom, boom, boom! Music fills the party room! I think Biscuit likes the boom. S! T! A! R! S-T-A-R, shining near and far! Twinkle, twinkle, party star! Now, let's sing for Biscuit! Happy, happy day for you, Biscuit, Biscuit, woof, woof, woo! Make a wish and blow, blow, blow! Now you are one, so grow, grow, grow! Look! The big blue box! Open it, Biscuit! B! E! D! B-E-D... Bed! A cozy bed for Biscuit! Sweet dreams, Biscuit! What a sweet birthday. Which word can you spell, friends? See you soon.",
   "halit": "yok",
   "halit_neden": "Leo kanalı: köşe Halit yok (KURALLAR), sesi açılış ve kapanışta"
+ },
+ {
+  "kanal": "facebook",
+  "tarih": "2027-01-02",
+  "baslik": "Köprü Garantisinin Faturası Kimin Cebinden",
+  "kalip": "C",
+  "bitis": "soru",
+  "halit": false,
+  "metin": "Hiç geçmediğin köprünün parasını da sen ödüyorsun. Bu gece İstanbul'daki iki eski köprü 59 liradan 75 liraya çıktı, yüzde 27 zam. Peki bu ucuz iki köprüyü nasıl bir sürpriz bekliyor? Osmangazi ile Çanakkale ise bin 170 liradan bin 290 liraya çıktı, yüzde 10. Özel şirketin köprüsünde devletin bir sözü var. Söz verilen kadar araba geçmezse aradaki parayı Hazine öder. Bu garanti için 2018'de 3 milyar 400 milyon lira ödendi. 2025'te 85 milyar lira. Aynı yıl devletin kendi gişelerinden topladığı para 23 milyar 600 milyon. Gişedeki şoför kızıyor: geçmeyen arabanın parasını benden mi alıyorsun? Arkadaki kornaya basıyor: o köprü olmasa körfezi bir saatte dolanırdın, şimdi altı dakika. Bu arada 75 liralık o iki köprü de 30 yıllığına özelleştirme programına alındı. 2031'e kadar işletmesi devredilecek. Bir taraf köprüyü gösteriyor, faturayı göstermiyor. Öbür taraf soygun diyor ama her hafta o köprüden geçiyor. Sen olsan bu köprüyü yine garantiyle yapar mıydın?",
+  "sahneler": [
+   {
+    "cumle": "Hiç geçmediğin köprünün parasını da sen ödüyorsun",
+    "olay": "balkondaki adamın cebinden paralar uçup köprüye gidiyor",
+    "arka": "bogaz-gece",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "İki eski köprü 59 liradan 75 liraya çıktı",
+    "olay": "gişe tabelasında 59 üstü çiziliyor, 75 çıkıyor",
+    "arka": "bogaz-gece-sahil",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Bu ucuz iki köprüyü nasıl bir sürpriz bekliyor",
+    "olay": "şoför ve gişe memuru köprünün üstündeki hediye paketini gösteriyor",
+    "arka": "bogaz-gece-sahil",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Osmangazi ile Çanakkale 1170'ten 1290'a",
+    "olay": "tabelada 1.170 üstü çiziliyor, 1.290 çıkıyor",
+    "arka": "kopru-gunduz",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Özel şirketin köprüsünde devletin bir sözü var",
+    "olay": "memur ile müteahhit sözleşme masasında el sıkışıyor",
+    "arka": "ofis",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Araba geçmezse parayı Hazine öder",
+    "olay": "memur para taşıyor, sayaçta geçen araç artıyor",
+    "arka": "kopru-gunduz-sayac",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "2018'de 3 milyar 400 milyon",
+    "olay": "grafikte 2018 sütunu çıkıyor, ok iniyor",
+    "arka": "grafik",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "2025'te 85 milyar",
+    "olay": "yıllar sırayla yükseliyor, 2025 sütunu fırlıyor",
+    "arka": "grafik",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Devletin kendi gişesi 23 milyar 600 milyon",
+    "olay": "85 ile 23,6 sütunları büyüyor, gişe memuru çuvalı gösteriyor",
+    "arka": "lacivert-grafik",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Gişedeki şoför kızıyor",
+    "olay": "şoför arabadan inip gişe memuruna bağırıyor",
+    "arka": "gise",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Arkadaki kornaya basıyor",
+    "olay": "arkadaki şoför kornaya basıp altı dakikayı hatırlatıyor",
+    "arka": "gise",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "İki köprü 30 yıllığına özelleştirme programına alındı",
+    "olay": "memur belgeye 30 YIL damgası vuruyor",
+    "arka": "ofis",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "2031'e kadar işletmesi devredilecek",
+    "olay": "takvim 2031'e dönüyor, memur yatırımcıya anahtar uzatıyor",
+    "arka": "ofis",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Bir taraf köprüyü gösteriyor, faturayı göstermiyor",
+    "olay": "adam köprüyü gösterip arkasında uzun faturayı saklıyor",
+    "arka": "kopru-kum",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Öbür taraf soygun diyor ama her hafta geçiyor",
+    "olay": "SOYGUN tabelalı araba köprüden geçiyor",
+    "arka": "kopru-deniz",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Sen olsan yine garantiyle yapar mıydın",
+    "olay": "iki şoför İYİ Kİ VAR ve SOYGUN tabelalarıyla karşı karşıya",
+    "arka": "gise",
+    "kisi": "boydan"
+   }
+  ],
+  "sure": 59.7,
+  "usta": {
+   "mekan": "gece Boğaz, gündüz körfez köprüsü, gişe alanı, Hazine ofisi ve grafik ayrı ayrı çizili; zemin her sahnede kendi yolu, sahili ya da denizi",
+   "esya": "gişe tabelaları, sayaç, sözleşme, damga, takvim, anahtar, fatura ve SOYGUN tabelası söylenen cümleyle aynı anda ekranda",
+   "kisi": "iki şoför, memur, müteahhit, gişe memuru ve yatırımcı farklı yüz ve kıyafette; dirsek ters dönmüyor, gişe memuru kabin camının içinde",
+   "cekim": "geniş Boğaz ve köprü çekimleri, gişede orta çekim, grafiklerde yakınlaşma ve tabelada detay çekimi var",
+   "kadraj": "altyazı ortada ve yolun ya da denizin üstünde, yüzleri ve rakamları kapatmıyor; köşede Halit yok",
+   "bilgi": "tarifeler KGM 1 Ocak 2027, garanti ödemeleri Sayıştay/KGM bütçesi (2018 3,4 - 2025 85 milyar), gişe geliri 23,59 milyar, özelleştirme Resmî Gazete 5 Eylül 2026, 6 dakika Bakanlık açıklaması"
+  }
  }
 ]

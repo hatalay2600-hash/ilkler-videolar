@@ -101,3 +101,5 @@ Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış ku
 - 1 Oca 2027: Küp şeker, Jakob Christoph Rad ve Juliana, Dačice 1841 (SÖZSÜZ, 17:45, YouTube+Instagram+TikTok; Goethe-Institut, DPMA, Wikipedia) / İngiltere pencere vergisi, tuğlalı pencereler 1696-1851 (EN, 21:00; UK Parliament, National Archives, Hansard) / 2 Oca 01:00 eski banyo duvarındaki jiletler, Gillette 1903 (EN; Apartment Therapy, Hunker, MEL Magazine). Sıradaki gün: 2 Ocak 17:45
 
 - 31 Aralık 2026: 1 Ocak 01:00, 17:45, 21:00 ve 2 Ocak 01:00 videoları kapağı BAŞTA olan hâlleriyle değiştirildi (8Eq9URp1MVw, 3_pQPTjVk8I, KbhD8uYiNbc, mT-DTtujQAU). Kapaksız eskiler gizli, "ESKİ KAPAKSIZ" adıyla duruyor, yayınlanmaz.
+
+- 2 Oca 2027 Facebook TR-1: Köprü zammı ve geçiş garantisi (15 Temmuz/FSM 59→75, Osmangazi/Çanakkale 1.170→1.290, garanti 2018 3,4 → 2025 85 milyar, 30 yıllık özelleştirme; KGM, Sayıştay, Resmî Gazete 5 Eylül 2026)

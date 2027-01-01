@@ -46,7 +46,7 @@ def kare(SB,t,kk=2):
     if g>0: [k.yaz(s,A.HX,110+76*i-50*(1-g),56,cc,16) for i,(s,cc) in enumerate(((A.FIL[1],'#ff5c48'),(A.FIL[2],'#ffd64a')))]
     for i,(w,a,b) in enumerate(KW):
         nx=KW[i+1][1] if i+1<len(KW) else 99
-        if a-.04<=t<min(b+.16,nx-.04): s=buyuk(w); z=.84+.16*S(a-.04,a+.08,t); f=min(1,(1100 if YATAY else 630)/en(s,112)); k.yaz(s,*((1010,965) if YATAY else (725,1600)),112*z*f,'#ffe03a' if s in A.sari else '#ffffff',30*max(.75,f),ac=-1.5)
+        if a-.04<=t<min(b+.16,nx-.04): s=buyuk(w); z=.84+.16*S(a-.04,a+.08,t); f=min(1,(1100 if YATAY else 630)/en(s,112)); k.yaz(s,*((1010,965) if YATAY else ((725 if A.halit else 540),1600)),112*z*f,'#ffe03a' if s in A.sari else '#ffffff',30*max(.75,f),ac=-1.5)
     return k
 def dizi(SB,t): im=kare(SB,t).y.makeImageSnapshot().resize(PW,PH,skia.SamplingOptions(skia.FilterMode.kLinear,skia.MipmapMode.kLinear)); return cv2.cvtColor(im.toarray(colorType=skia.kRGBA_8888_ColorType),cv2.COLOR_RGBA2BGR)
 def calis(SB):
