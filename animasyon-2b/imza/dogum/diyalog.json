@@ -1,0 +1,260 @@
+[
+{
+"kim": "L",
+"metin": "Wake up, Biscuit! It's your birthday!",
+"bosluk": 0.05
+},
+{
+"kim": "HA",
+"dosya": "halit_ac.wav",
+"metin": "Hi friends, it's Halit. Today is Biscuit's birthday, and Leo's letter blocks want to help. But what is inside the big blue gift box?",
+"bosluk": 0.3
+},
+{
+"kim": "L",
+"metin": "Letters, letters, jump and play!",
+"sarki": 1,
+"mod": "song"
+},
+{
+"kim": "C",
+"metin": "Let's make a party word today!",
+"sarki": 1,
+"modSon": "bed",
+"bosluk": 0.4
+},
+{
+"kim": "Y",
+"metin": "C!",
+"bosluk": 0.35,
+"soyle": "See!"
+},
+{
+"kim": "Y",
+"metin": "A!",
+"bosluk": 0.35,
+"soyle": "Ay!"
+},
+{
+"kim": "Y",
+"metin": "K!",
+"bosluk": 0.35,
+"soyle": "Kay!"
+},
+{
+"kim": "Y",
+"metin": "E!",
+"bosluk": 0.3,
+"soyle": "Ee!"
+},
+{
+"kim": "L",
+"metin": "C-A-K-E, what does it make?",
+"sarki": 1,
+"mod": "song",
+"soyle": "See, Ay, Kay, Ee, what does it make?"
+},
+{
+"kim": "C",
+"metin": "Cake! A yummy birthday cake!",
+"sarki": 1,
+"modSon": "bed",
+"bosluk": 0.3
+},
+{
+"kim": "A",
+"metin": "Candles on top! One, two, three!",
+"bosluk": 0.5
+},
+{
+"kim": "Y",
+"metin": "H!",
+"bosluk": 0.35,
+"soyle": "Aitch!"
+},
+{
+"kim": "Y",
+"metin": "A!",
+"bosluk": 0.35,
+"soyle": "Ay!"
+},
+{
+"kim": "Y",
+"metin": "T!",
+"bosluk": 0.3,
+"soyle": "Tee!"
+},
+{
+"kim": "R",
+"metin": "H-A-T, a hat for you and me!",
+"sarki": 1,
+"mod": "song",
+"soyle": "Aitch, Ay, Tee, a hat for you and me!"
+},
+{
+"kim": "C",
+"metin": "Party hats for all, hooray!",
+"sarki": 1,
+"modSon": "bed",
+"bosluk": 0.3
+},
+{
+"kim": "T",
+"metin": "Oops! Biscuit's hat is on his nose!",
+"bosluk": 0.6
+},
+{
+"kim": "Y",
+"metin": "D!",
+"bosluk": 0.35,
+"soyle": "Dee!"
+},
+{
+"kim": "Y",
+"metin": "R!",
+"bosluk": 0.35,
+"soyle": "Are!"
+},
+{
+"kim": "Y",
+"metin": "U!",
+"bosluk": 0.35,
+"soyle": "You!"
+},
+{
+"kim": "Y",
+"metin": "M!",
+"bosluk": 0.3,
+"soyle": "Em!"
+},
+{
+"kim": "S",
+"metin": "D-R-U-M, boom, boom, boom!",
+"sarki": 1,
+"mod": "song",
+"soyle": "Dee, Are, You, Em, boom, boom, boom!"
+},
+{
+"kim": "C",
+"metin": "Music fills the party room!",
+"sarki": 1,
+"modSon": "bed",
+"bosluk": 0.3
+},
+{
+"kim": "M",
+"metin": "I think Biscuit likes the boom.",
+"bosluk": 0.9
+},
+{
+"kim": "Y",
+"metin": "S!",
+"bosluk": 0.35,
+"soyle": "Ess!"
+},
+{
+"kim": "Y",
+"metin": "T!",
+"bosluk": 0.35,
+"soyle": "Tee!"
+},
+{
+"kim": "Y",
+"metin": "A!",
+"bosluk": 0.35,
+"soyle": "Ay!"
+},
+{
+"kim": "Y",
+"metin": "R!",
+"bosluk": 0.3,
+"soyle": "Are!"
+},
+{
+"kim": "H",
+"metin": "S-T-A-R, shining near and far!",
+"sarki": 1,
+"mod": "song",
+"soyle": "Ess, Tee, Ay, Are, shining near and far!"
+},
+{
+"kim": "C",
+"metin": "Twinkle, twinkle, party star!",
+"sarki": 1,
+"modSon": "bed",
+"bosluk": 0.4
+},
+{
+"kim": "A",
+"metin": "Now, let's sing for Biscuit!",
+"bosluk": 0.2
+},
+{
+"kim": "C",
+"metin": "Happy, happy day for you,",
+"sarki": 1,
+"mod": "dance"
+},
+{
+"kim": "C",
+"metin": "Biscuit, Biscuit, woof, woof, woo!",
+"sarki": 1
+},
+{
+"kim": "L",
+"metin": "Make a wish and blow, blow, blow!",
+"sarki": 1
+},
+{
+"kim": "C",
+"metin": "Now you are one, so grow, grow, grow!",
+"sarki": 1,
+"modSon": "bed",
+"bosluk": 1.0
+},
+{
+"kim": "D",
+"metin": "Look! The big blue box!",
+"bosluk": 0.2
+},
+{
+"kim": "L",
+"metin": "Open it, Biscuit!",
+"bosluk": 0.9
+},
+{
+"kim": "Y",
+"metin": "B!",
+"bosluk": 0.35,
+"soyle": "Bee!"
+},
+{
+"kim": "Y",
+"metin": "E!",
+"bosluk": 0.35,
+"soyle": "Ee!"
+},
+{
+"kim": "Y",
+"metin": "D!",
+"bosluk": 0.3,
+"soyle": "Dee!"
+},
+{
+"kim": "L",
+"metin": "B-E-D... Bed! A cozy bed for Biscuit!",
+"bosluk": 0.4,
+"soyle": "Bee, Ee, Dee... Bed! A cozy bed for Biscuit!"
+},
+{
+"kim": "C",
+"metin": "Sweet dreams, Biscuit!",
+"bosluk": 0.6
+},
+{
+"kim": "HA",
+"dosya": "halit_kapa.wav",
+"metin": "What a sweet birthday. Which word can you spell, friends? See you soon.",
+"bosluk": 0.3
+}
+]
