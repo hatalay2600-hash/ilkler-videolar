@@ -105,3 +105,5 @@ Video hazırlamadan önce **strateji.md**'yi de oku (uzunluk, hook, kapanış ku
 - 2 Oca 2027 Facebook TR-1: Köprü zammı ve geçiş garantisi (15 Temmuz/FSM 59→75, Osmangazi/Çanakkale 1.170→1.290, garanti 2018 3,4 → 2025 85 milyar, 30 yıllık özelleştirme; KGM, Sayıştay, Resmî Gazete 5 Eylül 2026)
 - 2 Oca 2027: Oyun hamuru aslında duvar kâğıdı temizleyicisiydi, Kutol Cincinnati 1933-1956, Kay Zufall (SÖZSÜZ, 17:45, YouTube+Instagram+TikTok; Smithsonian, Strong Museum) / Amsterdam evleri niye öne eğik, makara kirişi, 1532 (EN, 21:00; DBNL, DutchReview) / 3 Oca 01:00 kottaki bakır perçinler, Jacob Davis Reno 1871, Levi Strauss 1873 (EN; Levi Strauss Co., National Archives). Üçünde de kapak videonun başında. Sıradaki gün: 3 Ocak 17:45
 - 2 Oca 2027 Facebook EN-1: Kanada arabalarına gümrük vergisi %25→%35 (31 Ara 2026 duyurusu; Al Jazeera, Beyaz Saray, Reuters)
+- 2 Oca 2027 Facebook TR-2: Tavuk yetiştiricisi-sanayici-Bakanlık kapışması (10 TL/kg, 7→11, %1,1, bütün 52 kanat 76 fileto 118; Sabah, Bakanlık)
+- 3 Oca 2027 Facebook EN-2: Communist Control Act 1954 geri döndü (Senato 85-0, 31 Ara memo; Axios, Al Jazeera, The Hill)

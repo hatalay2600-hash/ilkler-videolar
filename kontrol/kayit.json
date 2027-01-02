@@ -2760,5 +2760,189 @@
    "kadraj": "altyazı ortada zeminin üstünde, yüzleri ve rakamları kapatmıyor; köşede Halit yok",
    "bilgi": "35% oranı Al Jazeera 1 Ocak 2027 ve Beyaz Saray bildirisi, Toyota-Honda yaklaşık %76 Reuters, Carney sözleri ve işçi sayıları Al Jazeera"
   }
+ },
+ {
+  "kanal": "facebook",
+  "tarih": "2027-01-02",
+  "baslik": "Tavukta Zam Kavgası: Yetiştirici mi Sanayici mi",
+  "sure": 40.5,
+  "kalip": "E",
+  "bitis": "soru",
+  "halit": false,
+  "metin": "Tavukçular yılbaşında üretimi durdurdu, ama market rafında tavuk hâlâ dolu. Yetiştirici diyor ki: iki yıl önce kilosuna 10 lira alıyordum, bugün de 10 lira. Peki o zaman fileto neden iki katından fazla pahalandı? Sanayici itiraz ediyor: 7 liraydı, 11'e çıkardık, yüzde 50 zam yaptık. Bakanlık da diyor ki: durduranlar kapasitenin sadece yüzde 1,1'i, raflar dolu. Ama aynı iki yılda bütün tavuk yüzde 52, kanat yüzde 76, fileto yüzde 118 zamlandı. Yani zam yetiştiriciye gitmemiş ama yok da olmamış. Fark kümesle raf arasında bir yerde kalıyor. Bir taraf zam yaptım diyor, öbürü almadım diyor. İkisi de aynı tavuğu satıyor. Sen kime inanırsın, yetiştiriciye mi sanayiciye mi?",
+  "sahneler": [
+   {
+    "cumle": "Tavukçular yılbaşında üretimi durdurdu",
+    "olay": "kümesin kapısı kapanıyor, ÜRETİM DURDU tabelası, tavuklar dışarıda",
+    "arka": "kumes-dis",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Market rafında tavuk hâlâ dolu",
+    "olay": "soğuk reyon rafları paketlerle dolu, müşteri gösteriyor",
+    "arka": "raf",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Yetiştirici iki yıl önce de bugün de 10 lira",
+    "olay": "kümeste yetiştirici 10 TL/KG tabelası sallıyor, takvim 2025'ten 2027'ye dönüyor",
+    "arka": "kumes-ic",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Fileto neden iki katından fazla pahalandı",
+    "olay": "fileto etiketi 150'den 330 liraya çıkıyor, müşteri şaşırıyor",
+    "arka": "raf",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Sanayici 7 liraydı 11'e çıkardık",
+    "olay": "entegre ofisinde tabelada 7 üstü çiziliyor 11 çıkıyor",
+    "arka": "ofis",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Bakanlık kapasitenin yüzde 1,1'i diyor",
+    "olay": "pastada yüzde 1,1'lik dilim, ok gösteriyor, RAFLAR DOLU",
+    "arka": "bakanlik",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Bütün 52, kanat 76, fileto 118",
+    "olay": "üç sütun sırayla yükseliyor",
+    "arka": "yesil-grafik",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Zam yetiştiriciye gitmemiş",
+    "olay": "paralar yetiştiricinin yanından uçup geçiyor, kasası sıfır",
+    "arka": "kumes-ic",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Fark kümesle raf arasında",
+    "olay": "kümesten markete giden yolda soru işaretli çuval",
+    "arka": "yol",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Bir taraf zam yaptım, öbürü almadım",
+    "olay": "sanayici %50 ZAM, yetiştirici ALMADIM tabelasıyla kapışıyor",
+    "arka": "ofis",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "İkisi de aynı tavuğu satıyor",
+    "olay": "ikisi aynı tavuğu iki yandan çekiştiriyor",
+    "arka": "kumes-dis",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Sen kime inanırsın",
+    "olay": "müşteri YETİŞTİRİCİ? ve SANAYİCİ? etiketleri arasında düşünüyor",
+    "arka": "yol",
+    "kisi": "boydan"
+   }
+  ],
+  "usta": {
+   "mekan": "kümes dışı, kümes içi, market reyonu, entegre ofisi, Bakanlık, yol ayrı çizildi; zemin her sahnede kendi toprağı, yolu ya da döşemesi",
+   "esya": "ÜRETİM DURDU tabelası, 10 TL/KG tabelası, fiyat etiketi, yetiştirme bedeli tabelası, pasta, sütunlar, para, çuval, tavuk cümleyle aynı anda",
+   "kisi": "yetiştirici, sanayici, Bakanlık yetkilisi kadın ve müşteri kadın farklı yüz ve kıyafette; dirsek ters dönmüyor",
+   "cekim": "kümeste geniş, rafta orta, grafikte yakınlaşma, tabelada detay çekimi",
+   "kadraj": "altyazı ortada zeminin üstünde, yüzleri ve rakamları kapatmıyor; köşede Halit yok",
+   "bilgi": "üretimi durdurma ve yüzde 140 maliyet, 10 TL/kg (Birlik Başkanı Abdullah Koç, Sabah 2 Ocak 2027), sanayici 7→10-11 TL, Bakanlık yüzde 1,1, perakende 52/76/118 (Sabah)"
+  }
+ },
+ {
+  "kanal": "facebook-en",
+  "tarih": "2027-01-03",
+  "baslik": "A Cold War Law Returns After 70 Years",
+  "sure": 41.1,
+  "kalip": "D",
+  "bitis": "soru",
+  "halit": false,
+  "metin": "This week the White House dusted off a law that once made a political party illegal. It's the Communist Control Act of 1954. So who exactly can it be used against today? Back then the Senate passed it 85 to zero, and Eisenhower signed it. Then it mostly sat on a shelf for seventy years. Now, days after U.S. strikes on Cuba, a new memo tells the Attorney General to find people and groups tied to the Cuban regime, and to put that law first. Supporters say a hostile government has worked inside America for decades. Critics point out the memo names no one, so it could reach almost anyone. The right calls it national security. The left calls it McCarthy, the sequel. And both of them quote the same Constitution. Would you bring this law back?",
+  "sahneler": [
+   {
+    "cumle": "The White House dusted off a law",
+    "olay": "arşivci tozlu 1954 kitabını üflüyor, toz bulutu kalkıyor",
+    "arka": "arsiv",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "It's the Communist Control Act of 1954",
+    "olay": "kitap açılıyor, sayfaya PARTY: ILLEGAL damgası vuruluyor",
+    "arka": "arsiv",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Who exactly can it be used against today",
+    "olay": "boy çizgili duvarın önünde dört sıradan insan diziliyor",
+    "arka": "sira",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "The Senate passed it 85 to zero",
+    "olay": "1954 senatosunda eller kalkıyor, skor 85'e çıkıyor",
+    "arka": "senato-1954",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "It sat on a shelf for seventy years",
+    "olay": "kitap depoda rafta, takvim 1954'ten 2026'ya dönüyor",
+    "arka": "depo",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "A new memo tells the Attorney General",
+    "olay": "gerçek Florida-Küba haritasında memo kayarak geliyor",
+    "arka": "harita",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Supporters say a hostile government worked inside",
+    "olay": "kırmızı şapkalı adam gazetenin arkasındaki casusu gösteriyor",
+    "arka": "kasaba",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "The memo names no one",
+    "olay": "isim satırı boş belge, büyüteç kalabalığın üstünde geziyor",
+    "arka": "kasaba",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "The right calls it national security",
+    "olay": "kırmızı şapkalı SECURITY tabelası sallıyor",
+    "arka": "kirmizi",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "The left calls it McCarthy the sequel",
+    "olay": "mavi gömlekli McCARTHY 2 tabelası sallıyor",
+    "arka": "mavi",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Both quote the same Constitution",
+    "olay": "ikisi aynı We the People parşömenini çekiştiriyor",
+    "arka": "bolunmus",
+    "kisi": "boydan"
+   },
+   {
+    "cumle": "Would you bring this law back",
+    "olay": "masadaki 1954 kitabı, BRING IT BACK ve KEEP IT SHELVED etiketleri",
+    "arka": "sira",
+    "kisi": "boydan"
+   }
+  ],
+  "usta": {
+   "mekan": "arşiv, boy çizgili duvar, 1954 senatosu, depo, gerçek kıyı verisiyle Florida-Küba haritası, kasaba sokağı ayrı çizildi",
+   "esya": "1954 kitabı, damga, skor tabelası, takvim, memo, boş isim listesi, büyüteç, parşömen cümleyle aynı anda",
+   "kisi": "arşivci kadın, 1954 dönem senatörleri, casus, sıradan vatandaşlar, kırmızı şapkalı ve mavi gömlekli; lider yüzü yok, dirsek ters dönmüyor",
+   "cekim": "kitapta yakın çekim, senatoda geniş, haritada kuşbakışı, tabelalarda orta çekim",
+   "kadraj": "altyazı ortada, yüzleri, haritayı ve yazıları kapatmıyor; köşede Halit yok",
+   "bilgi": "memo 31 Ara 2026 (Axios, The Hill, Al Jazeera), Senato 85-0 ve Eisenhower imzası 24 Ağustos 1954 (Wikipedia/Congress kayıtları)"
+  }
  }
 ]
